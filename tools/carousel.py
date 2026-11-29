@@ -40,7 +40,7 @@ def cover_photo(spec):
     d.rounded_rectangle((M,60,M+w,60+58), radius=29, outline=CREAM, width=2, fill=(17,17,17))
     spaced(d,(M+28,74),t,f,CREAM,4)
     logo(img, W-M-84, 64, 84)
-    y = 690
+    y = spec.get("head_y",690)
     if spec.get("hero"):
         size = spec.get("hero_size",220); fh = gel(size); fc = gel(int(size*0.42))
         cur = spec.get("hero_cur",""); suf = spec.get("hero_suf","")

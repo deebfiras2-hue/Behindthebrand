@@ -1,0 +1,201 @@
+{
+ "id": "walmart-ads",
+ "duration": 40.6,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "walmart-ads/voice.mp3",
+  "words": "walmart-ads/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 335
+ },
+ "scenes": [
+  {
+   "type": "la-title",
+   "start": 0,
+   "title": "Walmart sells groceries.",
+   "titleY": 560,
+   "titleSize": 110,
+   "items": [
+    {
+     "kind": "shop",
+     "x": 540,
+     "y": 1120,
+     "s": 3.2,
+     "at": "w2"
+    }
+   ]
+  },
+  {
+   "type": "la-title",
+   "start": "w3-0.1",
+   "transition": "fade",
+   "title": "Its fastest-growing business is ads.",
+   "titleY": 520,
+   "titleSize": 100,
+   "items": [
+    {
+     "kind": "phone",
+     "x": 540,
+     "y": 1050,
+     "s": 4.2,
+     "at": "w6",
+     "params": {
+      "screen": "lit"
+     }
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w9-0.1",
+   "transition": "fade",
+   "title": "Walmart ad growth, fiscal 2026",
+   "value": 46,
+   "prefix": "+",
+   "suffix": "%",
+   "decimals": 0,
+   "at": "w18",
+   "countDur": 1.2,
+   "caption": "GROWTH IN THE YEAR TO JAN 2026",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w20-0.1",
+   "transition": "fade",
+   "title": "Ad revenue, fiscal 2026",
+   "value": 6.4,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w22",
+   "countDur": 1.4,
+   "caption": "NEARLY, INCL. VIZIO",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w27-0.1",
+   "transition": "fade",
+   "title": "Total Walmart revenue",
+   "value": 4.7,
+   "prefix": "+",
+   "suffix": "%",
+   "decimals": 1,
+   "at": "w29",
+   "countDur": 1.2,
+   "caption": "SAME YEAR",
+   "y": 900
+  },
+  {
+   "type": "la-flow",
+   "start": "w33-0.1",
+   "transition": "fade",
+   "title": "Who pays?",
+   "at": 0.6,
+   "step": 1.9,
+   "dir": "h",
+   "y": 900,
+   "nodes": [
+    {
+     "kind": "coinStack",
+     "label": "BRANDS PAY",
+     "s": 1.5
+    },
+    {
+     "kind": "phone",
+     "label": "APP + WEBSITE",
+     "s": 1.5,
+     "accent": true
+    },
+    {
+     "kind": "sign",
+     "label": "VIZIO TVS",
+     "s": 1.5
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w57-0.1",
+   "transition": "fade",
+   "title": "Ads, latest quarter",
+   "value": 25,
+   "prefix": "+",
+   "suffix": "%",
+   "decimals": 0,
+   "at": "w64",
+   "countDur": 1.2,
+   "caption": "QUARTER TO OCT 31, 2026",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w66-0.1",
+   "transition": "fade",
+   "label": "W A L M A R T   C F O",
+   "lines": [
+    {
+     "text": "Ads + memberships:",
+     "fromWord": 69,
+     "size": 84,
+     "y": 520
+    },
+    {
+     "text": "a third of earnings.",
+     "fromWord": 74,
+     "accent": [
+      "third"
+     ],
+     "size": 84,
+     "y": 660
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w79-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "The best thing a store",
+     "fromWord": 81,
+     "size": 84,
+     "y": 520
+    },
+    {
+     "text": "can sell is attention.",
+     "fromWord": 86,
+     "accent": [
+      "attention."
+     ],
+     "size": 84,
+     "y": 660
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w90-0.1",
+   "transition": "fade",
+   "signoff": "Do you notice the ads?",
+   "fromWord": 90,
+   "outro": "Follow for more",
+   "outroWord": 101
+  }
+ ]
+}

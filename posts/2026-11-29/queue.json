@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-29",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "5 THINGS YOU DIDN'T KNOW",
+   "time_utc": "2026-11-29T12:00:00Z",
+   "files": [
+    "posts/2026-11-29/CAROUSEL/1.jpg",
+    "posts/2026-11-29/CAROUSEL/2.jpg",
+    "posts/2026-11-29/CAROUSEL/3.jpg",
+    "posts/2026-11-29/CAROUSEL/4.jpg",
+    "posts/2026-11-29/CAROUSEL/5.jpg",
+    "posts/2026-11-29/CAROUSEL/6.jpg",
+    "posts/2026-11-29/CAROUSEL/7.jpg"
+   ],
+   "caption": "LEGO nearly went broke. Now it keeps 26 cents of every dollar 🧱\n\n5 things you probably didn't know about LEGO:\nIts name comes from the Danish \"leg godt\": play well.\nA 1958 brick still clicks with today's bricks.\nIn 2004 it lost DKK 1.9 billion. In 2014 it passed Mattel as the world's biggest toy company by sales.\nIn 2025 it made DKK 22.0 billion in operating profit, a 26.4% margin.\n\nWhat was your first LEGO set? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: LEGO Group Annual Report 2004; LEGO Group 2025 full-year results (Mar 2026); Britannica; Forbes, Variety, RTE (Sept 2014); Robertson & Breen, Brick by Brick\nPhotos: HartOve / CC BY-SA 4.0 via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #lego #toys #turnaround #entrepreneur #businesslessons #businessstories #5thingsyoudidntknow",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-11-29T18:00:00Z",
+   "files": [
+    "posts/2026-11-29/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-11-29/REEL/reel-cover.jpg",
+   "caption": "Walmart's fastest-growing business isn't groceries. It's ads 📺\n\nIn its fiscal year to Jan 2026, Walmart's global ad business grew 46% to nearly $6.4 billion (incl. Vizio). Total revenue grew 4.7%.\nBrands pay to be seen in the Walmart app, on its website and on Vizio TVs.\nThis month Walmart reported ads up another 25%. Its CFO has said ads and memberships make up roughly a third of earnings.\n\nDo you ever notice the ads while you shop? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Walmart FY2026 Q4 and FY2027 Q3 earnings releases (SEC filings); Walmart Q1 FY2027 earnings call as reported by Yahoo Finance; CNBC (Vizio deal, 2024)\n\n#behindthebrand #business #businessstrategy #walmart #advertising #retail #marketing #entrepreneur #businesslessons #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

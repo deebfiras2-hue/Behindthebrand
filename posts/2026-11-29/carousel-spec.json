@@ -1,0 +1,65 @@
+{
+ "cover": {
+  "pill": "5 THINGS YOU DIDN'T KNOW",
+  "photo": "posts/2026-11-29/src/lego-house.jpg",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "headline": "LEGO nearly went broke. Now it keeps {26 cents} of every dollar.",
+  "hsize": 78,
+  "credit": "Photo: HartOve / CC BY-SA 4.0 via Wikimedia Commons (LEGO House, Billund)",
+  "head_y": 880
+ },
+ "slides": [
+  {
+   "label": "FACT 1 OF 5",
+   "kicker": "THE NAME",
+   "headline": "LEGO means {“play well.”}",
+   "body": "Ole Kirk Christiansen started in *1932* in *Billund, Denmark,* making wooden toys. He built the name from the Danish *“leg godt”* — *play well.* The family company is still based in Billund.",
+   "hsize": 96,
+   "bsize": 48,
+   "source": "Britannica; LEGO Group"
+  },
+  {
+   "label": "FACT 2 OF 5",
+   "kicker": "THE PATENT",
+   "headline": "A {1958} brick still fits.",
+   "body": "The *stud-and-tube* design was patented in *1958.* Bricks made then still *click together* with bricks made today. So every new set works with your *old pile.*",
+   "hsize": 100,
+   "bsize": 50,
+   "source": "Britannica; LEGO Group"
+  },
+  {
+   "label": "FACT 3 OF 5",
+   "kicker": "THE CRASH",
+   "headline": "{DKK 1.9 billion} lost in 2004.",
+   "body": "After years of *expanding far beyond bricks,* LEGO reported a *record loss of DKK 1.9 billion* in *2004.* New CEO *Jørgen Vig Knudstorp* cut costs, sold the *Legoland parks* and went *back to the core brick.*",
+   "hsize": 92,
+   "bsize": 46,
+   "source": "LEGO Annual Report 2004; Robertson & Breen, Brick by Brick"
+  },
+  {
+   "label": "FACT 4 OF 5",
+   "kicker": "THE COMEBACK",
+   "headline": "Bigger than {Mattel.}",
+   "body": "In *2014,* LEGO passed *Mattel* (Barbie, Hot Wheels) as the *world's biggest toy company by sales.* First-half sales: about *$2.03 billion,* helped by *The LEGO Movie.*",
+   "hsize": 104,
+   "bsize": 48,
+   "source": "Forbes; Variety; RTÉ (all Sept 2014)"
+  },
+  {
+   "label": "FACT 5 OF 5",
+   "kicker": "THE MONEY",
+   "headline": "{DKK 22 billion} profit in 2025.",
+   "body": "On *DKK 83.5 billion* of revenue, LEGO's *operating profit* hit a record *DKK 22.0 billion* in *2025.* A margin of *26.4%.* For a company that sells *plastic bricks.*",
+   "hsize": 92,
+   "bsize": 48,
+   "source": "LEGO Group 2025 full-year results (March 2026)"
+  }
+ ],
+ "last": {
+  "headline": "It won by going back to the {brick.}",
+  "body": "LEGO nearly died chasing everything, then thrived by focusing on its core product. What was your first LEGO set?"
+ }
+}
