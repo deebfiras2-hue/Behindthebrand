@@ -1,0 +1,213 @@
+{
+ "id": "hp-printing",
+ "duration": 40.6,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "hp-printing/voice.mp3",
+  "words": "hp-printing/words.json"
+ },
+ "music": {
+  "src": "music/neutral-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 447
+ },
+ "scenes": [
+  {
+   "type": "la-title",
+   "start": 0,
+   "title": "HP makes more profit from printers than computers.",
+   "titleY": 520,
+   "titleSize": 92,
+   "items": [
+    {
+     "kind": "coinStack",
+     "x": 540,
+     "y": 1150,
+     "s": 3.4,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w9-0.1",
+   "title": "PC sales, fiscal 2025",
+   "value": 38.5,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w15",
+   "countDur": 1.2,
+   "caption": "HP PERSONAL SYSTEMS REVENUE",
+   "y": 900,
+   "transition": "fade"
+  },
+  {
+   "type": "la-counter",
+   "start": "w22-0.1",
+   "title": "Printing sales, fiscal 2025",
+   "value": 16.7,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w23",
+   "countDur": 1.2,
+   "caption": "HP PRINTING REVENUE",
+   "y": 900,
+   "transition": "fade"
+  },
+  {
+   "type": "la-counter",
+   "start": "w29-0.1",
+   "title": "Printing profit",
+   "value": 3.1,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w32",
+   "countDur": 1.2,
+   "caption": "EARNINGS FROM OPERATIONS",
+   "y": 900,
+   "transition": "fade"
+  },
+  {
+   "type": "la-counter",
+   "start": "w39-0.1",
+   "title": "PC profit",
+   "value": 2.1,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w42",
+   "countDur": 1.2,
+   "caption": "ON MORE THAN TWICE THE SALES",
+   "y": 900,
+   "transition": "fade"
+  },
+  {
+   "type": "la-reveal",
+   "start": "w45-0.1",
+   "transition": "fade",
+   "label": "T H E   S E C R E T",
+   "lines": [
+    {
+     "text": "Why?",
+     "fromWord": 45,
+     "size": 110,
+     "y": 520
+    },
+    {
+     "text": "Ink.",
+     "fromWord": 46,
+     "accent": [
+      "Ink."
+     ],
+     "size": 150,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w47-0.1",
+   "title": "Ink + toner sales, fiscal 2025",
+   "value": 10.9,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w52",
+   "countDur": 1.2,
+   "caption": "SUPPLIES REVENUE, ALMOST $11B",
+   "y": 900,
+   "transition": "fade"
+  },
+  {
+   "type": "la-flow",
+   "start": "w56-0.1",
+   "transition": "fade",
+   "title": "The doorway and the business",
+   "at": 0.5,
+   "step": 2.2,
+   "dir": "h",
+   "y": 900,
+   "nodes": [
+    {
+     "kind": "sign",
+     "label": "THE PRINTER",
+     "s": 1.5
+    },
+    {
+     "kind": "coinStack",
+     "label": "THE REFILL",
+     "s": 1.5,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w66-0.1",
+   "transition": "fade",
+   "label": "R A Z O R   &   B L A D E S",
+   "lines": [
+    {
+     "text": "The old razor-and-blades",
+     "fromWord": 66,
+     "size": 78,
+     "y": 520
+    },
+    {
+     "text": "trick.",
+     "fromWord": 70,
+     "accent": [
+      "trick."
+     ],
+     "size": 120,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w71-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Own the thing people",
+     "fromWord": 73,
+     "size": 84,
+     "y": 520
+    },
+    {
+     "text": "have to keep buying.",
+     "fromWord": 77,
+     "accent": [
+      "buying."
+     ],
+     "size": 84,
+     "y": 660
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w81-0.1",
+   "transition": "fade",
+   "signoff": "Would you switch to a tank printer?",
+   "fromWord": 81,
+   "outro": "Follow for more",
+   "outroWord": 92
+  }
+ ]
+}

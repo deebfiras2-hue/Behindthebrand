@@ -1,0 +1,56 @@
+{
+ "cover": {
+  "pill": "HOW THEY MAKE MONEY",
+  "photo": "posts/2026-11-30/src/machine.jpg",
+  "focus": [
+   0.5,
+   0.55
+  ],
+  "headline": "AMC keeps {52¢} of your ticket. And {80¢} of your popcorn.",
+  "hsize": 80,
+  "credit": "Photo: Tim Evanson / CC BY-SA 2.0 via Wikimedia Commons (a movie-theater popcorn machine)",
+  "head_y": 800
+ },
+ "slides": [
+  {
+   "label": "HOW THEY MAKE MONEY",
+   "kicker": "THE TICKET",
+   "headline": "Almost half your ticket {leaves} the building.",
+   "body": "In *2025,* AMC collected *$2.65 billion* from ticket sales. It then paid *$1.28 billion* in *film rental costs,* the share that goes to *film distributors.* That leaves about *52 cents* of every ticket dollar.",
+   "hsize": 88,
+   "bsize": 42,
+   "source": "AMC Entertainment, FY2025 results (Feb 2026)"
+  },
+  {
+   "label": "HOW THEY MAKE MONEY",
+   "kicker": "THE SNACKS",
+   "headline": "Popcorn keeps {80¢} on the dollar.",
+   "body": "AMC sold *$1.67 billion* of food and drinks in *2025.* The cost of the products: just *$327 million.* So about *80 cents* of every snack dollar is left over, *before* rent, staff and other costs.",
+   "hsize": 88,
+   "bsize": 42,
+   "source": "AMC Entertainment, FY2025 results (Feb 2026)"
+  },
+  {
+   "label": "HOW THEY MAKE MONEY",
+   "kicker": "THE TWIST",
+   "headline": "Snacks earn {almost as much} as tickets.",
+   "body": "After direct costs: *about $1.38 billion* from tickets, *about $1.34 billion* from food and drinks. And the snack counter did it on *37% less* sales than the box office.",
+   "hsize": 84,
+   "bsize": 42,
+   "source": "Calculated from AMC FY2025 figures"
+  },
+  {
+   "label": "HOW THEY MAKE MONEY",
+   "kicker": "PER PERSON",
+   "headline": "{$7.62} a head. A new record.",
+   "body": "On average, each AMC guest spent *$12.09* on the ticket and *$7.62* on food and drinks in *2025,* both records. Attendance *fell about 2%,* yet snack revenue *still rose* by about 3%.",
+   "hsize": 92,
+   "bsize": 42,
+   "source": "AMC FY2025 results; per-patron figures as reported by AMC"
+  }
+ ],
+ "last": {
+  "headline": "The ticket gets you in. The {snacks} pay the cinema.",
+  "body": "Add-ons can matter as much as the main product. Be honest: do you buy the popcorn?"
+ }
+}
