@@ -1,0 +1,223 @@
+{
+ "id": "rolex-foundation",
+ "duration": 35.2,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "rolex-foundation/voice.mp3",
+  "words": "rolex-foundation/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "la-title",
+   "start": 0,
+   "title": "Nobody owns Rolex.",
+   "titleY": 520,
+   "titleSize": 104,
+   "items": [
+    {
+     "kind": "clock",
+     "x": 540,
+     "y": 1150,
+     "s": 3.6,
+     "at": "w1"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w3-0.1",
+   "transition": "fade",
+   "label": "N O T   A   P E R S O N",
+   "lines": [
+    {
+     "text": "Not a billionaire.",
+     "fromWord": 3,
+     "size": 88,
+     "y": 520
+    },
+    {
+     "text": "Not shareholders.",
+     "fromWord": 6,
+     "size": 88,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w8-0.1",
+   "transition": "fade",
+   "label": "T H E   O W N E R",
+   "lines": [
+    {
+     "text": "A charity does.",
+     "fromWord": 8,
+     "accent": [
+      "charity"
+     ],
+     "size": 104,
+     "y": 600
+    }
+   ]
+  },
+  {
+   "type": "la-flow",
+   "start": "w11-0.1",
+   "transition": "fade",
+   "title": "1940s: the shares move",
+   "at": 0.4,
+   "step": 1.9,
+   "dir": "h",
+   "y": 900,
+   "nodes": [
+    {
+     "kind": "person",
+     "label": "HANS WILSDORF",
+     "s": 1.3
+    },
+    {
+     "kind": "contract",
+     "label": "FOUNDATION",
+     "s": 1.5
+    },
+    {
+     "kind": "clock",
+     "label": "ROLEX",
+     "s": 1.5,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w28-0.1",
+   "transition": "fade",
+   "label": "W I L S D O R F   D I E S",
+   "lines": [
+    {
+     "text": "1960",
+     "fromWord": 32,
+     "accent": [
+      "1960"
+     ],
+     "size": 210,
+     "y": 560
+    },
+    {
+     "text": "The foundation takes full control.",
+     "fromWord": 34,
+     "size": 58,
+     "y": 850
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w38-0.1",
+   "transition": "fade",
+   "title": "Rolex sales, 2023 (est.)",
+   "value": 11.5,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w44",
+   "countDur": 1.4,
+   "caption": "MORGAN STANLEY / LUXECONSULT ESTIMATE",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w54-0.1",
+   "transition": "fade",
+   "label": "V S   T H E   R E S T",
+   "lines": [
+    {
+     "text": "More than five rivals",
+     "fromWord": 54,
+     "size": 80,
+     "y": 520
+    },
+    {
+     "text": "combined.",
+     "fromWord": 59,
+     "accent": [
+      "combined."
+     ],
+     "size": 130,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w64-0.1",
+   "transition": "fade",
+   "label": "N O   P R E S S U R E",
+   "lines": [
+    {
+     "text": "No stock market.",
+     "fromWord": 64,
+     "size": 88,
+     "y": 520
+    },
+    {
+     "text": "No investors to please.",
+     "fromWord": 67,
+     "accent": [
+      "please."
+     ],
+     "size": 88,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w71-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Owning less can help",
+     "fromWord": 73,
+     "size": 80,
+     "y": 520
+    },
+    {
+     "text": "a brand last longer.",
+     "fromWord": 77,
+     "accent": [
+      "longer."
+     ],
+     "size": 80,
+     "y": 660
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w81-0.1",
+   "transition": "fade",
+   "signoff": "Own it, or protect it forever?",
+   "fromWord": 81,
+   "outro": "Follow for more",
+   "outroWord": 91,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}
