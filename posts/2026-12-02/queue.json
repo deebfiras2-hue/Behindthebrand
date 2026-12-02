@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-02",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "FOUNDER STORY",
+   "time_utc": "2026-12-02T12:00:00Z",
+   "files": [
+    "posts/2026-12-02/CAROUSEL/1.jpg",
+    "posts/2026-12-02/CAROUSEL/2.jpg",
+    "posts/2026-12-02/CAROUSEL/3.jpg",
+    "posts/2026-12-02/CAROUSEL/4.jpg",
+    "posts/2026-12-02/CAROUSEL/5.jpg",
+    "posts/2026-12-02/CAROUSEL/6.jpg"
+   ],
+   "caption": "Nike paid $35 for the Swoosh. Then came the twist 👟\n\nIn 1971, Nike (then Blue Ribbon Sports) needed a mark for its own shoes. Portland State design student Carolyn Davidson sent an invoice for $35.\nIn 1983, Nike gave her a gold Swoosh ring and 500 shares of stock.\nNike's revenue in fiscal 2025: $46.3 billion.\n\nWould you have paid her more than $35? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Nike (about.nike.com); CNBC (2018); ESPN (2016); Britannica; Nike FY2025 Form 10-K\n\n#behindthebrand #business #businessstrategy #nike #swoosh #founderstory #branding #entrepreneur #logo #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-02T18:00:00Z",
+   "files": [
+    "posts/2026-12-02/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-02/REEL/reel-cover.jpg",
+   "caption": "Most of Domino's revenue isn't from selling pizza 🍕\n\nIt comes from selling dough, cheese and supplies to its own franchisees.\nIn 2025, Domino's made $4.94 billion in revenue. About $2.99 billion (roughly 60%) came from its supply chain business.\nAlmost every store is run by a franchisee, so Domino's is paid before the pizza is even baked.\n\nWould you rather own the pizza shop, or the dough supplier? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Domino's Pizza fiscal 2025 results (Feb 2026); Domino's Form 10-K (FY2024)\n\n#behindthebrand #business #businessstrategy #dominos #pizza #franchise #supplychain #entrepreneur #businesslessons #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

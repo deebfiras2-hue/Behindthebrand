@@ -136,5 +136,19 @@
   "angle": "owned by Hans Wilsdorf Foundation, no shareholders, ~$11.5B sales",
   "series": "reel",
   "format": "reel"
+ },
+ {
+  "date": "2026-12-02",
+  "brand": "Nike",
+  "angle": "founder story: $35 Swoosh, Carolyn Davidson, 1983 shares",
+  "series": "FOUNDER STORY",
+  "format": "carousel"
+ },
+ {
+  "date": "2026-12-02",
+  "brand": "Domino's",
+  "angle": "supply chain ~60% of revenue; franchisees buy dough/supplies",
+  "series": "reel",
+  "format": "reel"
  }
 ]

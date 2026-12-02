@@ -1,0 +1,226 @@
+{
+ "id": "domino-supply",
+ "duration": 34.5,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "domino-supply/voice.mp3",
+  "words": "domino-supply/words.json"
+ },
+ "music": {
+  "src": "music/neutral-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "label": "D O M I N O ' S",
+   "lines": [
+    {
+     "text": "Most of Domino's",
+     "fromWord": 0,
+     "size": 84,
+     "y": 500
+    },
+    {
+     "text": "revenue isn't from",
+     "fromWord": 2,
+     "size": 84,
+     "y": 650
+    },
+    {
+     "text": "selling pizza.",
+     "fromWord": 6,
+     "accent": [
+      "pizza."
+     ],
+     "size": 96,
+     "y": 800
+    }
+   ],
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 540,
+     "y": 1500,
+     "s": 2.6,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "type": "la-flow",
+   "start": "w9-0.1",
+   "transition": "fade",
+   "title": "Where the money starts",
+   "at": 0.3,
+   "step": 1.5,
+   "dir": "h",
+   "y": 900,
+   "nodes": [
+    {
+     "kind": "office",
+     "label": "DOMINO'S SUPPLY",
+     "s": 1.3,
+     "accent": true
+    },
+    {
+     "kind": "storefront",
+     "label": "FRANCHISEE",
+     "s": 1.3
+    },
+    {
+     "kind": "oven",
+     "label": "PIZZA",
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w18-0.1",
+   "transition": "fade",
+   "title": "Domino's revenue, 2025",
+   "value": 4.9,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w23",
+   "countDur": 1.4,
+   "caption": "DOMINO'S FY2025 RESULTS",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w30-0.1",
+   "transition": "fade",
+   "title": "From its supply chain",
+   "value": 60,
+   "suffix": "%",
+   "decimals": 0,
+   "at": "w31",
+   "countDur": 1.3,
+   "caption": "SUPPLY CHAIN ≈ 60% OF REVENUE, 2025",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w40-0.1",
+   "transition": "fade",
+   "label": "W H A T   I T   S E L L S",
+   "lines": [
+    {
+     "text": "Dough.",
+     "fromWord": 40,
+     "size": 120,
+     "y": 480
+    },
+    {
+     "text": "Cheese.",
+     "fromWord": 41,
+     "size": 120,
+     "y": 650
+    },
+    {
+     "text": "Supplies.",
+     "fromWord": 43,
+     "accent": [
+      "Supplies."
+     ],
+     "size": 120,
+     "y": 820
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w44-0.1",
+   "transition": "fade",
+   "label": "T H E   S T O R E S",
+   "lines": [
+    {
+     "text": "Almost every store",
+     "fromWord": 45,
+     "size": 84,
+     "y": 520
+    },
+    {
+     "text": "is a franchise.",
+     "fromWord": 48,
+     "accent": [
+      "franchise."
+     ],
+     "size": 104,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w53-0.1",
+   "transition": "fade",
+   "label": "T H E   T W I S T",
+   "lines": [
+    {
+     "text": "Paid before",
+     "fromWord": 54,
+     "size": 96,
+     "y": 520
+    },
+    {
+     "text": "the pizza is baked.",
+     "fromWord": 56,
+     "accent": [
+      "baked."
+     ],
+     "size": 96,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w65-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Own the supply,",
+     "fromWord": 67,
+     "size": 96,
+     "y": 520
+    },
+    {
+     "text": "not just the brand.",
+     "fromWord": 70,
+     "accent": [
+      "brand."
+     ],
+     "size": 96,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w74-0.1",
+   "transition": "fade",
+   "signoff": "Pizza shop or dough supplier?",
+   "fromWord": 74,
+   "outro": "Follow for more",
+   "outroWord": 85,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}

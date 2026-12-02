@@ -1,0 +1,21 @@
+{
+ "cover": {"pill":"FOUNDER STORY","hero":"35","hero_cur":"$","hero_size":380,"hero_y":230,
+  "label":"WHAT NIKE PAID FOR THE SWOOSH",
+  "headline":"The logo of a {$46 billion-a-year} company cost less than dinner."},
+ "slides": [
+  {"label":"FOUNDER STORY","kicker":"1964","headline":"A runner and his coach {shook hands.}",
+   "body":"Runner *Phil Knight* and Oregon coach *Bill Bowerman* started *Blue Ribbon Sports,* reportedly with *$500 each.* They imported *Onitsuka Tiger* shoes from Japan, and Knight sold them from the *trunk of his car* at track meets.",
+   "hsize":88,"bsize":42,"source":"Nike (about.nike.com); Britannica"},
+  {"label":"FOUNDER STORY","kicker":"THE TURNING POINT","headline":"By 1971, they needed {their own brand.}",
+   "body":"The partnership with *Onitsuka* was breaking down, so Blue Ribbon had to stand on its own. It picked the name *Nike,* after the Greek goddess of *victory,* and Nike says it needed a *mark* for its own shoes. Fast.",
+   "hsize":88,"bsize":42,"source":"Nike (about.nike.com); Britannica"},
+  {"label":"FOUNDER STORY","kicker":"THE $35","headline":"A student drew it for {$35.}",
+   "body":"*Carolyn Davidson* was a *Portland State* graphic design student. She sent Knight an *invoice for $35,* reportedly for about *17 hours* of work. That is the *Swoosh.* Nike's first big showing with it came at the *1972* Boston Marathon.",
+   "hsize":88,"bsize":42,"source":"Nike (about.nike.com); CNBC (2018); ESPN (2016)"},
+  {"label":"FOUNDER STORY","kicker":"THE TWIST","headline":"Nike later {paid her again.}",
+   "body":"In *1983,* Nike gave Davidson a *gold Swoosh ring* and *500 shares* of stock. Stock splits have multiplied that holding many times over. Nike's revenue in *fiscal 2025* was *$46.3 billion.*",
+   "hsize":88,"bsize":42,"source":"CNBC (2018); ESPN (2016); Nike FY2025 Form 10-K"}
+ ],
+ "last": {"headline":"The best brand assets start {small} and grow with the story.",
+  "body":"A $35 sketch became one of the most recognised marks on Earth. Would you have paid her more than $35?"}
+}
