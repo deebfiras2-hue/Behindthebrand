@@ -1,0 +1,25 @@
+{
+ "cover": {"photo":"posts/2026-12-03/src/birkin1.jpg","focus":[0.42,0.45],"pill":"WHY IT COSTS THAT",
+  "hero":"10.1M","hero_cur":"$","hero_size":200,
+  "headline":"Hermès won't let you just buy this bag. {That's the strategy.}","hsize":74,
+  "credit":"Photo: Theorb / Public domain via Wikimedia Commons","head_y":700},
+ "slides": [
+  {"label":"WHY IT COSTS THAT","kicker":"THE DEAL","headline":"Ask for a Birkin. {The answer is usually no.}",
+   "body":"It isn't on the *Hermès website,* and stores typically have *none to sell.* Buyers are reportedly expected to build a *purchase history* first, with scarves, shoes and homeware. The bag is *rationed.*",
+   "hsize":90,"bsize":42,"source":"The Fashion Law; Brut; Sotheby's"},
+  {"label":"WHY IT COSTS THAT","kicker":"THE ORIGIN","headline":"It started with {a chat on a plane.}",
+   "body":"Actress *Jane Birkin* reportedly sat next to Hermès chief *Jean-Louis Dumas* on a Paris–London flight and complained she couldn't find a bag she liked. He offered to make her one *with pockets.* Hermès gave her the prototype in *1985.*",
+   "hsize":90,"bsize":42,"source":"Smithsonian Magazine; Sotheby's; Britannica"},
+  {"label":"WHY IT COSTS THAT","kicker":"THE SUPPLY","headline":"Each bag is {made by one artisan.}",
+   "body":"Hermès says every Birkin is *handcrafted by a single artisan.* Estimates run from *18 hours* up to far more per bag, so Hermès can't just make *more.* Rare supply keeps the *demand* burning.",
+   "hsize":90,"bsize":42,"source":"Britannica; CBS News (60 Minutes); Hermès"},
+  {"label":"WHY IT COSTS THAT","kicker":"THE MONEY","headline":"Saying no is {very profitable.}",
+   "body":"In *2025,* Hermès sold *€16.0 billion* of goods. Its recurring operating margin was *41%,* up from *40.5%* in 2024. Almost *41 cents* of every euro of sales was operating profit.",
+   "hsize":96,"bsize":44,"source":"Hermès 2025 full-year results (Feb 2026)"},
+  {"label":"WHY IT COSTS THAT","kicker":"THE PROOF","headline":"The first Birkin sold for {$10.1 million.}",
+   "body":"In *July 2025,* Sotheby's Paris sold Jane Birkin's *1985 prototype* for *€8.6 million* (about $10.1 million), the most expensive handbag ever sold at auction. It was reportedly *expected* to fetch only six figures.",
+   "hsize":96,"bsize":42,"source":"Sotheby's; AP; Irish Times (July 2025)"}
+ ],
+ "last": {"headline":"When something is {hard to get,} people want it more.",
+  "body":"Hermès doesn't chase demand. It keeps supply tight and lets the waiting do the marketing. Which would you rather own: a Birkin, or the company that makes them?"}
+}

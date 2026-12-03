@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-03",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "WHY IT COSTS THAT",
+   "time_utc": "2026-12-03T12:00:00Z",
+   "files": [
+    "posts/2026-12-03/CAROUSEL/1.jpg",
+    "posts/2026-12-03/CAROUSEL/2.jpg",
+    "posts/2026-12-03/CAROUSEL/3.jpg",
+    "posts/2026-12-03/CAROUSEL/4.jpg",
+    "posts/2026-12-03/CAROUSEL/5.jpg",
+    "posts/2026-12-03/CAROUSEL/6.jpg",
+    "posts/2026-12-03/CAROUSEL/7.jpg"
+   ],
+   "caption": "Hermès makes a 41% operating margin by saying no 👜\n\nYou can't just buy a Birkin. It isn't on the website, stores typically have none to sell, and buyers are reportedly expected to build a purchase history first.\nEach bag is handcrafted by a single artisan, so supply stays tight.\nIn 2025, Hermès sold €16.0 billion of goods at a 41% recurring operating margin.\nIn July 2025, Jane Birkin's 1985 prototype sold at Sotheby's Paris for €8.6 million (about $10.1 million).\n\nWould you rather own a Birkin, or the company that makes them? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Hermès 2025 full-year results (Feb 2026); Sotheby's; AP; Irish Times (July 2025); Smithsonian Magazine; Britannica; The Fashion Law; CBS News\nPhotos: Theorb / Public domain via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #hermes #birkin #luxury #pricing #scarcity #marketing #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-03T18:00:00Z",
+   "files": [
+    "posts/2026-12-03/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-03/REEL/reel-cover.jpg",
+   "caption": "Visa made $23.5 billion in profit and never lent anyone a cent 💳\n\nVisa isn't a bank. It doesn't issue your card, and your bank (not Visa) takes the risk if you don't pay.\nVisa runs the network and earns fees on the payments flowing through it.\nIn fiscal 2026, that added up to $45.9 billion in net revenue and $23.5 billion in GAAP net income.\n\nWould you rather run the bank, or the network? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Visa fiscal 2026 results (Oct 2026); Visa Form 10-K (fiscal 2025)\n\n#behindthebrand #business #businessstrategy #visa #payments #fintech #creditcard #entrepreneur #businesslessons #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}
