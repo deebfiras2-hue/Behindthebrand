@@ -1,0 +1,25 @@
+{
+ "cover": {"photo":"posts/2026-12-04/src/kodak_bldg.jpg","focus":[0.74,0.3],"pill":"BIG FAILS",
+  "hero":"1975","hero_size":220,
+  "headline":"Kodak invented the digital camera. {Then shelved it.}","hsize":72,
+  "credit":"Photo: Warren LeMay / CC BY-SA 2.0 via Wikimedia Commons","head_y":690},
+ "slides": [
+  {"label":"BIG FAILS","kicker":"THE INVENTION","headline":"A Kodak engineer built it in {1975.}",
+   "body":"Engineer *Steve Sasson* built the first digital camera: about *8 pounds,* black-and-white, *0.01 megapixels,* saving to a *cassette tape.* Kodak had the future in a toaster-sized box.",
+   "hsize":90,"bsize":42,"source":"IEEE Spectrum; NBC News; TechRadar"},
+  {"label":"BIG FAILS","kicker":"THE REACTION","headline":"Management saw {no market.}",
+   "body":"Executives reportedly didn't see a market for it. Sasson later told *The New York Times* they were convinced nobody would want to look at pictures *on a TV.* The patent came in *1978.* No product followed.",
+   "hsize":96,"bsize":42,"source":"IEEE Spectrum; The New York Times (via Business Insider)"},
+  {"label":"BIG FAILS","kicker":"THE LATE MOVE","headline":"The first camera went on sale in {1991.}",
+   "body":"Kodak's first commercial digital system, the *DCS 100,* was a *professional* camera. That was *16 years* after Sasson's prototype. Meanwhile, film was still the profit machine, and digital threatened it.",
+   "hsize":90,"bsize":42,"source":"TechRadar; IEEE Spectrum"},
+  {"label":"BIG FAILS","kicker":"THE FALL","headline":"In 2012 Kodak {filed for bankruptcy.}",
+   "body":"On *January 19, 2012,* Kodak filed for *Chapter 11.* The filing listed *$5.1 billion* of assets against *$6.75 billion* of debts. It arranged a *$950 million* loan to keep operating.",
+   "hsize":90,"bsize":42,"source":"Reuters; ABC News; Engadget (Jan 2012)"},
+  {"label":"BIG FAILS","kicker":"THE AFTERMATH","headline":"From {120,000} workers to {8,500.}",
+   "body":"Kodak had about *120,000* employees in *1973.* It exited bankruptcy in *2013* with around *8,500.* Its digital imaging patents sold for about *$525 million* in *2012.*",
+   "hsize":96,"bsize":42,"source":"Kodak spokesman via Taipei Times (2013); IEEE Spectrum; Law.com (Dec 2012)"}
+ ],
+ "last": {"headline":"Protecting today's profits can {kill tomorrow's.}",
+  "body":"Kodak didn't miss the technology. It invented it. It hesitated because the new thing threatened the old money. Would you have killed your own best product?"}
+}

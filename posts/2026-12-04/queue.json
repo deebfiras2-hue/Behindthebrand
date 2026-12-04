@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "BIG FAILS",
+   "time_utc": "2026-12-04T12:00:00Z",
+   "files": [
+    "posts/2026-12-04/CAROUSEL/1.jpg",
+    "posts/2026-12-04/CAROUSEL/2.jpg",
+    "posts/2026-12-04/CAROUSEL/3.jpg",
+    "posts/2026-12-04/CAROUSEL/4.jpg",
+    "posts/2026-12-04/CAROUSEL/5.jpg",
+    "posts/2026-12-04/CAROUSEL/6.jpg",
+    "posts/2026-12-04/CAROUSEL/7.jpg"
+   ],
+   "caption": "Kodak invented the digital camera in 1975. Then it shelved it 📷\n\nA Kodak engineer built the first digital camera: about 8 pounds, black-and-white, 0.01 megapixels.\nExecutives reportedly saw no market for it, and the patent came in 1978.\nKodak's first commercial digital system, the DCS 100, arrived in 1991.\nIn January 2012, Kodak filed for Chapter 11 with $5.1 billion of assets against $6.75 billion of debts.\n\nWould you have killed your own best product? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: IEEE Spectrum; NBC News; TechRadar; The New York Times (via Business Insider); Reuters; ABC News; Engadget; Law.com; Taipei Times\nPhotos: Warren LeMay / CC BY-SA 2.0 via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #kodak #digitalcamera #innovation #bigfails #entrepreneur #businesslessons #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-04T18:00:00Z",
+   "files": [
+    "posts/2026-12-04/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-04/REEL/reel-cover.jpg",
+   "caption": "Zara's owner made €6.2 billion in profit and spends almost nothing on ads 👗\n\nBain has estimated Zara's advertising at under 0.5% of sales, against around 4% at H&M.\nInstead, Zara makes small batches and restocks its stores twice a week.\nIn fiscal 2025, Inditex sold nearly €40 billion of clothes.\n\nWould you rather wait for a sale, or buy it now? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Inditex FY2025 results (Mar 2026); Bain & Company; Harvard D3 case studies\n\n#behindthebrand #business #businessstrategy #zara #inditex #fashion #retail #marketing #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

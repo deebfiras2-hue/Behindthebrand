@@ -1,0 +1,204 @@
+{
+ "id": "zara-speed",
+ "duration": 34.4,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "zara-speed/voice.mp3",
+  "words": "zara-speed/words.json"
+ },
+ "music": {
+  "src": "music/curious-2.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "la-counter",
+   "start": 0,
+   "title": "Inditex's profit",
+   "value": 6.2,
+   "prefix": "€",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w3",
+   "countDur": 1.3,
+   "caption": "INDITEX NET PROFIT, FY2025",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w12-0.1",
+   "transition": "fade",
+   "label": "N O   B I G   A D   B U D G E T",
+   "lines": [
+    {
+     "text": "It spends almost",
+     "fromWord": 13,
+     "size": 96,
+     "y": 520
+    },
+    {
+     "text": "nothing on ads.",
+     "fromWord": 16,
+     "accent": [
+      "ads."
+     ],
+     "size": 104,
+     "y": 680
+    }
+   ],
+   "items": [
+    {
+     "kind": "banknote",
+     "x": 540,
+     "y": 1380,
+     "s": 3,
+     "at": "w14"
+    },
+    {
+     "kind": "cross",
+     "x": 540,
+     "y": 1380,
+     "s": 3,
+     "at": "w17"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w19-0.1",
+   "transition": "fade",
+   "title": "Zara's ad spend",
+   "value": 0.5,
+   "prefix": "<",
+   "suffix": "%",
+   "decimals": 1,
+   "at": "w25",
+   "countDur": 1.0,
+   "caption": "ZARA ADS, % OF SALES (BAIN ESTIMATE)",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w31-0.1",
+   "transition": "fade",
+   "title": "H&M's ad spend",
+   "value": 4,
+   "prefix": "~",
+   "suffix": "%",
+   "decimals": 0,
+   "at": "w35",
+   "countDur": 1.0,
+   "caption": "H&M ADS, % OF SALES (BAIN ESTIMATE)",
+   "y": 900
+  },
+  {
+   "type": "la-flow",
+   "start": "w37-0.1",
+   "transition": "fade",
+   "title": "What Zara does instead",
+   "at": 0.3,
+   "step": 1.3,
+   "dir": "h",
+   "y": 900,
+   "nodes": [
+    {
+     "kind": "shop",
+     "label": "SMALL BATCHES",
+     "s": 1.3
+    },
+    {
+     "kind": "van",
+     "label": "RESTOCK TWICE A WEEK",
+     "s": 1.3
+    },
+    {
+     "kind": "priceTag",
+     "label": "YOU BUY NOW",
+     "s": 1.3,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w49-0.1",
+   "transition": "fade",
+   "label": "S P E E D",
+   "lines": [
+    {
+     "text": "Like something?",
+     "fromWord": 50,
+     "size": 100,
+     "y": 520
+    },
+    {
+     "text": "Buy it now.",
+     "fromWord": 54,
+     "accent": [
+      "now."
+     ],
+     "size": 116,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w58-0.1",
+   "transition": "fade",
+   "title": "Inditex's sales",
+   "value": 39.9,
+   "prefix": "€",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w65",
+   "countDur": 1.4,
+   "caption": "INDITEX NET SALES, FY2025",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w70-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Speed can sell",
+     "fromWord": 72,
+     "size": 100,
+     "y": 520
+    },
+    {
+     "text": "better than ads.",
+     "fromWord": 75,
+     "accent": [
+      "ads."
+     ],
+     "size": 104,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w78-0.1",
+   "transition": "fade",
+   "signoff": "Wait for a sale, or buy it now?",
+   "fromWord": 78,
+   "outro": "Follow for more",
+   "outroWord": 89,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}
