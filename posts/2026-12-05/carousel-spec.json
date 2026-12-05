@@ -1,0 +1,111 @@
+{
+ "cover": {
+  "pill": "BRAND VS BRAND",
+  "hero": "90M",
+  "hero_cur": "$",
+  "hero_size": 330,
+  "hero_y": 230,
+  "label": "AIRBNB vs MARRIOTT",
+  "headline": "Airbnb owns no hotels. Marriott owns almost none. {Their profits: $90M apart.}"
+ },
+ "slides": [
+  {
+   "label": "ROUND 1: SIZE",
+   "kicker": "END OF 2025",
+   "headline": "Airbnb wins on {choice.}",
+   "kind": "vs",
+   "vs": [
+    "Airbnb",
+    "Marriott"
+   ],
+   "rows": [
+    [
+     [
+      "LISTINGS",
+      "vs ROOMS"
+     ],
+     "9M+",
+     "1.78M",
+     0
+    ],
+    [
+     [
+      "COUNTRIES"
+     ],
+     "220+",
+     "145",
+     0
+    ]
+   ],
+   "body": "Airbnb lists *millions* more places (homes included). So it must earn more, right?",
+   "hsize": 84,
+   "bsize": 38,
+   "source": "Airbnb FY2025 10-K; Marriott FY2025 10-K",
+   "rowh": 150
+  },
+  {
+   "label": "ROUND 2: MONEY",
+   "kicker": "THE TWIST",
+   "headline": "Half the revenue. {Same profit,} nearly.",
+   "kind": "vs",
+   "vs": [
+    "Airbnb",
+    "Marriott"
+   ],
+   "rows": [
+    [
+     [
+      "REVENUE"
+     ],
+     "$12.2B",
+     "$26.2B",
+     1
+    ],
+    [
+     [
+      "NET INCOME"
+     ],
+     "$2.5B",
+     "$2.6B",
+     1
+    ]
+   ],
+   "body": "Marriott wins by about *$90 million* on twice the revenue.",
+   "hsize": 80,
+   "bsize": 42,
+   "source": "Airbnb and Marriott full-year 2025 results (Feb 2026)",
+   "rowh": 150
+  },
+  {
+   "label": "THE FINE PRINT",
+   "kicker": "TO BE FAIR",
+   "headline": "Marriott's revenue is {mostly pass-through.}",
+   "body": "Only about *$5.4 billion* of Marriott's $26.2 billion is *fees.* Most of the rest is costs at managed hotels that *owners reimburse.* Both earn from *fees on other people's property.*",
+   "hsize": 84,
+   "bsize": 40,
+   "source": "Marriott FY2025 10-K (gross fee revenues $5.4B)"
+  },
+  {
+   "label": "WHY #1: AIRBNB",
+   "kicker": "THE AIRBNB MODEL",
+   "headline": "Airbnb sells {the match,} not the bed.",
+   "body": "*Hosts* own the homes. Airbnb takes a *cut* of each booking. At the end of 2025 it had about *8,200 employees* and over *5 million hosts.* Almost no buildings. Almost no housekeeping.",
+   "hsize": 90,
+   "bsize": 40,
+   "source": "Airbnb FY2025 10-K; Airbnb Q4 2025 results"
+  },
+  {
+   "label": "WHY #2: MARRIOTT",
+   "kicker": "THE MARRIOTT MODEL",
+   "headline": "Marriott sells {the brand,} not the building.",
+   "body": "It *owns or leases* less than *1%* of its hotels. Owners pay *franchise fees* (about $3.3B in 2025), *management fees* (about $1.3B) and *incentive fees* (about $0.8B).",
+   "hsize": 84,
+   "bsize": 40,
+   "source": "Marriott FY2025 10-K"
+  }
+ ],
+ "last": {
+  "headline": "The best business can {own nothing} and still win.",
+  "body": "One platform and one hotel giant, both profiting from rooms they don't own. Which would you rather run: Airbnb's marketplace or Marriott's brand? Team Airbnb or team Marriott?"
+ }
+}

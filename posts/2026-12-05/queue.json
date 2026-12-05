@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "BRAND VS BRAND",
+   "time_utc": "2026-12-05T12:00:00Z",
+   "files": [
+    "posts/2026-12-05/CAROUSEL/1.jpg",
+    "posts/2026-12-05/CAROUSEL/2.jpg",
+    "posts/2026-12-05/CAROUSEL/3.jpg",
+    "posts/2026-12-05/CAROUSEL/4.jpg",
+    "posts/2026-12-05/CAROUSEL/5.jpg",
+    "posts/2026-12-05/CAROUSEL/6.jpg",
+    "posts/2026-12-05/CAROUSEL/7.jpg"
+   ],
+   "caption": "Airbnb owns no hotels. Marriott owns almost none. Their profits are $90M apart 🏨\n\nIn 2025, Airbnb earned $2.5B net income on $12.2B of revenue.\nMarriott earned $2.6B on $26.2B, but only about $5.4B of that is fees.\nAirbnb has 9M+ listings. Marriott has about 1.78M rooms.\nBoth make money from other people's property.\n\nTeam Airbnb or team Marriott? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Airbnb FY2025 10-K and Q4 2025 results; Marriott FY2025 10-K and Q4 2025 results\n\n#behindthebrand #business #businessstrategy #airbnb #marriott #hotels #travel #brandvsbrand #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-05T18:00:00Z",
+   "files": [
+    "posts/2026-12-05/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-05/REEL/reel-cover.jpg",
+   "caption": "Red Bull sold almost 14 billion cans in 2025. That's more than one for every person on Earth 🥫\n\nSales hit €12.2 billion, with under 22,000 employees.\nThat's over half a million euros of sales per employee.\nAnd it owns two Formula One teams. The can is the ticket, the brand is the product.\n\nWould you pay more for a brand you love? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Red Bull Company (2025 results); Bloomberg (Jan 2026); Red Bull company page (F1 teams)\n\n#behindthebrand #business #businessstrategy #redbull #marketing #branding #formula1 #entrepreneur #energydrink #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

@@ -121,7 +121,7 @@ def inner(spec, n, total):
                     col = GREEN if win==i else INK
                     d.text((x,y),v,font=gel(spec.get("vsize",64)),fill=col)
                     if win==i: spaced(d,(x,y+84),"WINNER",barlow(22,True),GREEN,4)
-                y += 190; d.line((M,y-30,W-M,y-30),fill=RULE,width=2)
+                y += spec.get("rowh",190); d.line((M,y-(spec.get("rowh",190)-160),W-M,y-(spec.get("rowh",190)-160)),fill=RULE,width=2)
         if kind == "rows":
             for left, right in spec["rows"]:
                 fl = gel(spec.get("lsize",56))
