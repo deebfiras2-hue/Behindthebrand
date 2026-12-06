@@ -1,0 +1,198 @@
+{
+ "id": "apple-services",
+ "duration": 36.2,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "apple-services/voice.mp3",
+  "words": "apple-services/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 100
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "T H E   I P H O N E   M A K E R",
+   "lines": [
+    {
+     "text": "Apple sells iPhones.",
+     "fromWord": 0,
+     "size": 80,
+     "y": 520
+    },
+    {
+     "text": "That's not its best money.",
+     "fromWord": 3,
+     "accent": [
+      "money."
+     ],
+     "size": 66,
+     "y": 660
+    }
+   ],
+   "items": [
+    {
+     "kind": "phone",
+     "x": 540,
+     "y": 1330,
+     "s": 3.2,
+     "at": "w1"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w11-0.1",
+   "transition": "fade",
+   "title": "Services, 2025",
+   "value": 26,
+   "prefix": "",
+   "suffix": "%",
+   "decimals": 0,
+   "at": "w24",
+   "countDur": 1.2,
+   "caption": "SERVICES = SHARE OF APPLE SALES, FY2025",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w29-0.1",
+   "transition": "fade",
+   "title": "Services, 2025",
+   "value": 42,
+   "prefix": "",
+   "suffix": "%",
+   "decimals": 0,
+   "at": "w32",
+   "countDur": 1.2,
+   "caption": "SERVICES = SHARE OF GROSS PROFIT",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w38-0.1",
+   "transition": "fade",
+   "title": "Services keep",
+   "value": 75,
+   "prefix": "",
+   "suffix": "¢",
+   "decimals": 0,
+   "at": "w42",
+   "countDur": 1.2,
+   "caption": "KEPT FROM EACH $1 OF SERVICES SALES",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w47-0.1",
+   "transition": "fade",
+   "title": "Products keep",
+   "value": 37,
+   "prefix": "",
+   "suffix": "¢",
+   "decimals": 0,
+   "at": "w49",
+   "countDur": 1.2,
+   "caption": "KEPT FROM EACH $1 OF PRODUCT SALES",
+   "y": 900
+  },
+  {
+   "type": "la-flow",
+   "start": "w51-0.1",
+   "transition": "fade",
+   "title": "The Apple model",
+   "at": 0.3,
+   "step": 1.5,
+   "dir": "h",
+   "y": 900,
+   "nodes": [
+    {
+     "kind": "phone",
+     "label": "THE IPHONE",
+     "s": 1.3
+    },
+    {
+     "kind": "door",
+     "label": "THE DOORWAY",
+     "s": 1.3
+    },
+    {
+     "kind": "coin",
+     "label": "THE RENT",
+     "s": 1.3,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w62-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Sell it once,",
+     "fromWord": 64,
+     "size": 100,
+     "y": 520
+    },
+    {
+     "text": "get paid every month.",
+     "fromWord": 67,
+     "accent": [
+      "month."
+     ],
+     "size": 92,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w72-0.1",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "The product,",
+     "fromWord": 75,
+     "size": 100,
+     "y": 520
+    },
+    {
+     "text": "or the subscription?",
+     "fromWord": 78,
+     "accent": [
+      "subscription?"
+     ],
+     "size": 92,
+     "y": 680
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w81-0.1",
+   "transition": "fade",
+   "signoff": "Product or subscription?",
+   "fromWord": 81,
+   "outro": "Follow for more",
+   "outroWord": 84,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}

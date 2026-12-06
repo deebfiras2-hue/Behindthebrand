@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "5 THINGS YOU DIDN'T KNOW",
+   "time_utc": "2026-12-06T12:00:00Z",
+   "files": [
+    "posts/2026-12-06/CAROUSEL/1.jpg",
+    "posts/2026-12-06/CAROUSEL/2.jpg",
+    "posts/2026-12-06/CAROUSEL/3.jpg",
+    "posts/2026-12-06/CAROUSEL/4.jpg",
+    "posts/2026-12-06/CAROUSEL/5.jpg",
+    "posts/2026-12-06/CAROUSEL/6.jpg",
+    "posts/2026-12-06/CAROUSEL/7.jpg"
+   ],
+   "caption": "Nintendo sold playing cards in 1889. Last year it made ¥360 billion in operating profit 🎮\n\nIt started as a Kyoto card shop, tried instant rice and taxis, then found games.\nIts old-tech rule: use cheap, proven parts in new ways. The Game Boy family sold about 118 million.\nThe Switch passed 155 million, and Switch 2 sold 19.86 million in its first fiscal year.\nSales in the year to March 2026: ¥2.31 trillion.\n\nWhich Nintendo game would you save forever? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Nintendo FY2025-26 results (May 2026); Kyodo; Inc.; TechRadar; Nintendo Life\nPhotos: Public domain via Wikimedia Commons (early Nintendo card shop, Kyoto)\n\n#behindthebrand #business #businessstrategy #nintendo #gaming #videogames #history #entrepreneur #5things #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-06T18:00:00Z",
+   "files": [
+    "posts/2026-12-06/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-06/REEL/reel-cover.jpg",
+   "caption": "Apple makes only 26% of its sales from services. But they bring in 42% of gross profit 🍎\n\nIn fiscal 2025, Apple's services (App Store, iCloud, AppleCare and more) earned $109.2B.\nGross margin on services: 75.4%. On products: 36.8%.\nServices made $82.3B of gross profit, out of $195.2B in total.\nThe iPhone is the doorway. The services are the rent.\n\nWould you rather sell the product, or the subscription? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Apple FY2025 Form 10-K; Apple Q4 FY2025 results (Oct 2025)\n\n#behindthebrand #business #businessstrategy #apple #iphone #subscription #technology #entrepreneur #margins #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

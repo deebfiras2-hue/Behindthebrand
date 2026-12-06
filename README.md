@@ -1,7 +1,3 @@
-# BEHIND THE BRAND
-Instagram @behindthebrand.explained: short true stories about how famous brands really make money.
-Tools: `tools/brand.py`, `tools/carousel.py` (spec JSON -> slides), `tools/reel.py` (spec + ElevenLabs alignment -> MP4).
-
-## Latest: 2026-12-05
-- Carousel: Airbnb vs Marriott: nearly the same profit, almost no property (BRAND VS BRAND)
-- Reel: Red Bull sold almost 14 billion cans. The can is the ticket
+## Latest: 2026-12-06
+- Carousel: Nintendo sold playing cards in 1889. Last year it made ¥360 billion (5 THINGS YOU DIDN'T KNOW)
+- Reel: Apple: services are 26% of sales but 42% of gross profit

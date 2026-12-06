@@ -1,0 +1,18 @@
+{
+ "cover": {"pill":"5 THINGS YOU DIDN'T KNOW","photo":"posts/2026-12-06/src/old.jpg","focus":[0.5,0.45],
+  "headline":"Nintendo sold playing cards in 1889. Last year it made {¥360 billion.}","hsize":78,"head_y":800,
+  "credit":"Photo: early Nintendo card shop, Kyoto / Public domain via Wikimedia Commons"},
+ "slides":[
+ {"label":"FACT 1 OF 5","kicker":"THE START","headline":"A {card shop} in Kyoto.","hsize":100,
+  "body":"Nintendo was founded in *1889* by *Fusajiro Yamauchi* in *Kyoto, Japan.* The product: *hanafuda,* hand-made Japanese playing cards. Not a single video game in sight.","bsize":48,"source":"Nintendo company history; Inc.; TechRadar"},
+ {"label":"FACT 2 OF 5","kicker":"THE DETOUR","headline":"Instant rice. {Taxis.}","hsize":104,
+  "body":"In the *1960s,* Nintendo tried side businesses far from cards, including *instant rice* and a *taxi company.* The rice was *a flop.* None of it became the future. A *toy* soon did.","bsize":46,"source":"Inc.; TechRadar; Gizmodo"},
+ {"label":"FACT 3 OF 5","kicker":"THE TRICK","headline":"Old tech. {New games.}","hsize":104,
+  "body":"Engineer *Gunpei Yokoi* had a rule: *“lateral thinking with withered technology.”* Use *cheap, proven parts* in new ways. The *1989 Game Boy* had a *black-and-white screen,* yet beat colour rivals. The Game Boy family sold *about 118 million.*","bsize":44,"source":"Nintendo; Wikipedia (sales); Nintendo Life"},
+ {"label":"FACT 4 OF 5","kicker":"THE HIT","headline":"{155.92 million} Switches.","hsize":96,
+  "body":"By *March 2026,* the original *Nintendo Switch* had sold *155.92 million* units worldwide. The *Switch 2,* launched in *June 2025,* added *19.86 million* in its first fiscal year.","bsize":48,"source":"Nintendo FY2025-26 results (May 2026)"},
+ {"label":"FACT 5 OF 5","kicker":"THE MONEY","headline":"{¥360 billion} profit.","hsize":100,
+  "body":"In the *year to March 2026,* Nintendo's sales hit *¥2.31 trillion,* nearly *double* the year before. *Operating profit:* *¥360.1 billion,* up *27.5%.* A *136-year-old* card company.","bsize":46,"source":"Nintendo FY2025-26 results; Kyodo; AP (May 2026)"}
+ ],
+ "last":{"headline":"It never chased the best tech. It chased the most {fun.}","body":"From playing cards to Mario, Nintendo kept reinventing what it already did well. Which Nintendo game would you save forever?"}
+}

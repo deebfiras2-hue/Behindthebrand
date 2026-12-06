@@ -192,5 +192,19 @@
   "angle": "14B cans, EUR 12.2B sales, ~EUR 556K per employee, brand as product",
   "series": "reel",
   "format": "reel"
+ },
+ {
+  "date": "2026-12-06",
+  "brand": "Nintendo",
+  "angle": "5 facts: 1889 hanafuda, rice/taxi detour, Yokoi withered tech, Switch 155.9M, FY26 op profit JPY 360B",
+  "series": "5 THINGS YOU DIDN'T KNOW",
+  "format": "carousel"
+ },
+ {
+  "date": "2026-12-06",
+  "brand": "Apple",
+  "angle": "Services 26% of sales but 42% of gross profit; 75% vs 37% margin",
+  "series": "reel",
+  "format": "reel"
  }
 ]
