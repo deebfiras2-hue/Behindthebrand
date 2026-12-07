@@ -1,0 +1,21 @@
+{
+ "cover": {"pill":"HOW THEY MAKE MONEY","hero":"3.3%","hero_size":330,"hero_y":230,
+  "label":"LIVE NATION CONCERT MARGIN",
+  "headline":"Live Nation sold {$20.9B} of concerts in 2025. The real money is {the fees.}"},
+ "slides":[
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE BIG BUSINESS","headline":"Concerts are {83%} of the sales.",
+   "body":"In *2025,* Live Nation reported *$25.2 billion* in revenue. *$20.9 billion* of it came from *Concerts:* artists, venues, crews. But that division earned just *$687 million* in adjusted operating profit, a *3.3%* margin.","hsize":92,"bsize":42,
+   "source":"Live Nation FY2025 results (Feb 2026); Music Business Worldwide"},
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE FEES","headline":"Ticketmaster turns {$3.1B} into {$1.1B.}",
+   "body":"The *Ticketing* division had about *$3.1 billion* in revenue in *2025* and *$1.1 billion* in adjusted operating profit, more than a third of every dollar. It handled about *346 million* fee-bearing tickets.","hsize":88,"bsize":42,
+   "source":"Live Nation FY2025 results; profit share is our calculation"},
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE SPONSORS","headline":"Brands pay. Sponsors keep {64%.}",
+   "body":"*Sponsorship & Advertising* brought in *$1.3 billion* in *2025.* Adjusted operating profit: *$845 million.* Brands pay to be seen where the crowd is, and the crowd costs this division almost nothing.","hsize":92,"bsize":42,
+   "source":"Live Nation FY2025 results (Feb 2026)"},
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE TWIST","headline":"{17%} of sales. About {three-quarters} of profit.",
+   "body":"Tickets plus sponsors: *$4.4 billion* of the *$25.2 billion* in sales. Yet they earned about *$1.9 billion,* against *$687 million* for concerts. Of the profit of these *three divisions,* roughly *74%.*","hsize":80,"bsize":42,
+   "source":"Our calculation from Live Nation FY2025 segment results (adjusted operating income)"}
+ ],
+ "last":{"headline":"Fill the {venue.} Own the {toll booth.}",
+  "body":"Concerts bring the crowd. Ticket fees and sponsors collect the money. Which would you rather own: the show or the ticket counter?"}
+}
