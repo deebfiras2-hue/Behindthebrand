@@ -16,7 +16,9 @@
    ],
    "caption": "Live Nation sold $20.9B of concerts in 2025 and kept a 3.3% margin. The real money is somewhere else 🎤\n\nConcerts bring the crowd, but the profit is elsewhere.\nTicketmaster: about $3.1B in revenue, $1.1B in adjusted operating profit.\nSponsorships: $1.3B in revenue, $845M in profit.\nTogether: 17% of sales, about three-quarters of the profit of its three divisions.\n\nWhich would you rather own: the show or the ticket counter? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Live Nation FY2025 results (Feb 2026); Live Nation 10-K; Music Business Worldwide. Shares are our calculation from segment adjusted operating income.\n\n#behindthebrand #business #businessstrategy #livenation #ticketmaster #concerts #music #entrepreneur #howtheymakemoney #businessstories",
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta error 2207051 \"Application request limit reached\" (action blocked, not transient) at media_publish; container 18105104366244452 was FINISHED",
+   "failed_at": "2026-12-07T12:05:00Z"
   },
   {
    "id": "r1",
