@@ -1,0 +1,24 @@
+{
+ "cover": {"pill":"MARKETING TRICK","hero":"500M","hero_size":330,"hero_y":230,
+  "label":"WRAPPED SHARES IN 24 HOURS, 2025",
+  "headline":"Fans shared Spotify Wrapped {500 million} times in a day. That's the {trick.}"},
+ "slides":[
+  {"label":"MARKETING TRICK","kicker":"THE SETUP","headline":"Once a year, Spotify hands you a {mirror.}",
+   "body":"Every *December,* Spotify shows each user their own *year in music:* top songs, top artists, minutes listened. It just launched the *2026 edition* on *December 2.* The star of the campaign is not Spotify. It's *you.*","hsize":88,"bsize":42,
+   "source":"Spotify; 9to5Mac; Korea Times (Dec 2026)"},
+  {"label":"MARKETING TRICK","kicker":"THE SPEED","headline":"{200 million} people in one day.",
+   "body":"In *2025,* Wrapped hit *200 million* engaged users within about *24 hours,* up *19%* on the year before. In *2024,* reaching that same mark took about *62 hours.*","hsize":92,"bsize":42,
+   "source":"Spotify via TechCrunch; Music Business Worldwide (Dec 2025)"},
+  {"label":"MARKETING TRICK","kicker":"THE FREE ADS","headline":"{500 million} shares. Up {41%.}",
+   "body":"Spotify counted about *500 million shares* in the first day of *Wrapped 2025.* That includes in-app shares, *screenshots* and *downloads.* Every one puts the *Spotify look* on someone else's story.","hsize":90,"bsize":42,
+   "source":"Spotify via TechCrunch; Music Week (Dec 2025)"},
+  {"label":"MARKETING TRICK","kicker":"THE PSYCHOLOGY","headline":"People don't share ads. They share {themselves.}",
+   "body":"Wrapped turns *your own data* into a *badge of identity:* what you love, how much, how weird. It's *personal,* it's *once a year,* and it's built to *screenshot.* Spotify's message rides along for free.","hsize":84,"bsize":42,
+   "source":"Our analysis of the campaign design"},
+  {"label":"MARKETING TRICK","kicker":"THE UPGRADE","headline":"This year: meet your {Audio Twin.}",
+   "body":"Wrapped *2026* adds *Audio Twin,* which anonymously matches you with a listener in *another country* who shares your taste. Another reason to *share,* *compare,* and *send it to a friend.*","hsize":88,"bsize":42,
+   "source":"Korea Times; iPhone in Canada; 9to5Mac (Dec 2026)"}
+ ],
+ "last":{"headline":"Don't advertise your product. Hand people a {story} about {themselves.}",
+  "body":"Wrapped works because the customer is the hero and the ad is the by-product. Which Wrapped stat would you never share?"}
+}

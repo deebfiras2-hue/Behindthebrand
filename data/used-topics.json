@@ -220,5 +220,19 @@
   "angle": "burned GBP 28.6M unsold goods 2018, stopped after outcry",
   "series": "reel",
   "format": "reel"
+ },
+ {
+  "date": "2026-12-08",
+  "brand": "Spotify",
+  "angle": "Wrapped: 500M shares/24h, user data as ad",
+  "series": "MARKETING TRICK",
+  "format": "carousel"
+ },
+ {
+  "date": "2026-12-08",
+  "brand": "Tesla",
+  "angle": "regulatory credits $1.99B ~half of net income",
+  "series": "reel",
+  "format": "reel"
  }
 ]

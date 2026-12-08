@@ -1,0 +1,255 @@
+{
+ "id": "tesla-credits",
+ "duration": 38.5,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "tesla-credits/voice.mp3",
+  "words": "tesla-credits/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 110
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "T H E   E L E C T R I C   C A R M A K E R",
+   "lines": [
+    {
+     "text": "Tesla earned",
+     "fromWord": 0,
+     "size": 86,
+     "y": 520
+    },
+    {
+     "text": "almost $2 billion",
+     "fromWord": 2,
+     "size": 76,
+     "y": 660,
+     "accent": [
+      "$2"
+     ]
+    },
+    {
+     "text": "from something",
+     "fromWord": 9,
+     "size": 76,
+     "y": 790
+    },
+    {
+     "text": "that isn't a car.",
+     "fromWord": 11,
+     "size": 86,
+     "y": 920,
+     "accent": [
+      "car."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "car",
+     "x": 540,
+     "y": 1380,
+     "s": 2.8,
+     "at": "w1"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w15-0.1",
+   "transition": "fade",
+   "label": "T H E   P R O D U C T",
+   "lines": [
+    {
+     "text": "It sold",
+     "fromWord": 15,
+     "size": 96,
+     "y": 520
+    },
+    {
+     "text": "regulatory credits.",
+     "fromWord": 17,
+     "size": 76,
+     "y": 660,
+     "accent": [
+      "credits."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "contract",
+     "x": 540,
+     "y": 1300,
+     "s": 3.0,
+     "at": "w17"
+    }
+   ]
+  },
+  {
+   "type": "la-flow",
+   "start": "w19-0.1",
+   "transition": "fade",
+   "title": "Other carmakers pay Tesla",
+   "nodes": [
+    {
+     "kind": "car",
+     "label": "MISS THE RULES",
+     "s": 1.3
+    },
+    {
+     "kind": "coin",
+     "label": "THEY PAY",
+     "s": 1.3,
+     "accent": true
+    },
+    {
+     "kind": "car",
+     "label": "TESLA",
+     "s": 1.3
+    }
+   ],
+   "at": 0.3,
+   "step": 1.1,
+   "y": 900,
+   "dir": "h"
+  },
+  {
+   "type": "la-counter",
+   "start": "w32-0.1",
+   "transition": "fade",
+   "title": "Credit revenue, 2025",
+   "value": 1.99,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 2,
+   "at": "w35",
+   "countDur": 1.3,
+   "caption": "TESLA REGULATORY CREDITS",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w41-0.1",
+   "transition": "fade",
+   "title": "Net income, 2025",
+   "value": 3.79,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 2,
+   "at": "w45",
+   "countDur": 1.3,
+   "caption": "CREDITS = ABOUT HALF OF IT",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w57-0.1",
+   "transition": "fade",
+   "label": "T H E   C A T C H",
+   "lines": [
+    {
+     "text": "Down 28%",
+     "fromWord": 59,
+     "size": 100,
+     "y": 520,
+     "accent": [
+      "28%"
+     ]
+    },
+    {
+     "text": "from the 2024 record.",
+     "fromWord": 62,
+     "size": 70,
+     "y": 670
+    }
+   ],
+   "items": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 1320,
+     "s": 3.0,
+     "at": "w60"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w71-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Profit on someone",
+     "fromWord": 73,
+     "size": 76,
+     "y": 520
+    },
+    {
+     "text": "else's rulebook?",
+     "fromWord": 77,
+     "size": 76,
+     "y": 660,
+     "accent": [
+      "rulebook?"
+     ]
+    },
+    {
+     "text": "Rules can change.",
+     "fromWord": 81,
+     "size": 86,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w85-0.1",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Would you",
+     "fromWord": 85,
+     "size": 100,
+     "y": 520
+    },
+    {
+     "text": "build on that?",
+     "fromWord": 87,
+     "size": 92,
+     "y": 680,
+     "accent": [
+      "that?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w90-0.1",
+   "transition": "fade",
+   "signoff": "Would you build on that?",
+   "fromWord": 85,
+   "outro": "Follow for more",
+   "outroWord": 90,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}

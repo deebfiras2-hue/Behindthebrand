@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "MARKETING TRICK",
+   "time_utc": "2026-12-08T12:00:00Z",
+   "files": [
+    "posts/2026-12-08/CAROUSEL/1.jpg",
+    "posts/2026-12-08/CAROUSEL/2.jpg",
+    "posts/2026-12-08/CAROUSEL/3.jpg",
+    "posts/2026-12-08/CAROUSEL/4.jpg",
+    "posts/2026-12-08/CAROUSEL/5.jpg",
+    "posts/2026-12-08/CAROUSEL/6.jpg",
+    "posts/2026-12-08/CAROUSEL/7.jpg"
+   ],
+   "caption": "Fans shared Spotify Wrapped 500 million times in a single day. That's the trick 🎧\n\nWrapped hit 200 million engaged users in about 24 hours in 2025. In 2024, the same mark took about 62 hours.\nIt works because it's not an ad. It's your own year in music, built to screenshot.\nSpotify just launched the 2026 edition on December 2, with a new Audio Twin feature.\n\nWhich Wrapped stat would you never share? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Spotify via TechCrunch and Music Business Worldwide (Dec 2025); Music Week; 9to5Mac, Korea Times (Dec 2026)\n\n#behindthebrand #business #businessstrategy #spotify #spotifywrapped #marketing #branding #entrepreneur #marketingtrick #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-08T18:00:00Z",
+   "files": [
+    "posts/2026-12-08/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-08/REEL/reel-cover.jpg",
+   "caption": "Tesla earned almost $2 billion from something that isn't a car 🚗\n\nIn 2025, Tesla's regulatory credits brought in $1.99B. Other carmakers pay for them when they miss emissions rules.\nIts net income was $3.79B, so credits were about half of it (our calculation).\nBut credit revenue fell 28% from the 2024 record of $2.76B, as some rules change.\n\nWould you build a business on someone else's rulebook? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Tesla FY2025 Form 10-K; Yahoo Finance; Just Auto; CarbonCredits.com\n\n#behindthebrand #business #businessstrategy #tesla #electriccars #ev #carbon #entrepreneur #revenue #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": true
+  }
+ ]
+}
