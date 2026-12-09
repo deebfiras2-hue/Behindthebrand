@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "FOUNDER STORY",
+   "time_utc": "2026-12-09T12:00:00Z",
+   "files": [
+    "posts/2026-12-09/CAROUSEL/1.jpg",
+    "posts/2026-12-09/CAROUSEL/2.jpg",
+    "posts/2026-12-09/CAROUSEL/3.jpg",
+    "posts/2026-12-09/CAROUSEL/4.jpg",
+    "posts/2026-12-09/CAROUSEL/5.jpg",
+    "posts/2026-12-09/CAROUSEL/6.jpg",
+    "posts/2026-12-09/CAROUSEL/7.jpg"
+   ],
+   "caption": "James Dyson built 5,127 vacuum prototypes. 5,126 of them failed.\n\nBritish makers reportedly all turned the bagless design down. Japan didn't: its G-Force went on sale in 1986 for about $2,000.\nRoyalties from it funded Dyson's own company, and the DC01 followed in 1993.\nDyson's 2025 revenue: about £6.1 billion.\n\nWould you have kept going past prototype 500? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Dyson 2025 results statement; V&A Museum; Science Museum Group; London Business School; Gizmodo; MIDA Malaysia; Cosmetics Business\nPhotos: Lankyrider / CC BY-SA 4.0 via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #dyson #jamesdyson #founderstory #entrepreneur #innovation #startup #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-09T18:00:00Z",
+   "files": [
+    "posts/2026-12-09/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-09/REEL/reel-cover.jpg",
+   "caption": "LVMH owns champagne, perfume, watches and Sephora. But one division makes almost 3/4 of its profit 👜\n\nIn 2025, Fashion & Leather Goods (Louis Vuitton, Dior) made €13.2B in profit from 47% of LVMH's €80.8B sales.\nIts operating margin was about 35%. Everything else shares the rest.\n(Share of profit and sales are our calculation from LVMH's figures.)\n\nWhich would you rather own: the bag or the champagne? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: LVMH 2025 annual results release (27 Jan 2026); Yahoo Finance; The Fashion Law\nPhotos: jean-louis zimmermann / CC BY 2.0 via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #lvmh #louisvuitton #dior #luxury #fashion #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": true
+  }
+ ]
+}

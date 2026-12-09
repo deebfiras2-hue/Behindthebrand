@@ -1,0 +1,268 @@
+{
+ "id": "lvmh-profit",
+ "duration": 39.9,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "lvmh-profit/voice.mp3",
+  "words": "lvmh-profit/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 45
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "L U X U R Y   G I A N T",
+   "lines": [
+    {
+     "text": "LVMH owns",
+     "fromWord": 0,
+     "size": 92,
+     "y": 520
+    },
+    {
+     "text": "champagne, perfume,",
+     "fromWord": 2,
+     "size": 76,
+     "y": 650
+    },
+    {
+     "text": "watches. Even Sephora.",
+     "fromWord": 4,
+     "size": 76,
+     "y": 770,
+     "accent": [
+      "Sephora."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "shop",
+     "x": 540,
+     "y": 1520,
+     "s": 2.8,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w7-0.1",
+   "transition": "fade",
+   "label": "T H E   T W I S T",
+   "lines": [
+    {
+     "text": "Almost 3/4",
+     "fromWord": 8,
+     "size": 110,
+     "y": 520,
+     "accent": [
+      "3/4"
+     ]
+    },
+    {
+     "text": "of its profit comes",
+     "fromWord": 11,
+     "size": 70,
+     "y": 680
+    },
+    {
+     "text": "from ONE division.",
+     "fromWord": 14,
+     "size": 86,
+     "y": 800,
+     "accent": [
+      "ONE"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 1330,
+     "s": 2.8,
+     "at": "w15"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "w18-0.1",
+   "transition": "fade",
+   "src": "lvmh-profit/lv.jpg",
+   "kicker": "FASHION & LEATHER GOODS",
+   "title": "Louis Vuitton. Dior.",
+   "red": [
+    "Dior."
+   ],
+   "credit": "jean-louis zimmermann, CC BY 2.0 via Wikimedia Commons",
+   "captions": false
+  },
+  {
+   "type": "la-counter",
+   "start": "w25-0.1",
+   "transition": "fade",
+   "title": "Fashion & leather goods profit, 2025",
+   "value": 13.2,
+   "prefix": "€",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w31",
+   "countDur": 1.3,
+   "caption": "PROFIT FROM RECURRING OPERATIONS",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w38-0.1",
+   "transition": "fade",
+   "label": "F R O M   L E S S",
+   "lines": [
+    {
+     "text": "47% of sales.",
+     "fromWord": 39,
+     "size": 100,
+     "y": 520,
+     "accent": [
+      "47%"
+     ]
+    },
+    {
+     "text": "~74% of profit.",
+     "fromWord": 45,
+     "size": 90,
+     "y": 670,
+     "accent": [
+      "74%"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w46-0.1",
+   "transition": "fade",
+   "title": "Operating margin, 2025",
+   "value": 35,
+   "suffix": "%",
+   "decimals": 0,
+   "at": "w48",
+   "countDur": 1.2,
+   "caption": "FASHION & LEATHER GOODS",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w50-0.1",
+   "transition": "fade",
+   "label": "T H E   R E S T",
+   "lines": [
+    {
+     "text": "Champagne. Watches.",
+     "fromWord": 50,
+     "size": 76,
+     "y": 520
+    },
+    {
+     "text": "Sephora.",
+     "fromWord": 56,
+     "size": 100,
+     "y": 650
+    },
+    {
+     "text": "They share the rest.",
+     "fromWord": 58,
+     "size": 76,
+     "y": 790,
+     "accent": [
+      "rest."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w61-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "A luxury empire",
+     "fromWord": 63,
+     "size": 80,
+     "y": 520
+    },
+    {
+     "text": "can run on",
+     "fromWord": 66,
+     "size": 80,
+     "y": 640
+    },
+    {
+     "text": "a handful of bags.",
+     "fromWord": 69,
+     "size": 86,
+     "y": 770,
+     "accent": [
+      "bags."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w73-0.1",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Which would you",
+     "fromWord": 73,
+     "size": 92,
+     "y": 520
+    },
+    {
+     "text": "rather own?",
+     "fromWord": 76,
+     "size": 100,
+     "y": 650,
+     "accent": [
+      "own?"
+     ]
+    },
+    {
+     "text": "The bag or the champagne?",
+     "fromWord": 78,
+     "size": 60,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w83-0.1",
+   "transition": "fade",
+   "signoff": "The bag or the champagne?",
+   "fromWord": 78,
+   "outro": "Follow for more",
+   "outroWord": 83,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}
