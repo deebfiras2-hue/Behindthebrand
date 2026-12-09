@@ -17,7 +17,9 @@
    ],
    "caption": "James Dyson built 5,127 vacuum prototypes. 5,126 of them failed.\n\nBritish makers reportedly all turned the bagless design down. Japan didn't: its G-Force went on sale in 1986 for about $2,000.\nRoyalties from it funded Dyson's own company, and the DC01 followed in 1993.\nDyson's 2025 revenue: about £6.1 billion.\n\nWould you have kept going past prototype 500? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Dyson 2025 results statement; V&A Museum; Science Museum Group; London Business School; Gizmodo; MIDA Malaysia; Cosmetics Business\nPhotos: Lankyrider / CC BY-SA 4.0 via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #dyson #jamesdyson #founderstory #entrepreneur #innovation #startup #businessstories",
    "verified": true,
-   "status": "ready"
+   "status": "failed",
+   "error": "Meta code 4 / subcode 2207051 \"Application request limit reached\" (not transient) at media_publish; carousel containers created but not published",
+   "failed_at": "2026-12-09T12:03:48Z"
   },
   {
    "id": "r1",
