@@ -1,0 +1,281 @@
+{
+ "id": "crocs-jibbitz",
+ "duration": 36.2,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "crocs-jibbitz/voice.mp3",
+  "words": "crocs-jibbitz/words.json"
+ },
+ "music": {
+  "src": "music/upbeat-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 45
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "B A S E M E N T   D E A L",
+   "lines": [
+    {
+     "text": "Crocs bought a",
+     "fromWord": 0,
+     "size": 88,
+     "y": 520
+    },
+    {
+     "text": "basement business",
+     "fromWord": 2,
+     "size": 80,
+     "y": 640
+    },
+    {
+     "text": "for $10 million.",
+     "fromWord": 5,
+     "size": 96,
+     "y": 770,
+     "accent": [
+      "$10"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "house",
+     "x": 540,
+     "y": 1520,
+     "s": 2.8,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w9-0.1",
+   "transition": "fade",
+   "label": "T H E   T W I S T",
+   "lines": [
+    {
+     "text": "Because of",
+     "fromWord": 9,
+     "size": 86,
+     "y": 560
+    },
+    {
+     "text": "the HOLES.",
+     "fromWord": 11,
+     "size": 130,
+     "y": 720,
+     "accent": [
+      "HOLES."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "coin",
+     "x": 540,
+     "y": 1400,
+     "s": 3,
+     "at": "w12"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w13-0.1",
+   "transition": "fade",
+   "label": "S H E R I   S C H M E L Z E R",
+   "lines": [
+    {
+     "text": "Sheri Schmelzer",
+     "fromWord": 13,
+     "size": 84,
+     "y": 520
+    },
+    {
+     "text": "saw those holes",
+     "fromWord": 15,
+     "size": 80,
+     "y": 650
+    },
+    {
+     "text": "as a canvas.",
+     "fromWord": 18,
+     "size": 96,
+     "y": 780,
+     "accent": [
+      "canvas."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "shop",
+     "x": 540,
+     "y": 1450,
+     "s": 2.8,
+     "at": "w19"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w21-0.1",
+   "transition": "fade",
+   "label": "2 0 0 5",
+   "lines": [
+    {
+     "text": "Charms that",
+     "fromWord": 32,
+     "size": 86,
+     "y": 520
+    },
+    {
+     "text": "snap into Crocs.",
+     "fromWord": 34,
+     "size": 80,
+     "y": 650
+    },
+    {
+     "text": "JIBBITZ.",
+     "fromWord": 37,
+     "size": 130,
+     "y": 800,
+     "accent": [
+      "JIBBITZ."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "priceTag",
+     "x": 540,
+     "y": 1420,
+     "s": 3,
+     "at": "w37"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w38-0.1",
+   "transition": "fade",
+   "title": "October 2006: retailers",
+   "value": 4000,
+   "suffix": "",
+   "decimals": 0,
+   "at": "w47",
+   "countDur": 1.3,
+   "caption": "STORES AND RETAILERS CARRYING JIBBITZ",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w50-0.1",
+   "transition": "fade",
+   "title": "Price paid, up front",
+   "value": 10,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 0,
+   "at": "w54",
+   "countDur": 1.2,
+   "caption": "PLUS UP TO $10M MORE",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w65-0.1",
+   "transition": "fade",
+   "title": "Crocs revenue, 2025",
+   "value": 4.04,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 2,
+   "at": "w69",
+   "countDur": 1.4,
+   "caption": "AND IT STILL SELLS JIBBITZ",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w79-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Sell the shoe once.",
+     "fromWord": 81,
+     "size": 80,
+     "y": 520
+    },
+    {
+     "text": "Then sell the",
+     "fromWord": 85,
+     "size": 80,
+     "y": 660
+    },
+    {
+     "text": "self-expression.",
+     "fromWord": 88,
+     "size": 86,
+     "y": 790,
+     "accent": [
+      "self-expression."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w89-0.1",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Which charm",
+     "fromWord": 89,
+     "size": 100,
+     "y": 520
+    },
+    {
+     "text": "would you put",
+     "fromWord": 91,
+     "size": 92,
+     "y": 650
+    },
+    {
+     "text": "on yours?",
+     "fromWord": 94,
+     "size": 110,
+     "y": 790,
+     "accent": [
+      "yours?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w96-0.1",
+   "transition": "fade",
+   "signoff": "Which charm would you put on yours?",
+   "fromWord": 89,
+   "outro": "Follow for more",
+   "outroWord": 96,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}

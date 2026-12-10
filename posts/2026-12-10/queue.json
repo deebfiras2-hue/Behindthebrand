@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "WHY IT COSTS THAT",
+   "time_utc": "2026-12-10T12:00:00Z",
+   "files": [
+    "posts/2026-12-10/CAROUSEL/1.jpg",
+    "posts/2026-12-10/CAROUSEL/2.jpg",
+    "posts/2026-12-10/CAROUSEL/3.jpg",
+    "posts/2026-12-10/CAROUSEL/4.jpg",
+    "posts/2026-12-10/CAROUSEL/5.jpg",
+    "posts/2026-12-10/CAROUSEL/6.jpg",
+    "posts/2026-12-10/CAROUSEL/7.jpg"
+   ],
+   "caption": "An IKEA Billy bookcase cost C$98 in Canada in 1979. Thirty years later the same one cost C$69.99.\n\nIKEA says it got there by making Billy 10 cm narrower (lighter, less material, cheaper to ship), flat-packing it and building it in huge volumes.\nBy 2009 Billy was in about 41 million homes. Today IKEA's US site lists a white Billy at $79.\n\nWhat's the best cheap thing you own? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: IKEA Canada press release (Nov 2009); IKEA Museum; IKEA US website (Dec 2026)\n\n#behindthebrand #business #businessstrategy #ikea #pricing #billybookcase #design #retail #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-10T18:00:00Z",
+   "files": [
+    "posts/2026-12-10/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-10/REEL/reel-cover.jpg",
+   "caption": "Crocs paid $10 million for a basement business. All because of the holes 🐊\n\nIn 2005, Sheri Schmelzer and her husband started selling charms that snap into Crocs. Jibbitz was in about 4,000 retail accounts when Crocs bought it in October 2006: $10M up front, plus up to $10M more.\nIn 2025, Crocs' revenue was about $4.04B, and Jibbitz is still on sale today.\n\nWhich charm would you put on yours? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Crocs press release (3 Oct 2006); Crocs Q4/FY2025 results release (Feb 2026); Fortune Small Business / CNN Money (2006); Westword\n\n#behindthebrand #business #businessstrategy #crocs #jibbitz #entrepreneur #fashion #startup #marketing #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": true
+  }
+ ]
+}

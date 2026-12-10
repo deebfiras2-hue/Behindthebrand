@@ -1,0 +1,61 @@
+{
+ "cover": {
+  "pill": "WHY IT COSTS THAT",
+  "hero": "98",
+  "hero_cur": "C$",
+  "hero_size": 340,
+  "label": "IKEA BILLY, 1979",
+  "headline": "Thirty years later, the same bookcase cost {C$69.99.}"
+ },
+ "slides": [
+  {
+   "label": "WHY IT COSTS THAT",
+   "kicker": "THE PRICE",
+   "headline": "The same bookcase got {cheaper.}",
+   "body": "In *1979,* an 80 cm white Billy cost *C$98* at IKEA Canada. By *2009,* the same bookcase cost *C$69.99.* The sticker price *fell* while three decades of inflation pushed almost everything else up.",
+   "hsize": 90,
+   "bsize": 42,
+   "source": "IKEA Canada press release, Nov 2009"
+  },
+  {
+   "label": "WHY IT COSTS THAT",
+   "kicker": "TRICK 1",
+   "headline": "They made it {10 cm} narrower.",
+   "body": "IKEA says trimming *10 cm* off the Billy made it *more stable and lighter.* That meant *less raw material* to buy and *lower transport costs* for every single bookcase shipped.",
+   "hsize": 90,
+   "bsize": 42,
+   "source": "IKEA Canada press release, Nov 2009"
+  },
+  {
+   "label": "WHY IT COSTS THAT",
+   "kicker": "TRICK 2",
+   "headline": "Flat boxes. {Huge volume.}",
+   "body": "IKEA credits *flat packing,* *more efficient production* and *rising volumes.* By 2009, Billy stood in about *41 million* homes worldwide, so every small saving was *multiplied millions of times.*",
+   "hsize": 90,
+   "bsize": 42,
+   "source": "IKEA Canada press release, Nov 2009"
+  },
+  {
+   "label": "WHY IT COSTS THAT",
+   "kicker": "TRICK 3",
+   "headline": "One model for {everyone.}",
+   "body": "Billy appeared in IKEA's *1979 catalogue.* The idea reportedly came from engineer *Arne Hall* on a *1975* factory visit, and *Gillis Lundgren* drew the first sketch. *One model* instead of several non-matching ones saved on *distribution and logistics.*",
+   "hsize": 90,
+   "bsize": 40,
+   "source": "IKEA Museum"
+  },
+  {
+   "label": "WHY IT COSTS THAT",
+   "kicker": "TODAY",
+   "headline": "Still under {$80.}",
+   "body": "In December 2026, IKEA's US site lists a *white Billy* (31½ x 79½ in) at *$79.* Members of *IKEA Family* pay *$65.* Same bookcase idea, *47 years* after it launched.",
+   "hsize": 90,
+   "bsize": 42,
+   "source": "IKEA US website, Dec 2026"
+  }
+ ],
+ "last": {
+  "headline": "A low price isn't a discount. It's {designed in.}",
+  "body": "By IKEA's own account, Billy got cheaper through its shape, its flat box and its volume. What's the best cheap thing you own?"
+ }
+}
