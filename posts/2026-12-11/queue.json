@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "BIG FAILS",
+   "time_utc": "2026-12-11T12:00:00Z",
+   "files": [
+    "posts/2026-12-11/CAROUSEL/1.jpg",
+    "posts/2026-12-11/CAROUSEL/2.jpg",
+    "posts/2026-12-11/CAROUSEL/3.jpg",
+    "posts/2026-12-11/CAROUSEL/4.jpg",
+    "posts/2026-12-11/CAROUSEL/5.jpg",
+    "posts/2026-12-11/CAROUSEL/6.jpg",
+    "posts/2026-12-11/CAROUSEL/7.jpg"
+   ],
+   "caption": "Quibi raised $1.75 billion. Six months after launch, it shut down.\n\nIt offered shows up to 10 minutes long, made for phones only. It launched on April 6, 2020, in the middle of the pandemic, and at first it couldn't be watched on a TV.\nOn October 21, 2020, its founders announced the shutdown. Roku later bought the library, reportedly for well under $100 million.\n\nDid you ever try Quibi? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: CNBC (Jan and Oct 2020); CBS News (Oct 2020); Variety (Oct 2020); TechCrunch (Oct 2020); The Hollywood Reporter and UPI (Jan 2021)\nPhotos: Collision Conf / CC BY 2.0 via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #quibi #bigfails #startup #streaming #entrepreneur #lessons #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-11T18:00:00Z",
+   "files": [
+    "posts/2026-12-11/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-11/REEL/reel-cover.jpg",
+   "caption": "Ray-Ban, Oakley, Sunglass Hut and LensCrafters. One company owns all four 🕶️\n\nEssilorLuxottica owns Ray-Ban and Oakley, makes frames for Prada, Chanel and Armani under licence, and sells glasses in its own retail chains.\nIn 2025 its revenue was about €28.5B, and it sold over 7 million Ray-Ban and Oakley smart glasses.\n\nWhich pair do you own? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: EssilorLuxottica FY2025 results press release (Feb 2026); EssilorLuxottica company profile; Wikipedia (pointer only)\nPhotos: Phillip Pessar / CC BY 2.0 and F Ceragioli / CC BY-SA 3.0 via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #rayban #oakley #essilorluxottica #eyewear #luxury #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": true
+  }
+ ]
+}

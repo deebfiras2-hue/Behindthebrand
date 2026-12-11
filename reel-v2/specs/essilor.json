@@ -1,0 +1,278 @@
+{
+ "id": "essilor",
+ "duration": 35.2,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "essilor/voice.mp3",
+  "words": "essilor/words.json"
+ },
+ "music": {
+  "src": "music/curious-2.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 45
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "O N E   C O M P A N Y",
+   "lines": [
+    {
+     "text": "Ray-Ban. Oakley.",
+     "fromWord": 0,
+     "size": 92,
+     "y": 500
+    },
+    {
+     "text": "Sunglass Hut.",
+     "fromWord": 2,
+     "size": 86,
+     "y": 640
+    },
+    {
+     "text": "LensCrafters.",
+     "fromWord": 4,
+     "size": 92,
+     "y": 780,
+     "accent": [
+      "LensCrafters."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "shop",
+     "x": 540,
+     "y": 1520,
+     "s": 2.8,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w5-0.1",
+   "transition": "fade",
+   "label": "T H E   T W I S T",
+   "lines": [
+    {
+     "text": "One company",
+     "fromWord": 5,
+     "size": 100,
+     "y": 520
+    },
+    {
+     "text": "owns all four.",
+     "fromWord": 7,
+     "size": 104,
+     "y": 660,
+     "accent": [
+      "four."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "priceTag",
+     "x": 540,
+     "y": 1400,
+     "s": 3,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "start": "w10-0.1",
+   "transition": "fade",
+   "src": "essilor/rayban-store.jpg",
+   "kicker": "ESSILORLUXOTTICA",
+   "title": "Ray-Ban. Oakley.",
+   "red": [
+    "Oakley."
+   ],
+   "credit": "Phillip Pessar, CC BY 2.0 via Wikimedia Commons",
+   "captions": false
+  },
+  {
+   "type": "photo",
+   "start": "w15-0.1",
+   "transition": "fade",
+   "src": "essilor/factory.jpg",
+   "kicker": "LUXOTTICA FACTORY, ITALY",
+   "title": "It makes frames for others.",
+   "red": [
+    "others."
+   ],
+   "credit": "F Ceragioli, CC BY-SA 3.0 via Wikimedia Commons",
+   "captions": false
+  },
+  {
+   "type": "la-reveal",
+   "start": "w20-0.1",
+   "transition": "fade",
+   "label": "U N D E R   L I C E N C E",
+   "lines": [
+    {
+     "text": "Prada.",
+     "fromWord": 20,
+     "size": 100,
+     "y": 520
+    },
+    {
+     "text": "Chanel.",
+     "fromWord": 21,
+     "size": 100,
+     "y": 650
+    },
+    {
+     "text": "Armani.",
+     "fromWord": 23,
+     "size": 100,
+     "y": 780,
+     "accent": [
+      "Armani."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w26-0.1",
+   "transition": "fade",
+   "label": "T H E   M O V E",
+   "lines": [
+    {
+     "text": "Then it sells",
+     "fromWord": 26,
+     "size": 88,
+     "y": 520
+    },
+    {
+     "text": "them back to you",
+     "fromWord": 29,
+     "size": 86,
+     "y": 650
+    },
+    {
+     "text": "in its own shops.",
+     "fromWord": 33,
+     "size": 90,
+     "y": 780,
+     "accent": [
+      "own"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "shop",
+     "x": 540,
+     "y": 1450,
+     "s": 2.8,
+     "at": "w34"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w37-0.1",
+   "transition": "fade",
+   "title": "EssilorLuxottica revenue, 2025",
+   "value": 28.5,
+   "prefix": "\u20ac",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "w43",
+   "countDur": 1.4,
+   "caption": "REPORTED REVENUE, FULL YEAR 2025",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w49-0.1",
+   "transition": "fade",
+   "title": "Smart glasses sold with Meta, 2025",
+   "value": 7,
+   "suffix": "M+",
+   "decimals": 0,
+   "at": "w53",
+   "countDur": 1.2,
+   "caption": "RAY-BAN AND OAKLEY AI GLASSES",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w59-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Own the brand.",
+     "fromWord": 61,
+     "size": 86,
+     "y": 520
+    },
+    {
+     "text": "Own the factory.",
+     "fromWord": 64,
+     "size": 86,
+     "y": 650
+    },
+    {
+     "text": "Own the shop.",
+     "fromWord": 67,
+     "size": 100,
+     "y": 780,
+     "accent": [
+      "shop."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w69-0.1",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Which pair",
+     "fromWord": 69,
+     "size": 100,
+     "y": 520
+    },
+    {
+     "text": "do you own?",
+     "fromWord": 71,
+     "size": 110,
+     "y": 660,
+     "accent": [
+      "own?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w74-0.1",
+   "transition": "fade",
+   "signoff": "Which pair do you own?",
+   "fromWord": 69,
+   "outro": "Follow for more",
+   "outroWord": 74,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}

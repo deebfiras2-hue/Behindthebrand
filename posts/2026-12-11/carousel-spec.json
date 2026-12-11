@@ -1,0 +1,69 @@
+{
+ "cover": {
+  "photo": "posts/2026-12-11/src/Katzenberg_Collision.jpg",
+  "focus": [
+   0.5,
+   0.25
+  ],
+  "pill": "BIG FAILS",
+  "hero": "1.75",
+  "hero_cur": "$",
+  "hero_suf": "B",
+  "hero_size": 200,
+  "headline": "Quibi raised it. Then {shut down} in six months.",
+  "hsize": 74,
+  "credit": "Photo: Collision Conf / CC BY 2.0 via Wikimedia Commons",
+  "head_y": 660
+ },
+ "slides": [
+  {
+   "label": "BIG FAILS",
+   "kicker": "THE BET",
+   "headline": "TV shows for your {phone} only.",
+   "body": "Quibi, short for *quick bites,* offered shows up to *10 minutes* long, made to be watched on a phone. Founder *Jeffrey Katzenberg* and CEO *Meg Whitman* raised *$1.75 billion* before launch, with backers like *Disney* and *NBCUniversal.*",
+   "hsize": 90,
+   "bsize": 40,
+   "source": "CNBC, Jan 2020; CBS News, Oct 2020"
+  },
+  {
+   "label": "BIG FAILS",
+   "kicker": "THE LAUNCH",
+   "headline": "April 6, 2020. {Everyone} was home.",
+   "body": "Quibi launched at *$4.99 a month* with ads or *$7.99* without, plus a *90-day free trial.* But it landed in the middle of the *pandemic,* when the commute and the waiting-room breaks it was built for had *suddenly vanished.*",
+   "hsize": 90,
+   "bsize": 40,
+   "source": "CNBC, Jan 2020; CBS News, Oct 2020"
+  },
+  {
+   "label": "BIG FAILS",
+   "kicker": "THE CATCH",
+   "headline": "It couldn't play on your {TV.}",
+   "body": "At launch, Quibi could *only be watched on a phone.* People stuck at home had big screens and time, but the app didn't use them. *AirPlay to TVs* arrived in *late May,* Chromecast in *June.*",
+   "hsize": 90,
+   "bsize": 40,
+   "source": "TechCrunch, Oct 2020"
+  },
+  {
+   "label": "BIG FAILS",
+   "kicker": "THE END",
+   "headline": "Gone in {six months.}",
+   "body": "On *October 21, 2020,* Quibi announced it was shutting down. Its founders wrote that the idea might not have been strong enough for a *standalone service,* or that the *timing* was wrong. The service closed on *December 1, 2020.*",
+   "hsize": 90,
+   "bsize": 40,
+   "source": "CNBC, 21 Oct 2020; Variety, 21 Oct 2020"
+  },
+  {
+   "label": "BIG FAILS",
+   "kicker": "THE AFTERMATH",
+   "headline": "The shows {lived on.}",
+   "body": "In *January 2021,* Roku bought the rights to Quibi's library of *75+ shows.* Terms weren't disclosed, but the price was reportedly *well under $100 million,* a fraction of the *$1.75 billion* raised.",
+   "hsize": 90,
+   "bsize": 40,
+   "source": "The Hollywood Reporter; UPI, Jan 2021"
+  }
+ ],
+ "last": {
+  "headline": "Money can't buy a habit {nobody asked for.}",
+  "body": "Quibi had stars, a famous founder and $1.75 billion. It still had to answer one question: why would I watch this on my phone? Did you ever try Quibi?"
+ }
+}
