@@ -1,0 +1,121 @@
+{
+ "cover": {
+  "pill": "BRAND VS BRAND",
+  "hero": "10x",
+  "hero_size": 330,
+  "hero_y": 230,
+  "label": "NETFLIX vs DISNEY",
+  "headline": "Disney is twice the size. {Netflix earns 10x more} from streaming."
+ },
+ "slides": [
+  {
+   "label": "ROUND 1: SIZE",
+   "kicker": "2025",
+   "headline": "Disney is the {bigger} company.",
+   "kind": "vs",
+   "vs": [
+    "Netflix",
+    "Disney"
+   ],
+   "rows": [
+    [
+     [
+      "REVENUE"
+     ],
+     "$45.2B",
+     "$94.4B",
+     1
+    ],
+    [
+     [
+      "STREAMING",
+      "SUBSCRIBERS"
+     ],
+     "325M+",
+     "196M",
+     0
+    ]
+   ],
+   "body": "Disney has *twice* the revenue. Netflix has *more* paying members.",
+   "hsize": 84,
+   "bsize": 38,
+   "source": "Netflix 2025 letter; Disney FY2025 (Disney+ and Hulu)",
+   "rowh": 170
+  },
+  {
+   "label": "ROUND 2: MONEY",
+   "kicker": "THE TWIST",
+   "headline": "Same business. {10x} the profit.",
+   "kind": "vs",
+   "vs": [
+    "Netflix",
+    "Disney"
+   ],
+   "rows": [
+    [
+     [
+      "STREAMING",
+      "REVENUE"
+     ],
+     "$45.2B",
+     "$24.6B",
+     0
+    ],
+    [
+     [
+      "STREAMING",
+      "OPER. INCOME"
+     ],
+     "$13.3B",
+     "$1.3B",
+     0
+    ],
+    [
+     [
+      "OPER.",
+      "MARGIN"
+     ],
+     "29.5%",
+     "5.4%",
+     0
+    ]
+   ],
+   "body": "",
+   "hsize": 84,
+   "bsize": 38,
+   "source": "Netflix 2025; Disney FY2025 Entertainment DTC; margin = own arithmetic",
+   "rowh": 140
+  },
+  {
+   "label": "THE FINE PRINT",
+   "kicker": "TO BE FAIR",
+   "headline": "Disney's real money isn't {streaming.}",
+   "body": "Disney's *Experiences* (parks, cruises, products) earned *$10.0 billion* in fiscal 2025. That's about *57%* of its $17.6 billion segment operating income, and over *7x* its streaming profit.",
+   "hsize": 84,
+   "bsize": 40,
+   "source": "Disney FY2025 results (segment operating income; share is own arithmetic)"
+  },
+  {
+   "label": "WHY #1: NETFLIX",
+   "kicker": "THE NETFLIX MODEL",
+   "headline": "Netflix does {one thing.}",
+   "body": "Streaming, and nothing else. It passed *325 million* paid memberships in late 2025, and its *ad tier* already brought in over *$1.5 billion* that year, up more than 2.5x. One product, *one profit engine.*",
+   "hsize": 90,
+   "bsize": 40,
+   "source": "Netflix Q4 2025 shareholder letter (Jan 20, 2026)"
+  },
+  {
+   "label": "WHY #2: DISNEY",
+   "kicker": "THE DISNEY MODEL",
+   "headline": "Disney sells {the whole world.}",
+   "body": "Movies, parks, cruises, merchandise, ESPN and streaming. Streaming earned *$1.3 billion* on *$24.6 billion* of revenue. The parks did the heavy lifting.",
+   "hsize": 84,
+   "bsize": 40,
+   "source": "Disney FY2025 results (to Sept 27, 2025)"
+  }
+ ],
+ "last": {
+  "headline": "Focus can {out-earn} size.",
+  "body": "A pure streamer made 10x the streaming profit of a giant with castles. Which would you rather own: Netflix's focus or Disney's empire? Team Netflix or team Disney?"
+ }
+}

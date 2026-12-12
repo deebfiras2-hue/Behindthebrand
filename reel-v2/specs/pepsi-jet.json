@@ -1,0 +1,51 @@
+{
+ "id": "pepsi-jet",
+ "duration": 37,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {"src": "pepsi-jet/voice.mp3", "words": "pepsi-jet/words.json"},
+ "music": {"src": "music/curious-1.mp3", "speechDb": -20, "gapDb": -15, "tailDb": -12},
+ "narration": {"pos": "bottom", "y": 1470, "size": 58},
+ "cover": {"frame": 122},
+ "scenes": [
+  {"type": "la-reveal", "start": 0, "transition": "cut", "label": "P E P S I ,   1 9 9 6",
+   "lines": [
+    {"text": "In 1996,", "fromWord": 0, "size": 96, "y": 480},
+    {"text": "a Pepsi ad offered", "fromWord": 3, "size": 88, "y": 610},
+    {"text": "a fighter jet.", "fromWord": 7, "size": 108, "y": 750, "accent": ["jet."]}],
+   "items": [{"kind": "rocket", "x": 540, "y": 1380, "s": 3, "at": "w8"}]},
+  {"type": "la-counter", "start": "w10-0.1", "transition": "fade", "title": "The price?", "value": 7, "prefix": "", "suffix": "M", "decimals": 0, "at": "w12", "countDur": 1.3, "caption": "PEPSI POINTS FOR THE JET", "y": 900},
+  {"type": "la-counter", "start": "w16-0.1", "transition": "fade", "title": "But points could be bought", "value": 0.1, "prefix": "$", "suffix": "", "decimals": 2, "at": "w19", "countDur": 1.0, "caption": "PER POINT", "y": 900},
+  {"type": "la-reveal", "start": "w22-0.1", "transition": "fade", "label": "D O   T H E   M A T H",
+   "lines": [
+    {"text": "7,000,000 points", "fromWord": 22, "size": 88, "y": 500},
+    {"text": "x $0.10", "fromWord": 22, "size": 100, "y": 640}],
+   "items": [{"kind": "coinStack", "x": 540, "y": 1380, "s": 3, "at": "w24"}]},
+  {"type": "la-counter", "start": "w25-0.1", "transition": "fade", "title": "The jet, in dollars", "value": 700, "prefix": "$", "suffix": "K", "decimals": 0, "at": "w26", "countDur": 1.3, "caption": "ABOUT $700,000 IN POINTS", "y": 900},
+  {"type": "la-flow", "start": "w29-0.1", "transition": "fade", "title": "The check", "at": 0.3, "step": 1.3, "dir": "h", "y": 900,
+   "nodes": [
+    {"kind": "person", "label": "21-YEAR-OLD STUDENT", "s": 1.3},
+    {"kind": "banknote", "label": "CHECK: ~$700K", "s": 1.3, "accent": true},
+    {"kind": "office", "label": "PEPSI", "s": 1.3}]},
+  {"type": "la-reveal", "start": "w40-0.1", "transition": "fade", "label": "T H E   A N S W E R",
+   "lines": [
+    {"text": "Pepsi said no.", "fromWord": 40, "size": 110, "y": 520, "accent": ["no."]}],
+   "items": [{"kind": "cross", "x": 540, "y": 1300, "s": 3, "at": "w42"}]},
+  {"type": "la-reveal", "start": "w43-0.1", "transition": "fade", "label": "T H E   D E F E N S E",
+   "lines": [
+    {"text": "\"It's a joke.\"", "fromWord": 44, "size": 110, "y": 520, "accent": ["joke.\""]},
+    {"text": "A judge agreed.", "fromWord": 50, "size": 100, "y": 680}],
+   "items": [{"kind": "contract", "x": 540, "y": 1380, "s": 3, "at": "w49"}]},
+  {"type": "la-counter", "start": "w53-0.1", "transition": "fade", "title": "The rerun ad", "value": 700, "prefix": "", "suffix": "M", "decimals": 0, "at": "w58", "countDur": 1.3, "caption": "POINTS FOR THE JET, SECOND TIME", "y": 900},
+  {"type": "la-reveal", "start": "w63-0.1", "transition": "fade", "label": "T H E   L E S S O N",
+   "lines": [
+    {"text": "Any joke in an ad", "fromWord": 65, "size": 92, "y": 520},
+    {"text": "will be read", "fromWord": 70, "size": 92, "y": 650},
+    {"text": "literally.", "fromWord": 73, "size": 120, "y": 790, "accent": ["literally."]}]},
+  {"type": "la-reveal", "start": "w76-0.1", "transition": "fade", "label": "Y O U R   C A L L",
+   "lines": [
+    {"text": "Would you have", "fromWord": 76, "size": 100, "y": 520},
+    {"text": "sent the check?", "fromWord": 79, "size": 110, "y": 660, "accent": ["check?"]}]},
+  {"type": "la-end", "start": "w82-0.1", "transition": "fade", "signoff": "Would you have sent the check?", "fromWord": 82, "outro": "Follow for more", "outroWord": 83, "note": "@behindthebrand.explained"}
+ ]
+}

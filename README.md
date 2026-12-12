@@ -1,4 +1,7 @@
-## Latest: 2026-12-11
+## Latest: 2026-12-12
+- Carousel: Disney is twice the size of Netflix. But Netflix earns 10x more from streaming. (BRAND VS BRAND, number cover)
+- Reel: In 1996 a Pepsi ad offered a fighter jet for 7 million points (silent: ElevenLabs payment issue, no photos)
+
 - Carousel: Quibi raised $1.75B. Then shut down in six months. (BIG FAILS, photo cover)
 - Reel: One company owns Ray-Ban, Oakley, Sunglass Hut and LensCrafters (silent: ElevenLabs payment issue)
 - Carousel: An IKEA Billy cost C$98 in 1979. Thirty years later, C$69.99. (WHY IT COSTS THAT, number cover)

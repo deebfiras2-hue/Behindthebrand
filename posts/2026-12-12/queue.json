@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "BRAND VS BRAND",
+   "time_utc": "2026-12-12T12:00:00Z",
+   "files": [
+    "posts/2026-12-12/CAROUSEL/1.jpg",
+    "posts/2026-12-12/CAROUSEL/2.jpg",
+    "posts/2026-12-12/CAROUSEL/3.jpg",
+    "posts/2026-12-12/CAROUSEL/4.jpg",
+    "posts/2026-12-12/CAROUSEL/5.jpg",
+    "posts/2026-12-12/CAROUSEL/6.jpg",
+    "posts/2026-12-12/CAROUSEL/7.jpg"
+   ],
+   "caption": "Disney is twice the size of Netflix. But Netflix earns 10x more from streaming 🎬\n\nIn 2025, Netflix made $13.3B of operating income on $45.2B of revenue, and its whole business is streaming.\nDisney's streaming arm earned $1.3B on $24.6B in fiscal 2025.\nDisney's real money? Parks, cruises and products: $10.0B.\n\nTeam Netflix or team Disney? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Netflix Q4 2025 shareholder letter (Jan 2026); Disney fiscal 2025 results (Nov 2025). Netflix = calendar 2025, Disney = year to Sept 27, 2025.\n\n#behindthebrand #business #businessstrategy #netflix #disney #streaming #brandvsbrand #entrepreneur #marketing #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-12T18:00:00Z",
+   "files": [
+    "posts/2026-12-12/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-12/REEL/reel-cover.jpg",
+   "caption": "In 1996, a Pepsi ad offered a fighter jet for 7 million Pepsi Points ✈️\n\nPoints could be bought for 10 cents each. That's about $700,000.\nA 21-year-old student mailed Pepsi a check for about that. Pepsi said the ad was a joke, and a judge agreed.\nThe lesson: any joke in an ad will be read literally by someone.\n\nWould you have sent the check? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: CBS News; Leonard v. PepsiCo, 88 F. Supp. 2d 116 (S.D.N.Y. 1999)\n\n#behindthebrand #business #businessstrategy #pepsi #marketing #advertising #branding #entrepreneur #lessons #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": true
+  }
+ ]
+}
