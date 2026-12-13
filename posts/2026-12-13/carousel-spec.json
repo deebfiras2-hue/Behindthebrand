@@ -1,0 +1,18 @@
+{
+ "cover": {"pill":"5 THINGS YOU DIDN'T KNOW","photo":"posts/2026-12-13/src/village.jpg","focus":[0.5,0.62],
+  "headline":"Adidas reportedly bought its three stripes for {€1,600 and two bottles of whisky.}","hsize":72,"head_y":790,
+  "credit":"Photo: Visitor7 / CC BY-SA 3.0 via Wikimedia Commons"},
+ "slides":[
+ {"label":"FACT 1 OF 5","kicker":"THE NAME","headline":"A {family feud} split a town.","hsize":96,
+  "body":"Adidas is named after *Adi Dassler.* He and his brother *Rudolf* ran a shoe business in *Herzogenaurach, Germany.* In *1948* they split. Adi started *Adidas.* Rudolf started *Puma,* on the other side of the river.","bsize":44,"source":"History.com; Fortune"},
+ {"label":"FACT 2 OF 5","kicker":"THE LOGO","headline":"Two bottles of {whisky.}","hsize":104,
+  "body":"The story, as widely reported: in *1952* Adidas bought the *three stripes* from Finnish sports brand *Karhu* for about *€1,600* and *two bottles of whisky.* Today it is one of the most recognised logos in sport.","bsize":44,"source":"The Drinks Business; VinePair; Karhu history"},
+ {"label":"FACT 3 OF 5","kicker":"THE DEAL","headline":"Fans held up their {shoes.}","hsize":100,
+  "body":"In *July 1986,* at *Madison Square Garden,* Run-DMC asked the crowd to hold up their Adidas. An Adidas executive was watching, and a *reported seven-figure* deal followed. Guinness calls it the *first non-sporting sneaker endorsement.*","bsize":42,"source":"Guinness World Records; Mr Porter"},
+ {"label":"FACT 4 OF 5","kicker":"THE CRASH","headline":"{Yeezy} ended. Losses began.","hsize":96,
+  "body":"In *October 2022* Adidas ended its *Yeezy* deal with *Ye.* It warned that the unsold stock could cost about *$1.3 billion* of sales. For *2023* it posted a *€58 million net loss,* its *first annual loss since 1992.*","bsize":42,"source":"Fortune (Feb 2023); Reuters via Fortune (Mar 2024); CNN"},
+ {"label":"FACT 5 OF 5","kicker":"THE COMEBACK","headline":"{€24.8 billion.} A record.","hsize":100,
+  "body":"In *2025,* Adidas sales hit a record *€24.8 billion.* *Operating profit* jumped *54%* to *€2.06 billion,* with *no Yeezy contribution.* The adidas brand grew *13%* at constant currency.","bsize":46,"source":"adidas Annual Report 2025; RTÉ (Jan 2026)"}
+ ],
+ "last":{"headline":"A strong {brand} outlasts the deals built around it.","body":"Adidas survived a family split, a $1.3 billion Yeezy problem and a rival across the river. Which Adidas shoe would you keep forever?"}
+}

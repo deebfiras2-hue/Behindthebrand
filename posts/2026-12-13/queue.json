@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "5 THINGS YOU DIDN'T KNOW",
+   "time_utc": "2026-12-13T12:00:00Z",
+   "files": [
+    "posts/2026-12-13/CAROUSEL/1.jpg",
+    "posts/2026-12-13/CAROUSEL/2.jpg",
+    "posts/2026-12-13/CAROUSEL/3.jpg",
+    "posts/2026-12-13/CAROUSEL/4.jpg",
+    "posts/2026-12-13/CAROUSEL/5.jpg",
+    "posts/2026-12-13/CAROUSEL/6.jpg",
+    "posts/2026-12-13/CAROUSEL/7.jpg"
+   ],
+   "caption": "Adidas reportedly bought its three stripes for about €1,600 and two bottles of whisky 🥃\n\nAdidas was born from a brothers' feud: in 1948 Adi Dassler and his brother Rudolf split. Adi made Adidas, Rudolf made Puma.\nIn 1986, Run-DMC fans held up their Adidas at Madison Square Garden and a landmark endorsement deal followed.\nIn 2023 the Yeezy fallout led to a €58M net loss. In 2025, record sales of €24.8B.\n\nWhich Adidas shoe would you keep forever? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: adidas Annual Report 2025; Fortune; CNN; Guinness World Records; The Drinks Business; History.com. The whisky deal is widely reported but not confirmed by the companies.\nPhoto: Visitor7 / CC BY-SA 3.0 via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #adidas #sneakers #brandstory #entrepreneur #marketing #runDMC #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-13T18:00:00Z",
+   "files": [
+    "posts/2026-12-13/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-13/REEL/reel-cover.jpg",
+   "caption": "United Airlines once put its frequent flyer miles up as collateral for a $5 billion loan ✈️\n\nIn 2020, United valued MileagePlus at about $21.9 billion, nearly double the airline's stock market value.\nWhy? Banks and credit card companies buy miles from United to give out as rewards.\nThe lesson: sometimes the loyalty program is the real business.\n\nWould you trust miles as money? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: United Airlines SEC filing (June 2020); Skift; The Guardian; Bloomberg; Reuters. The $21.9B is United's own estimate.\nVisuals: original line-art animation\n\n#behindthebrand #business #businessstrategy #unitedairlines #airlines #loyalty #miles #finance #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": true
+  }
+ ]
+}
