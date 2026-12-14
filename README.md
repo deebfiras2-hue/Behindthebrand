@@ -1,4 +1,8 @@
-## Latest: 2026-12-13
+## Latest: 2026-12-14
+- Carousel: In 2025, Formula 1 earned $3.87B without building a single car (HOW THEY MAKE MONEY, photo cover)
+- Reel: BMW charged $18 a month for heated seats already in the car (silent: ElevenLabs payment issue, no photos)
+
+## 2026-12-13
 - Carousel: Adidas reportedly bought its three stripes for €1,600 and two bottles of whisky (5 THINGS YOU DIDN'T KNOW, photo cover)
 - Reel: United Airlines put its frequent flyer miles up as collateral for a $5B loan (silent: ElevenLabs payment issue, no photos)
 

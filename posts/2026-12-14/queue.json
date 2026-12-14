@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "HOW THEY MAKE MONEY",
+   "time_utc": "2026-12-14T12:00:00Z",
+   "files": [
+    "posts/2026-12-14/CAROUSEL/1.jpg",
+    "posts/2026-12-14/CAROUSEL/2.jpg",
+    "posts/2026-12-14/CAROUSEL/3.jpg",
+    "posts/2026-12-14/CAROUSEL/4.jpg",
+    "posts/2026-12-14/CAROUSEL/5.jpg",
+    "posts/2026-12-14/CAROUSEL/6.jpg",
+    "posts/2026-12-14/CAROUSEL/7.jpg"
+   ],
+   "caption": "Formula 1 earned $3.87 billion in 2025 without building a single car 🏎️\n\nF1's three big machines: media rights (31%), race promotion (27%) and sponsorship (22%), about 80% of revenue.\nCities and promoters pay F1 a fee to host each race. Then F1 pays about $1.4B to the 10 teams that actually build the cars.\nCadillac reportedly paid about $450M just to join as the 11th team.\n\nWhich would you rather own: a team, or the whole series? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Liberty Media 10-K and FY2025 results (Feb 2026); CNN and CNBC (Jan 2017); PlanetF1; BlackBook Motorsport; Athlon Sports. The $450M fee is widely reported, not confirmed by F1. The 60% team-payment share is our calculation.\nPhoto: pedrik / CC BY 2.0 via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #formula1 #f1 #sportsbusiness #entrepreneur #howtheymakemoney #money #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-14T18:00:00Z",
+   "files": [
+    "posts/2026-12-14/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-14/REEL/reel-cover.jpg",
+   "caption": "BMW once charged about $18 a month to switch on heated seats already built into the car 🔥\n\nIn 2022, BMW began selling heated seats as a monthly subscription in several countries. The hardware was in the car. The software kept it switched off.\nCustomers called it paying twice. In September 2023, BMW dropped the idea.\nPeople accept paying for new software. They hate paying to unlock what they already bought.\n\nWould you pay a monthly fee for heated seats? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Forbes (Sept 2023); TechCrunch (Sept 2023); Autocar interview with BMW board member Pieter Nota; Yahoo Finance. Price as reported (about $18 a month); not offered in the US.\nVisuals: original line-art animation\n\n#behindthebrand #business #businessstrategy #bmw #cars #subscription #pricing #entrepreneur #marketing #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": true
+  }
+ ]
+}

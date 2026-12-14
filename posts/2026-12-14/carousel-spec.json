@@ -1,0 +1,25 @@
+{
+ "cover": {"pill":"HOW THEY MAKE MONEY","photo":"posts/2026-12-14/src/austria.jpg","focus":[0.5,0.62],
+  "hero":"3.87","hero_cur":"$","hero_suf":"B","hero_size":190,"head_y":650,
+  "headline":"In 2025, Formula 1 earned this {without building a single car.}","hsize":68,
+  "credit":"Photo: pedrik / CC BY 2.0 via Wikimedia Commons"},
+ "slides":[
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE BIG PICTURE","headline":"Three machines make {80%.}",
+   "body":"In *2025,* Formula 1 had *$3.87 billion* in revenue, up *14%.* *Media rights:* *31%.* *Race promotion:* *27%.* *Sponsorship:* *22%.* Together, about *80%.* One of them surprises people most.","hsize":96,"bsize":42,
+   "source":"Liberty Media 10-K FY2025 (revenue shares); shares added up by us"},
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE HOSTS","headline":"Cities {pay} to host a race.",
+   "body":"*Race promotion* is *27%* of F1's revenue: more than a quarter. Promoters pay F1 a *fee* to stage each Grand Prix, mostly *in advance,* with *annual increases* built in. Reported fees: *tens of millions* of dollars per race.","hsize":92,"bsize":42,
+   "source":"Liberty Media 10-K FY2025; PlanetF1 (fees as reported, not official)"},
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE TEAMS","headline":"Then F1 pays {$1.4B} to the teams.",
+   "body":"F1 doesn't build the cars. The *10 teams* do. In *2025,* Liberty Media paid them about *$1.4 billion,* roughly *60%* of F1's profit before those payments. The series sells the stage. The teams bring the show.","hsize":92,"bsize":42,
+   "source":"Liberty Media FY2025 results; BlackBook Motorsport; 60% is our calculation"},
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE ENTRY FEE","headline":"A new team pays {$450M} to join.",
+   "body":"For *2026,* Cadillac became the *11th team.* General Motors reportedly paid an *“anti-dilution” fee* of about *$450 million,* shared among the *other ten teams.* More teams would split the same prize pot, so the newcomer pays up first.","hsize":92,"bsize":40,
+   "source":"PlanetF1; Athlon Sports (widely reported, not confirmed by F1)"},
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE DEAL","headline":"Bought for {$8 billion.}",
+   "body":"In *January 2017,* Liberty Media completed its takeover of Formula 1 at an *enterprise value of $8 billion,* with *$4.4 billion* for the shares. In *2025,* F1 earned *$632 million* in operating income, up *28%.*","hsize":96,"bsize":42,
+   "source":"CNN; CNBC (Jan 2017); Liberty Media FY2025 results"}
+ ],
+ "last":{"headline":"Own the {stage.} Let others build the {cars.}",
+  "body":"F1 sells TV rights, host fees and sponsorships, then shares a big slice of the profit with the teams. Which would you rather own: a team, or the whole series?"}
+}
