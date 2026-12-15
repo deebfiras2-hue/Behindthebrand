@@ -71,12 +71,15 @@ def cover(spec):
     fh = gel(size); fc = gel(int(size*0.42))
     wc = d.textlength(cur, font=fc) if cur else 0
     wh = d.textlength(hero, font=fh)
-    total = wc + (10 if cur else 0) + wh
+    suf = spec.get("hero_suf",""); fs = gel(int(size*0.30))
+    ws = d.textlength(suf, font=fs) if suf else 0
+    total = wc + (10 if cur else 0) + wh + ws
     x = (W-total)/2; base = spec.get("hero_y", 250)
     if cur:
         d.text((x, base+size*0.05), cur, font=fc, fill=GREEN)
         x += wc+10
     d.text((x, base), hero, font=fh, fill=CREAM)
+    if suf: d.text((x+wh, base+size*0.62), suf, font=fs, fill=GREEN)
     # label box
     fl = barlow(34, True); lt = spec["label"]; lw = tw(d,lt,fl,5)+72
     ly = base + size*1.22 + 10

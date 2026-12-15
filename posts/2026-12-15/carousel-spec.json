@@ -1,0 +1,20 @@
+{
+ "cover": {"pill":"MARKETING TRICK","hero":"11","hero_size":360,"hero_y":230,"hero_suf":" YRS",
+  "label":"OF SLIDING US COKE SALES. THEN, NAMES.",
+  "headline":"Coke swapped its {logo} for {your name.}"},
+ "slides":[
+  {"label":"MARKETING TRICK","kicker":"THE PROBLEM","headline":"Coke was {shrinking} at home.",
+   "body":"For about *11 years,* Coke's *US sales volume* had been sliding. Everyone knew the logo. Nobody needed a *new reason* to buy. So in *2014,* Coke stopped selling the *logo* and started selling the *customer.*","hsize":90,"bsize":42,
+   "source":"The Wall Street Journal via Adweek; NBC News (2014)"},
+  {"label":"MARKETING TRICK","kicker":"THE SWAP","headline":"The logo made way for a {first name.}",
+   "body":"The idea began in *Australia* in *2011.* On one side of the bottle, *\"Coca-Cola\"* was replaced by *\"Share a Coke with\"* and a name. In the *US* in *2014,* about *250 popular names* went on *20-ounce bottles.*","hsize":86,"bsize":42,
+   "source":"Coca-Cola / Ogilvy campaign; NBC News; Wikipedia (pointer)"},
+  {"label":"MARKETING TRICK","kicker":"THE PSYCHOLOGY","headline":"A name turns a soda into a {gift.}",
+   "body":"Spot *your own name,* or a *friend's,* and a *plain soda* becomes a reason to *buy, photograph and share.* Coke even toured a machine that printed names on about *1 million cans* at *500 stops* in the US.","hsize":92,"bsize":42,
+   "source":"NBC News; The Wall Street Journal (2014)"},
+  {"label":"MARKETING TRICK","kicker":"THE RESULT","headline":"First rise in {over a decade.}",
+   "body":"In the *12 weeks to August 2014,* Coke's *US volume* rose *0.4%* and *sales dollars 2.5%,* per scanner data reported by the *WSJ.* In *Australia,* Ogilvy estimated *young-adult consumption* rose *7%.* Those are *estimates,* not audited results.","hsize":92,"bsize":40,
+   "source":"WSJ via Adweek (Sept 2014); NBC News; Ogilvy (agency estimate)"}
+ ],
+ "last":{"headline":"Don't just show your {brand.} Show the {customer.}","body":"Coke made each bottle personal, and people did the advertising for free. Which name would you look for on a Coke bottle?"}
+}

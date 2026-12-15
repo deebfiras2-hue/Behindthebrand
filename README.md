@@ -15,3 +15,7 @@
 - Reel: Crocs paid $10 million for a basement business, because of the holes (silent: ElevenLabs payment issue, no photos: Wikimedia 429)
 - Carousel: That's how many vacuums James Dyson built before one worked. 5,126 failed. (FOUNDER STORY, photo cover)
 - Reel: LVMH owns champagne, perfume, watches, even Sephora. One division makes almost 3/4 of the profit (silent: ElevenLabs payment issue)
+
+## 2026-12-15
+- Carousel: Coke swapped its logo for your name (MARKETING TRICK, Coca-Cola, number cover)
+- Reel: A $4,500 video became a billion-dollar deal: Dollar Shave Club (silent: ElevenLabs payment issue, no photos)

@@ -1,0 +1,53 @@
+{
+ "id": "dollar-shave-club",
+ "duration": 39.8,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {"src": "dollar-shave-club/voice.mp3", "words": "dollar-shave-club/words.json"},
+ "music": {"src": "music/upbeat-1.mp3", "speechDb": -14, "gapDb": -14, "tailDb": -12},
+ "narration": {"pos": "bottom", "y": 1470, "size": 58},
+ "cover": {"frame": 100},
+ "scenes": [
+  {"type": "la-reveal", "start": 0, "transition": "cut", "label": "O N E   V I D E O",
+   "lines": [
+    {"text": "A video that cost", "fromWord": 0, "size": 88, "y": 440},
+    {"text": "about $4,500", "fromWord": 4, "size": 112, "y": 580, "accent": ["$4,500"]},
+    {"text": "became a", "fromWord": 10, "size": 76, "y": 800},
+    {"text": "billion-dollar deal.", "fromWord": 12, "size": 84, "y": 900, "accent": ["deal."]}],
+   "items": [{"kind": "phone", "x": 540, "y": 1330, "s": 3, "at": "w3", "params": {"screen": "lit"}}]},
+  {"type": "la-reveal", "start": "w15-0.1", "transition": "fade", "label": "M A R C H   2 0 1 2",
+   "lines": [
+    {"text": "Michael Dubin", "fromWord": 19, "size": 100, "y": 480},
+    {"text": "posts a funny ad", "fromWord": 21, "size": 90, "y": 620, "accent": ["funny"]},
+    {"text": "for Dollar Shave Club.", "fromWord": 27, "size": 62, "y": 760}],
+   "items": [{"kind": "person", "x": 540, "y": 1330, "s": 3.2, "at": "w19", "params": {"pose": "phone"}}]},
+  {"type": "la-counter", "start": "w33-0.1", "transition": "fade", "title": "Within 2 days", "value": 12000, "suffix": "", "decimals": 0, "at": "w39", "countDur": 1.6,
+   "caption": "ORDERS, AS REPORTED", "y": 900},
+  {"type": "la-reveal", "start": "w42-0.1", "transition": "fade", "label": "T H E   R E S U L T",
+   "lines": [
+    {"text": "The website", "fromWord": 42, "size": 110, "y": 560},
+    {"text": "crashed.", "fromWord": 44, "size": 160, "y": 700, "accent": ["crashed."]}]},
+  {"type": "la-flow", "start": "w45-0.1", "transition": "fade", "title": "Why it worked", "at": 1.0, "step": 2.4, "dir": "h", "y": 900,
+   "nodes": [
+    {"kind": "priceTag", "label": "PRICEY RAZORS", "s": 1.3},
+    {"kind": "van", "label": "BY MAIL", "s": 1.3},
+    {"kind": "coinStack", "label": "~$1 A MONTH", "s": 1.3, "accent": true}]},
+  {"type": "la-reveal", "start": "w66-0.1", "transition": "fade", "label": "J U L Y   2 0 1 6",
+   "lines": [
+    {"text": "Unilever", "fromWord": 70, "size": 130, "y": 540},
+    {"text": "bought the company.", "fromWord": 71, "size": 84, "y": 700, "accent": ["company."]}]},
+  {"type": "la-counter", "start": "w76-0.1", "transition": "fade", "title": "Unilever paid", "value": 1, "at": "w77", "countDur": 1.2,
+   "prefix": "$", "suffix": "B", "caption": "BILLION DOLLARS, REPORTED, NOT CONFIRMED", "y": 900},
+  {"type": "la-reveal", "start": "w80-0.1", "transition": "fade", "label": "T H E   L E S S O N",
+   "lines": [
+    {"text": "Say what everyone", "fromWord": 82, "size": 88, "y": 520},
+    {"text": "is thinking.", "fromWord": 85, "size": 110, "y": 650, "accent": ["thinking."]},
+    {"text": "Make it fun.", "fromWord": 88, "size": 130, "y": 850, "accent": ["fun."]}]},
+  {"type": "la-reveal", "start": "w91-0.1", "transition": "fade", "label": "Y O U R   C A L L",
+   "lines": [
+    {"text": "Would you switch", "fromWord": 91, "size": 100, "y": 480},
+    {"text": "to a razor", "fromWord": 94, "size": 100, "y": 620},
+    {"text": "subscription?", "fromWord": 97, "size": 120, "y": 760, "accent": ["subscription?"]}]},
+  {"type": "la-end", "start": "w98-0.1", "transition": "fade", "signoff": "Would you switch to a razor subscription?", "fromWord": 91, "outro": "Follow for more", "outroWord": 98, "note": "@behindthebrand.explained"}
+ ]
+}
