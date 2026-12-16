@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "FOUNDER STORY",
+   "time_utc": "2026-12-16T12:00:00Z",
+   "files": [
+    "posts/2026-12-16/CAROUSEL/1.jpg",
+    "posts/2026-12-16/CAROUSEL/2.jpg",
+    "posts/2026-12-16/CAROUSEL/3.jpg",
+    "posts/2026-12-16/CAROUSEL/4.jpg",
+    "posts/2026-12-16/CAROUSEL/5.jpg",
+    "posts/2026-12-16/CAROUSEL/6.jpg"
+   ],
+   "caption": "Yvon Chouinard built Patagonia into a roughly $3 billion company. In 2022 he gave it away 🏔️\n\nIt began with a used coal-fired forge in 1957, where he hammered steel climbing pitons.\nIn 1972 his catalog told climbers to stop using the very pitons he sold, because they damaged the rock. In 1973 he launched Patagonia.\nIn September 2022 the family handed ownership to a trust (2% voting stock) and a climate nonprofit (98% nonvoting stock).\nHis letter: \"Earth is now our only shareholder.\"\n\nWould you give away a company you built? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Patagonia company history; AP and NPR (Sept 2022); Fortune (Sept 2022); Outside Business Journal; Gear Patrol. Company value of about $3B as reported by the press.\nPhoto: Sam Beebe / CC BY 2.0 via Openverse\n\n#behindthebrand #business #businessstrategy #patagonia #yvonchouinard #founderstory #entrepreneur #sustainability #branding #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-16T18:00:00Z",
+   "files": [
+    "posts/2026-12-16/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-16/REEL/reel-cover.jpg",
+   "caption": "Trader Joe's and Aldi look like rivals. But they're reportedly owned by two sides of the same German family 🛒\n\nIn 1961 brothers Theo and Karl Albrecht split their grocery empire in two. Karl's side became Aldi Süd, which runs Aldi in the US.\nIn 1979 Theo Albrecht bought Trader Joe's from its founder, Joe Coulombe.\nSame family roots, two very different stores: one cheap and plain, one quirky and fun.\n\nWhich one's your store? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Fortune (2010); NPR (Feb 2020, Coulombe obituary); CNBC (2019, Aldi founders); WRAL archive. Ownership wording varies by outlet; Trader Joe's operates independently of Aldi.\nVisuals: original line-art animation. Sound: music only (voiceover unavailable today).\n\n#behindthebrand #business #businessstrategy #traderjoes #aldi #retail #grocery #familybusiness #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": true
+  }
+ ]
+}

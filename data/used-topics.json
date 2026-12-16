@@ -332,5 +332,19 @@
   "angle": "$4,500 launch video, 12,000 orders in 2 days, Unilever ~$1B 2016",
   "series": "reel",
   "format": "reel"
+ },
+ {
+  "date": "2026-12-16",
+  "brand": "Patagonia",
+  "angle": "founder story: 1957 forge, 1972 anti-piton catalog, 2022 $3B ownership given to trust+nonprofit",
+  "series": "FOUNDER STORY",
+  "format": "carousel"
+ },
+ {
+  "date": "2026-12-16",
+  "brand": "Trader Joe's / Aldi",
+  "angle": "owned by two branches of Albrecht family; 1979 purchase; Aldi split 1961",
+  "series": "reel",
+  "format": "reel"
  }
 ]

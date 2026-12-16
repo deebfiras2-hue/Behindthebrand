@@ -1,4 +1,8 @@
-## Latest: 2026-12-14
+## Latest: 2026-12-16
+- Carousel: He built a $3 billion brand. Then gave it away. (FOUNDER STORY, Patagonia, photo cover)
+- Reel: Trader Joe's and Aldi look like rivals. They're reportedly owned by two sides of one family (silent: ElevenLabs payment issue, no photos)
+
+## 2026-12-14
 - Carousel: In 2025, Formula 1 earned $3.87B without building a single car (HOW THEY MAKE MONEY, photo cover)
 - Reel: BMW charged $18 a month for heated seats already in the car (silent: ElevenLabs payment issue, no photos)
 

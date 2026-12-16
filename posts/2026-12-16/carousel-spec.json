@@ -1,0 +1,57 @@
+{
+ "cover": {
+  "pill": "FOUNDER STORY",
+  "photo": "posts/2026-12-16/src/chouinard.jpg",
+  "focus": [
+   0.7,
+   0.62
+  ],
+  "head_y": 770,
+  "headline": "He built a {$3 billion} brand. Then {gave it away.}",
+  "hsize": 84,
+  "credit": "Photo: Sam Beebe / CC BY 2.0 via Openverse"
+ },
+ "slides": [
+  {
+   "label": "FOUNDER STORY",
+   "kicker": "THE START",
+   "headline": "It began with a {used forge.}",
+   "body": "In *1957,* Yvon Chouinard bought a *second-hand coal-fired forge* and began hammering *steel climbing pitons* for Yosemite. His gear sold so well that by *1970* his company was the *largest climbing-hardware supplier* in the US.",
+   "hsize": 92,
+   "bsize": 42,
+   "source": "Patagonia company history; Gear Patrol"
+  },
+  {
+   "label": "FOUNDER STORY",
+   "kicker": "THE TURNING POINT",
+   "headline": "Then he attacked his own {bestseller.}",
+   "body": "Pitons were damaging the rock. So the *1972* Chouinard Equipment catalog opened with an essay urging climbers to *stop using them.* In *1973,* clothing sales were outgrowing the hardware, and he launched *Patagonia.*",
+   "hsize": 88,
+   "bsize": 42,
+   "source": "Patagonia company history; Chouinard Equipment catalog, 1972"
+  },
+  {
+   "label": "FOUNDER STORY",
+   "kicker": "SEPTEMBER 2022",
+   "headline": "The family gave up {ownership.}",
+   "body": "Chouinard and his family handed the company, valued at about *$3 billion,* to two bodies. The *2% voting stock* went to the *Patagonia Purpose Trust.* The *98% nonvoting stock* went to *Holdfast Collective,* a climate nonprofit. The family took *no money* out of the deal.",
+   "hsize": 92,
+   "bsize": 40,
+   "source": "AP / NPR (Sept 2022); Fortune; Outside Business Journal"
+  },
+  {
+   "label": "FOUNDER STORY",
+   "kind": "quote",
+   "kicker": "HIS OPEN LETTER",
+   "quote": "Earth is now our only {shareholder.}",
+   "qsize": 84,
+   "by": "YVON CHOUINARD, SEPT 2022",
+   "body": "Profits not reinvested in the business are meant to go to *fighting climate change,* not to owners.",
+   "source": "Patagonia open letter, as reported by NPR and others"
+  }
+ ],
+ "last": {
+  "headline": "Know what you're {building it for.}",
+  "body": "Chouinard never sold or went public. He built the company on his own rules, and kept them even at the end. Would you give away a company you built?"
+ }
+}

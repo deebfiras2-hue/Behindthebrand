@@ -1,0 +1,279 @@
+{
+ "id": "trader-joes",
+ "duration": 40.3,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "trader-joes/voice.mp3",
+  "words": "trader-joes/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -14,
+  "gapDb": -14,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 80
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "L O O K   A L I K E ?",
+   "lines": [
+    {
+     "text": "Trader Joe's",
+     "fromWord": 0,
+     "size": 110,
+     "y": 520,
+     "accent": [
+      "Joe's"
+     ]
+    },
+    {
+     "text": "and Aldi",
+     "fromWord": 2,
+     "size": 100,
+     "y": 660
+    },
+    {
+     "text": "look like rivals.",
+     "fromWord": 4,
+     "size": 84,
+     "y": 810,
+     "accent": [
+      "rivals."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 300,
+     "y": 1330,
+     "s": 2.4,
+     "at": "w0"
+    },
+    {
+     "kind": "shop",
+     "x": 780,
+     "y": 1330,
+     "s": 2.4,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w7-0.1",
+   "transition": "fade",
+   "label": "T H E   T W I S T",
+   "lines": [
+    {
+     "text": "Same German",
+     "fromWord": 16,
+     "size": 110,
+     "y": 520
+    },
+    {
+     "text": "family.",
+     "fromWord": 18,
+     "size": 170,
+     "y": 670,
+     "accent": [
+      "family."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "crowd",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w16"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w19-0.1",
+   "transition": "fade",
+   "title": "The Albrecht brothers split their empire in",
+   "value": 1961,
+   "at": "w21",
+   "countDur": 1.4,
+   "suffix": "",
+   "decimals": 0,
+   "caption": "THEO AND KARL ALBRECHT",
+   "y": 900
+  },
+  {
+   "type": "la-flow",
+   "start": "w33-0.1",
+   "transition": "fade",
+   "title": "Karl's side",
+   "at": 1.0,
+   "step": 2.2,
+   "dir": "h",
+   "y": 900,
+   "nodes": [
+    {
+     "kind": "person",
+     "label": "KARL",
+     "s": 1.3
+    },
+    {
+     "kind": "storefront",
+     "label": "ALDI S\u00dcD",
+     "s": 1.3
+    },
+    {
+     "kind": "sign",
+     "label": "ALDI IN THE US",
+     "s": 1.3,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w44-0.1",
+   "transition": "fade",
+   "label": "1 9 7 9",
+   "lines": [
+    {
+     "text": "Theo bought",
+     "fromWord": 44,
+     "size": 110,
+     "y": 500
+    },
+    {
+     "text": "Trader Joe's.",
+     "fromWord": 46,
+     "size": 120,
+     "y": 650,
+     "accent": [
+      "Joe's."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "shop",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w44"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w56-0.1",
+   "transition": "fade",
+   "label": "S A M E   R O O T S",
+   "lines": [
+    {
+     "text": "One is cheap",
+     "fromWord": 62,
+     "size": 96,
+     "y": 480
+    },
+    {
+     "text": "and plain.",
+     "fromWord": 65,
+     "size": 110,
+     "y": 610,
+     "accent": [
+      "plain."
+     ]
+    },
+    {
+     "text": "One is quirky",
+     "fromWord": 67,
+     "size": 96,
+     "y": 820
+    },
+    {
+     "text": "and fun.",
+     "fromWord": 70,
+     "size": 120,
+     "y": 950,
+     "accent": [
+      "fun."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w73-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Two brands.",
+     "fromWord": 75,
+     "size": 110,
+     "y": 500
+    },
+    {
+     "text": "Two kinds",
+     "fromWord": 77,
+     "size": 100,
+     "y": 660
+    },
+    {
+     "text": "of shoppers.",
+     "fromWord": 80,
+     "size": 120,
+     "y": 800,
+     "accent": [
+      "shoppers."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w83-0.1",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Which one's",
+     "fromWord": 83,
+     "size": 110,
+     "y": 500
+    },
+    {
+     "text": "your store?",
+     "fromWord": 85,
+     "size": 140,
+     "y": 660,
+     "accent": [
+      "store?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w87-0.1",
+   "transition": "fade",
+   "signoff": "Which one's your store?",
+   "fromWord": 83,
+   "outro": "Follow for more",
+   "outroWord": 87,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}
