@@ -1,0 +1,20 @@
+{
+ "cover": {"pill": "WHY IT COSTS THAT", "hero": "35", "hero_suf": "YEARS", "hero_size": 360, "label": "DOLLAR TREE, 1986 TO 2021",
+  "headline": "Everything cost {$1.} Then they broke their own rule."},
+ "slides": [
+  {"label": "WHY IT COSTS THAT", "kicker": "THE PRICE", "headline": "The price was the {brand.}",
+   "body": "Dollar Tree began selling at *$1* in *1986.* The chain held that price for about *35 years,* until *2021.* The name was the promise: walk in, everything costs *a dollar.*",
+   "hsize": 92, "bsize": 42, "source": "Fortune, Nov 2021; NPR, Nov 2021"},
+  {"label": "WHY IT COSTS THAT", "kicker": "THE SQUEEZE", "headline": "But the dollar kept {shrinking.}",
+   "body": "By the US government's own inflation calculator, *$1 in 1986* had the buying power of about *$2.25 in 2021.* Reports said the *$1 cap* also limited what the chain could sell, which narrowed the range it could sell.",
+   "hsize": 92, "bsize": 40, "source": "Fortune, Nov 2021 (US BLS calculator); NPR, Nov 2021"},
+  {"label": "WHY IT COSTS THAT", "kicker": "NOVEMBER 2021", "headline": "Then came {$1.25.}",
+   "body": "The company announced a *25-cent* rise for most items. CEO Michael Witynski said it was *permanent* and *not a reaction* to short-term conditions. In test stores, *91%* of surveyed shoppers said they would shop *as often or more.*",
+   "hsize": 92, "bsize": 40, "source": "Dollar Tree Q3 2021 earnings call, via Fortune and Supermarket News"},
+  {"label": "WHY IT COSTS THAT", "kicker": "MARCH 2024", "headline": "Now the name is just a {name.}",
+   "body": "Dollar Tree said that year it would carry *300+ items* priced from *$1.50 to $7,* with the entry price staying at *$1.25.* The famous *$1* is gone. The chain still goes by the name Dollar Tree.",
+   "hsize": 92, "bsize": 40, "source": "Fortune, Mar 2024"}
+ ],
+ "last": {"headline": "When the price is your promise, {changing it} is the hardest move.",
+  "body": "Dollar Tree kept the name and moved the number, one quarter at a time. Would you rather pay $1 for less, or $1.25 for more?"}
+}

@@ -1,0 +1,268 @@
+{
+ "id": "instagram-deal",
+ "duration": 38.4,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "instagram-deal/voice.mp3",
+  "words": "instagram-deal/words.json"
+ },
+ "music": {
+  "src": "music/upbeat-1.mp3",
+  "speechDb": -14,
+  "gapDb": -14,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "I N S T A G R A M ,  2 0 1 2",
+   "lines": [
+    {
+     "text": "Thirteen",
+     "fromWord": 0,
+     "size": 120,
+     "y": 500,
+     "accent": [
+      "Thirteen"
+     ]
+    },
+    {
+     "text": "employees.",
+     "fromWord": 1,
+     "size": 120,
+     "y": 650
+    },
+    {
+     "text": "No profits.",
+     "fromWord": 2,
+     "size": 110,
+     "y": 830,
+     "accent": [
+      "profits."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "crowd",
+     "x": 540,
+     "y": 1330,
+     "s": 2.6,
+     "at": "w0"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w4-0.1",
+   "transition": "fade",
+   "title": "Facebook paid about",
+   "value": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "at": "w9",
+   "countDur": 1.2,
+   "decimals": 0,
+   "caption": "FOR A 13-PERSON COMPANY",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w13-0.1",
+   "transition": "fade",
+   "label": "A P R I L   2 0 1 2",
+   "lines": [
+    {
+     "text": "That's",
+     "fromWord": 13,
+     "size": 110,
+     "y": 500
+    },
+    {
+     "text": "Instagram.",
+     "fromWord": 14,
+     "size": 140,
+     "y": 650,
+     "accent": [
+      "Instagram."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "phone",
+     "x": 540,
+     "y": 1250,
+     "s": 4.2,
+     "at": "w14",
+     "params": {
+      "screen": "grid"
+     }
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w19-0.1",
+   "transition": "fade",
+   "title": "Three years old, with more than",
+   "value": 25,
+   "suffix": "M",
+   "at": "w27",
+   "countDur": 1.4,
+   "decimals": 0,
+   "caption": "USERS, 2012 (AS REPORTED)",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w30-0.1",
+   "transition": "fade",
+   "title": "That works out to roughly",
+   "value": 77,
+   "prefix": "$",
+   "suffix": "M",
+   "at": "w36",
+   "countDur": 1.4,
+   "decimals": 0,
+   "caption": "PER EMPLOYEE",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w41-0.1",
+   "transition": "fade",
+   "label": "T H E   R E A S O N",
+   "lines": [
+    {
+     "text": "Buying",
+     "fromWord": 44,
+     "size": 110,
+     "y": 480
+    },
+    {
+     "text": "a fast-growing",
+     "fromWord": 45,
+     "size": 100,
+     "y": 620
+    },
+    {
+     "text": "audience.",
+     "fromWord": 47,
+     "size": 130,
+     "y": 770,
+     "accent": [
+      "audience."
+     ]
+    },
+    {
+     "text": "Not profit.",
+     "fromWord": 48,
+     "size": 100,
+     "y": 950
+    }
+   ],
+   "items": [
+    {
+     "kind": "crowd",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w42"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w50-0.1",
+   "transition": "fade",
+   "title": "Instagram, 2022",
+   "value": 2,
+   "suffix": "B",
+   "at": "w57",
+   "countDur": 1.2,
+   "decimals": 0,
+   "caption": "MONTHLY USERS (BLOOMBERG)",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w61-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "The most valuable",
+     "fromWord": 65,
+     "size": 96,
+     "y": 480
+    },
+    {
+     "text": "asset isn't profit.",
+     "fromWord": 66,
+     "size": 96,
+     "y": 620
+    },
+    {
+     "text": "It's attention.",
+     "fromWord": 70,
+     "size": 120,
+     "y": 820,
+     "accent": [
+      "attention."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w72-0.1",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Would you have",
+     "fromWord": 72,
+     "size": 104,
+     "y": 480
+    },
+    {
+     "text": "sold for",
+     "fromWord": 75,
+     "size": 110,
+     "y": 620
+    },
+    {
+     "text": "$1 billion?",
+     "fromWord": 78,
+     "size": 150,
+     "y": 790,
+     "accent": [
+      "billion?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w80-0.1",
+   "transition": "fade",
+   "signoff": "Would you have sold?",
+   "fromWord": 72,
+   "outro": "Follow for more",
+   "outroWord": 80,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}

@@ -1,4 +1,8 @@
-## Latest: 2026-12-16
+## Latest: 2026-12-17
+- Carousel: For 35 years, everything cost $1. Then they broke their own rule. (WHY IT COSTS THAT, Dollar Tree, number cover)
+- Reel: Instagram had 13 employees and no profits. Facebook paid $1B (silent: ElevenLabs payment issue, no photos)
+
+## 2026-12-16
 - Carousel: He built a $3 billion brand. Then gave it away. (FOUNDER STORY, Patagonia, photo cover)
 - Reel: Trader Joe's and Aldi look like rivals. They're reportedly owned by two sides of one family (silent: ElevenLabs payment issue, no photos)
 
