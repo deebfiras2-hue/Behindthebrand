@@ -1,0 +1,324 @@
+{
+ "id": "ps3-loss",
+ "duration": 40.6,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "ps3-loss/voice.mp3",
+  "words": "ps3-loss/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -21,
+  "gapDb": -15,
+  "tailDb": -13
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "S O N Y ,   2 0 0 6",
+   "lines": [
+    {
+     "text": "Sony lost about",
+     "fromWord": 0,
+     "size": 84,
+     "y": 480
+    },
+    {
+     "text": "$240",
+     "fromWord": 3,
+     "size": 230,
+     "y": 600,
+     "accent": [
+      "$240"
+     ]
+    },
+    {
+     "text": "on every PlayStation 3.",
+     "fromWord": 7,
+     "size": 64,
+     "y": 860
+    }
+   ],
+   "items": [
+    {
+     "kind": "priceTag",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w13-0.1",
+   "transition": "fade",
+   "label": "T H E   E S T I M A T E",
+   "lines": [
+    {
+     "text": "iSuppli teardown,",
+     "fromWord": 13,
+     "size": 84,
+     "y": 500
+    },
+    {
+     "text": "2006.",
+     "fromWord": 19,
+     "size": 150,
+     "y": 640,
+     "accent": [
+      "2006."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "receipt",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w16"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w22-0.1",
+   "transition": "fade",
+   "title": "Sold for",
+   "value": 599,
+   "at": "w25",
+   "countDur": 1.1,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "caption": "LAUNCH PRICE, 60GB MODEL",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w27-0.1",
+   "transition": "fade",
+   "title": "Parts cost about",
+   "value": 840,
+   "at": "w32",
+   "countDur": 1.1,
+   "prefix": "$",
+   "suffix": "",
+   "decimals": 0,
+   "caption": "ISUPPLI ESTIMATE",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w35-0.1",
+   "transition": "fade",
+   "label": "T H E   L O G I C",
+   "lines": [
+    {
+     "text": "So why build it?",
+     "fromWord": 35,
+     "size": 92,
+     "y": 520
+    },
+    {
+     "text": "Because the console",
+     "fromWord": 39,
+     "size": 76,
+     "y": 720
+    },
+    {
+     "text": "is the bait.",
+     "fromWord": 42,
+     "size": 130,
+     "y": 850,
+     "accent": [
+      "bait."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "question",
+     "x": 540,
+     "y": 1350,
+     "s": 3,
+     "at": "w35"
+    }
+   ]
+  },
+  {
+   "type": "la-flow",
+   "start": "w45-0.1",
+   "transition": "fade",
+   "title": "Where console makers earn",
+   "at": 1.0,
+   "step": 2.0,
+   "dir": "h",
+   "y": 900,
+   "nodes": [
+    {
+     "kind": "priceTag",
+     "label": "CHEAP CONSOLE",
+     "s": 1.3
+    },
+    {
+     "kind": "coinStack",
+     "label": "GAMES",
+     "s": 1.3,
+     "accent": true
+    },
+    {
+     "kind": "chart",
+     "label": "PROFIT",
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w54-0.1",
+   "transition": "fade",
+   "label": "A N D   I T   W O R K S",
+   "lines": [
+    {
+     "text": "And it works.",
+     "fromWord": 54,
+     "size": 130,
+     "y": 700,
+     "accent": [
+      "works."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w57-0.1",
+   "transition": "fade",
+   "label": "F I S C A L   2 0 2 5",
+   "lines": [
+    {
+     "text": "Sony's game division:",
+     "fromWord": 57,
+     "size": 70,
+     "y": 520
+    },
+    {
+     "text": "highest profit",
+     "fromWord": 65,
+     "size": 110,
+     "y": 680,
+     "accent": [
+      "profit"
+     ]
+    },
+    {
+     "text": "ever.",
+     "fromWord": 68,
+     "size": 150,
+     "y": 830,
+     "accent": [
+      "ever."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w70-0.1",
+   "transition": "fade",
+   "title": "Operating profit",
+   "value": 463,
+   "at": "w71",
+   "countDur": 1.8,
+   "prefix": "¥",
+   "suffix": "B",
+   "decimals": 0,
+   "caption": "GAME & NETWORK SERVICES, FY2025",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w76-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Sell the machine",
+     "fromWord": 78,
+     "size": 90,
+     "y": 520
+    },
+    {
+     "text": "cheap.",
+     "fromWord": 81,
+     "size": 150,
+     "y": 670,
+     "accent": [
+      "cheap."
+     ]
+    },
+    {
+     "text": "Own the habit.",
+     "fromWord": 82,
+     "size": 110,
+     "y": 880,
+     "accent": [
+      "habit."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w85-0.1",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Would you sell",
+     "fromWord": 85,
+     "size": 100,
+     "y": 480
+    },
+    {
+     "text": "your product",
+     "fromWord": 88,
+     "size": 100,
+     "y": 620
+    },
+    {
+     "text": "at a loss?",
+     "fromWord": 90,
+     "size": 130,
+     "y": 780,
+     "accent": [
+      "loss?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w93-0.1",
+   "transition": "fade",
+   "signoff": "Would you sell your product at a loss?",
+   "fromWord": 85,
+   "outro": "Follow for more",
+   "outroWord": 93,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}

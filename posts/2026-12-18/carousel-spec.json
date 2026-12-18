@@ -1,0 +1,33 @@
+{
+ "cover": {
+  "photo": "posts/2026-12-18/src/firephone2.jpg",
+  "focus": [0.4, 0.75],
+  "pill": "BIG FAILS",
+  "hero": "170",
+  "hero_cur": "$",
+  "hero_suf": "M",
+  "hero_size": 170,
+  "headline": "Amazon built a phone. Then sold it for {99 cents.}",
+  "hsize": 70,
+  "credit": "Photo: Romazur / CC BY-SA 4.0 via Wikimedia Commons",
+  "head_y": 700
+ },
+ "slides": [
+  {"label":"BIG FAILS","kicker":"THE BET","headline":"Amazon took on the {iPhone.}",
+   "body":"In *July 2014* Amazon launched the *Fire Phone,* with four front cameras for a *3D effect* that moved as you tilted your head. Price: *$199* with a contract, or *$649* unlocked. Sold only through *AT&T.*",
+   "hsize":92,"bsize":40,"source":"TechCrunch, Fortune (2014)"},
+  {"label":"BIG FAILS","kicker":"THE FLOP","headline":"Then the price {collapsed.}",
+   "body":"Sales were weak. By *September 2014,* about two months in, Amazon cut the contract price from *$199 to 99 cents.* It still did not take off.",
+   "hsize":92,"bsize":40,"source":"Fortune (Oct 2014); TechCrunch (Oct 2014)"},
+  {"label":"BIG FAILS","kicker":"THE BILL","headline":"The bill: {$170 million.}",
+   "body":"In *Q3 2014* Amazon booked a *$170 million charge,* tied to unsold Fire phones and supplier commitments. It ended that quarter with about *$83 million* of phone inventory. By *2015* it had stopped selling the phone.",
+   "hsize":92,"bsize":40,"source":"Reuters via IBTimes; Entrepreneur (Oct 2014); Fortune (Sept 2015)"},
+  {"label":"BIG FAILS","kicker":"THE TWIST","headline":"But the team {kept going.}",
+   "body":"Reports say engineers from the phone team moved to other Amazon devices, including *Echo* and *Alexa,* which launched in *late 2014.* Devices chief *Dave Limp* said the phone failed to *stand out,* while Echo offered a *brand-new* voice-only way to use a device.",
+   "hsize":92,"bsize":38,"source":"Business Insider (2016); GeekWire (2019); Yahoo Finance"}
+ ],
+ "last": {
+  "headline": "Big bets can {fail} and still pay off.",
+  "body": "A $170 million flop became a lesson Amazon reportedly carried into Echo. Would you risk a failure that big for the next big hit?"
+ }
+}

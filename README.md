@@ -1,4 +1,8 @@
-## Latest: 2026-12-17
+## Latest: 2026-12-18
+- Carousel: Amazon built a phone. Then sold it for 99 cents. (BIG FAILS, Fire Phone, photo cover)
+- Reel: Sony lost about $240 on every PlayStation 3 it sold (v2, voice Jon, music curious-1)
+
+## 2026-12-17
 - Carousel: For 35 years, everything cost $1. Then they broke their own rule. (WHY IT COSTS THAT, Dollar Tree, number cover)
 - Reel: Instagram had 13 employees and no profits. Facebook paid $1B (silent: ElevenLabs payment issue, no photos)
 

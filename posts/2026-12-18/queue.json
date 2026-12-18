@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "BIG FAILS",
+   "time_utc": "2026-12-18T12:00:00Z",
+   "files": [
+    "posts/2026-12-18/CAROUSEL/1.jpg",
+    "posts/2026-12-18/CAROUSEL/2.jpg",
+    "posts/2026-12-18/CAROUSEL/3.jpg",
+    "posts/2026-12-18/CAROUSEL/4.jpg",
+    "posts/2026-12-18/CAROUSEL/5.jpg",
+    "posts/2026-12-18/CAROUSEL/6.jpg"
+   ],
+   "caption": "Amazon built its own phone. Within months it was selling it for 99 cents 📱\n\nThe Fire Phone launched in July 2014 at $199 with a contract. About two months later Amazon cut the contract price to 99 cents.\nIn Q3 2014 it booked a $170 million charge, tied to unsold phones and supplier commitments. By 2015 the phone was gone.\nThe twist: reports say people from the phone team moved on to other devices, including Echo and Alexa.\n\nWould you risk a failure that big for the next big hit? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: TechCrunch and Fortune (Oct 2014); Entrepreneur (Oct 2014); Fortune (Sept 2015); Business Insider (2016); GeekWire (2019).\nPhoto: Romazur / CC BY-SA 4.0 via Wikimedia Commons\n\n#behindthebrand #business #businessstrategy #amazon #firephone #bigfails #tech #entrepreneur #productlaunch #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-18T18:00:00Z",
+   "files": [
+    "posts/2026-12-18/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-18/REEL/reel-cover.jpg",
+   "caption": "Sony lost about $240 on every PlayStation 3 it sold. On purpose 🎮\n\nIn 2006 the research firm iSuppli estimated the $599 console cost about $840 in parts.\nThe idea: sell the console cheap, make the money on games.\nFor fiscal 2025, Sony's game division reported its highest operating profit ever, about ¥463 billion.\n\nWould you sell your product at a loss to win customers? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Fortune (Nov 2006, iSuppli teardown); Inven Global and 80.lv on Sony's FY2025 results (May 2026). The loss was an analyst estimate, not a Sony figure.\nVisuals: original line-art animation.\n\n#behindthebrand #business #businessstrategy #sony #playstation #ps3 #gaming #pricing #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}
