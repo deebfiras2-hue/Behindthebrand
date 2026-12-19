@@ -1,4 +1,8 @@
-## Latest: 2026-12-18
+## Latest: 2026-12-19
+- Carousel: Starbucks sells $10B more. McDonald's keeps 4x the profit. (BRAND VS BRAND, number cover)
+- Reel: VF paid $2.1B for Supreme, sold it for $1.5B (v2, voice Jon, music curious-1)
+
+## 2026-12-18
 - Carousel: Amazon built a phone. Then sold it for 99 cents. (BIG FAILS, Fire Phone, photo cover)
 - Reel: Sony lost about $240 on every PlayStation 3 it sold (v2, voice Jon, music curious-1)
 

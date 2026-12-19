@@ -1,0 +1,338 @@
+{
+ "id": "supreme",
+ "duration": 38.6,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "supreme/voice.mp3",
+  "words": "supreme/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -21,
+  "gapDb": -15,
+  "tailDb": -13
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "S U P R E M E ,   2 0 2 0",
+   "lines": [
+    {
+     "text": "VF paid",
+     "fromWord": 0,
+     "size": 84,
+     "y": 470
+    },
+    {
+     "text": "$2.1B",
+     "fromWord": 3,
+     "size": 220,
+     "y": 590,
+     "accent": [
+      "$2.1B"
+     ]
+    },
+    {
+     "text": "for Supreme.",
+     "fromWord": 7,
+     "size": 76,
+     "y": 850
+    }
+   ],
+   "items": [
+    {
+     "kind": "priceTag",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w9-0.1",
+   "transition": "fade",
+   "title": "Four years later, sold for",
+   "value": 1.5,
+   "at": "w16",
+   "countDur": 1.3,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "caption": "2024 SALE, VF TO ESSILORLUXOTTICA",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w19-0.1",
+   "transition": "fade",
+   "label": "T H E   G A P",
+   "lines": [
+    {
+     "text": "That's",
+     "fromWord": 19,
+     "size": 84,
+     "y": 480
+    },
+    {
+     "text": "$600M",
+     "fromWord": 20,
+     "size": 200,
+     "y": 600,
+     "accent": [
+      "$600M"
+     ]
+    },
+    {
+     "text": "less.",
+     "fromWord": 24,
+     "size": 110,
+     "y": 840,
+     "accent": [
+      "less."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w20"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w25-0.1",
+   "transition": "fade",
+   "label": "N E W   Y O R K ,   1 9 9 4",
+   "lines": [
+    {
+     "text": "One skate shop.",
+     "fromWord": 25,
+     "size": 92,
+     "y": 500
+    },
+    {
+     "text": "1994.",
+     "fromWord": 28,
+     "size": 170,
+     "y": 660,
+     "accent": [
+      "1994."
+     ]
+    },
+    {
+     "text": "New York.",
+     "fromWord": 34,
+     "size": 90,
+     "y": 900
+    }
+   ],
+   "items": [
+    {
+     "kind": "question",
+     "x": 540,
+     "y": 1350,
+     "s": 3,
+     "at": "w30"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w37-0.1",
+   "transition": "fade",
+   "label": "T H E   T R I C K",
+   "lines": [
+    {
+     "text": "Its trick was",
+     "fromWord": 37,
+     "size": 76,
+     "y": 520
+    },
+    {
+     "text": "scarcity.",
+     "fromWord": 40,
+     "size": 140,
+     "y": 670,
+     "accent": [
+      "scarcity."
+     ]
+    },
+    {
+     "text": "Small drops. Sold out.",
+     "fromWord": 41,
+     "size": 70,
+     "y": 900
+    }
+   ],
+   "items": [
+    {
+     "kind": "coinStack",
+     "x": 540,
+     "y": 1350,
+     "s": 3,
+     "at": "w41"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w47-0.1",
+   "transition": "fade",
+   "label": "D E C E M B E R   2 0 2 0",
+   "lines": [
+    {
+     "text": "VF bought it",
+     "fromWord": 47,
+     "size": 84,
+     "y": 500
+    },
+    {
+     "text": "in 2020.",
+     "fromWord": 50,
+     "size": 150,
+     "y": 640,
+     "accent": [
+      "2020."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "receipt",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w48"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w54-0.1",
+   "transition": "fade",
+   "label": "F I S C A L   2 0 2 3",
+   "lines": [
+    {
+     "text": "By fiscal 2023,",
+     "fromWord": 54,
+     "size": 92,
+     "y": 520
+    },
+    {
+     "text": "VF had booked",
+     "fromWord": 59,
+     "size": 84,
+     "y": 700
+    },
+    {
+     "text": "write-downs.",
+     "fromWord": 67,
+     "size": 110,
+     "y": 850,
+     "accent": [
+      "write-downs."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w62-0.1",
+   "transition": "fade",
+   "title": "Write-downs over",
+   "value": 700,
+   "at": "w63",
+   "countDur": 1.3,
+   "prefix": "$",
+   "suffix": "M+",
+   "decimals": 0,
+   "caption": "VF, FISCAL 2023 (IMPAIRMENTS)",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w72-0.1",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Cool is easy",
+     "fromWord": 74,
+     "size": 90,
+     "y": 520
+    },
+    {
+     "text": "to sell.",
+     "fromWord": 77,
+     "size": 110,
+     "y": 660
+    },
+    {
+     "text": "Hard to buy.",
+     "fromWord": 79,
+     "size": 130,
+     "y": 880,
+     "accent": [
+      "buy."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w83-0.1",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Pay billions",
+     "fromWord": 83,
+     "size": 100,
+     "y": 480
+    },
+    {
+     "text": "for a brand",
+     "fromWord": 87,
+     "size": 100,
+     "y": 620
+    },
+    {
+     "text": "that's cool?",
+     "fromWord": 90,
+     "size": 130,
+     "y": 780,
+     "accent": [
+      "cool?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w92-0.1",
+   "transition": "fade",
+   "signoff": "Would you pay billions for a brand that's cool?",
+   "fromWord": 83,
+   "outro": "Follow for more",
+   "outroWord": 92,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}

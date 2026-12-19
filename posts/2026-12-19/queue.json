@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "BRAND VS BRAND",
+   "time_utc": "2026-12-19T12:00:00Z",
+   "files": [
+    "posts/2026-12-19/CAROUSEL/1.jpg",
+    "posts/2026-12-19/CAROUSEL/2.jpg",
+    "posts/2026-12-19/CAROUSEL/3.jpg",
+    "posts/2026-12-19/CAROUSEL/4.jpg",
+    "posts/2026-12-19/CAROUSEL/5.jpg",
+    "posts/2026-12-19/CAROUSEL/6.jpg",
+    "posts/2026-12-19/CAROUSEL/7.jpg"
+   ],
+   "caption": "Starbucks sells $10 billion more than McDonald's. McDonald's keeps 4x the profit ☕🍔\n\nIn 2025, McDonald's made about $26.9B in revenue and $12.4B in operating income. Starbucks made $37.2B in revenue but $2.9B in operating income in fiscal 2025, a year hit by restructuring costs.\nThe twist: about 95% of McDonald's restaurants are franchised, so it collects rent and royalties instead of selling every burger.\n\nTeam McDonald's or team Starbucks? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: McDonald's Q4/FY2025 results (Feb 2026); Starbucks Q4/FY2025 results and annual report (Oct 2025). Margins are our own arithmetic; Starbucks figures are GAAP.\n\n#behindthebrand #business #businessstrategy #mcdonalds #starbucks #franchise #brandvsbrand #entrepreneur #marketing #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-19T18:00:00Z",
+   "files": [
+    "posts/2026-12-19/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-19/REEL/reel-cover.jpg",
+   "caption": "VF paid $2.1 billion for Supreme. Four years later it sold it for $1.5 billion 👕\n\nVF bought the streetwear brand in December 2020 and agreed to sell it to EssilorLuxottica in 2024 for about $1.5B, roughly $600M less.\nSupreme began as one New York skate shop in 1994 and built its name on small drops that sell out.\nVF's filings show more than $700M of write-downs on Supreme in fiscal 2023.\n\nWould you pay billions for a brand that's cool? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: VF Corp press release (July 2024) and 10-Q (Nov 2025); Fortune (July 2024); Retail Dive (July 2024).\nVisuals: original line-art animation.\n\n#behindthebrand #business #businessstrategy #supreme #streetwear #vfcorp #fashion #brandvalue #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

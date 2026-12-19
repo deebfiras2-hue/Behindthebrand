@@ -1,0 +1,21 @@
+{
+ "cover": {"pill":"BRAND VS BRAND","hero":"4x","hero_size":330,"hero_y":230,"label":"McDONALD'S vs STARBUCKS",
+  "headline":"Starbucks sells $10B more. {McDonald's keeps 4x the profit.}"},
+ "slides": [
+  {"label":"ROUND 1: SIZE","kicker":"2025","headline":"Starbucks is the {bigger} seller.","kind":"vs","vs":["McDonald's","Starbucks"],
+   "rows":[[["REVENUE"],"$26.9B","$37.2B",1],[["LOCATIONS"],"45,356","40,990",0]],
+   "body":"Starbucks books *$10 billion more* in revenue. McDonald's has *more* locations.","hsize":84,"bsize":38,
+   "source":"McDonald's FY2025 (Dec); Starbucks FY2025 (Sept 28, 2025)","rowh":170},
+  {"label":"ROUND 2: MONEY","kicker":"THE TWIST","headline":"Less revenue. {4x} the profit.","kind":"vs","vs":["McDonald's","Starbucks"],
+   "rows":[[["OPERATING","INCOME"],"$12.4B","$2.9B",0],[["OPERATING","MARGIN"],"46%","8%",0]],
+   "body":"","hsize":84,"bsize":38,
+   "source":"McDonald's FY2025; Starbucks FY2025 (GAAP, incl. restructuring). Margins = own arithmetic","rowh":170},
+  {"label":"THE FINE PRINT","kicker":"TO BE FAIR","headline":"Starbucks had a {rough} year.","body":"Its fiscal 2025 profit was hit by *restructuring costs*, including closing hundreds of stores. Even on its own *adjusted* numbers, the operating margin was *9.9%*. Still nowhere near 46%.","hsize":84,"bsize":40,
+   "source":"Starbucks Q4 FY2025 release (adjusted margin is non-GAAP)"},
+  {"label":"WHY #1: McDONALD'S","kicker":"THE McDONALD'S MODEL","headline":"McDonald's mostly {collects fees.}","body":"About *95%* of its 45,356 restaurants are *franchised*. Franchisees run them and pay McDonald's *rent and royalties*. Franchised restaurants brought in *$16.5 billion* of its $26.9 billion revenue in 2025.","hsize":84,"bsize":40,
+   "source":"McDonald's Q4/FY2025 results and annual report"},
+  {"label":"WHY #2: STARBUCKS","kicker":"THE STARBUCKS MODEL","headline":"Starbucks {sells every cup.}","body":"Where it runs the store, Starbucks books *all the sales*, and also pays the *staff, the rent and the milk*. More revenue, much *thinner* profit.","hsize":84,"bsize":40,
+   "source":"Starbucks FY2025 annual report"}
+ ],
+ "last": {"headline":"Owning the {building} beats selling the coffee.","body":"Same industry, two models. One sells you the cup. The other collects from the people who sell it. Which would you rather own? Team McDonald's or team Starbucks?"}
+}
