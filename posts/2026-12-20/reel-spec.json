@@ -1,0 +1,286 @@
+{
+ "id": "pixar",
+ "duration": 39.4,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "pixar/voice.mp3",
+  "words": "pixar/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -21,
+  "gapDb": -15,
+  "tailDb": -13
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "P I X A R ,   1 9 8 6",
+   "lines": [
+    {
+     "text": "Jobs paid about",
+     "fromWord": 0,
+     "size": 80,
+     "y": 470
+    },
+    {
+     "text": "$10M",
+     "fromWord": 4,
+     "size": 230,
+     "y": 590,
+     "accent": [
+      "$10M"
+     ]
+    },
+    {
+     "text": "for Pixar.",
+     "fromWord": 7,
+     "size": 84,
+     "y": 860
+    }
+   ],
+   "items": [
+    {
+     "kind": "priceTag",
+     "x": 540,
+     "y": 1190,
+     "s": 3,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w9-0.1",
+   "transition": "fade",
+   "title": "Twenty years later, Disney paid",
+   "value": 7.4,
+   "at": "w14",
+   "countDur": 1.4,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "caption": "2006 DEAL, ALL IN STOCK",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w21-0.15",
+   "transition": "fade",
+   "label": "1 9 8 6",
+   "lines": [
+    {
+     "text": "A money-losing",
+     "fromWord": 21,
+     "size": 84,
+     "y": 470
+    },
+    {
+     "text": "graphics unit.",
+     "fromWord": 25,
+     "size": 92,
+     "y": 610
+    },
+    {
+     "text": "From Lucasfilm.",
+     "fromWord": 30,
+     "size": 100,
+     "y": 800,
+     "accent": [
+      "Lucasfilm."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "receipt",
+     "x": 540,
+     "y": 1190,
+     "s": 3,
+     "at": "w22"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w35-0.15",
+   "transition": "fade",
+   "label": "T H E   C O S T",
+   "lines": [
+    {
+     "text": "Jobs reportedly",
+     "fromWord": 35,
+     "size": 84,
+     "y": 500
+    },
+    {
+     "text": "covered the",
+     "fromWord": 37,
+     "size": 84,
+     "y": 640
+    },
+    {
+     "text": "shortfalls.",
+     "fromWord": 40,
+     "size": 130,
+     "y": 780,
+     "accent": [
+      "shortfalls."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "coinStack",
+     "x": 540,
+     "y": 1190,
+     "s": 3,
+     "at": "w39"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w46-0.15",
+   "transition": "fade",
+   "label": "N O V E M B E R   1 9 9 5",
+   "lines": [
+    {
+     "text": "Toy Story",
+     "fromWord": 46,
+     "size": 150,
+     "y": 520,
+     "accent": [
+      "Story"
+     ]
+    },
+    {
+     "text": "hit.",
+     "fromWord": 48,
+     "size": 150,
+     "y": 690
+    },
+    {
+     "text": "Then the IPO.",
+     "fromWord": 49,
+     "size": 84,
+     "y": 920
+    }
+   ],
+   "items": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 1190,
+     "s": 3,
+     "at": "w49"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w58-0.15",
+   "transition": "fade",
+   "label": "J A N U A R Y   2 0 0 6",
+   "lines": [
+    {
+     "text": "Disney bought it.",
+     "fromWord": 58,
+     "size": 92,
+     "y": 520
+    },
+    {
+     "text": "All in stock.",
+     "fromWord": 61,
+     "size": 130,
+     "y": 700,
+     "accent": [
+      "stock."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w66-0.15",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Patience can be",
+     "fromWord": 66,
+     "size": 90,
+     "y": 500
+    },
+    {
+     "text": "a business",
+     "fromWord": 69,
+     "size": 110,
+     "y": 660
+    },
+    {
+     "text": "model.",
+     "fromWord": 71,
+     "size": 150,
+     "y": 840,
+     "accent": [
+      "model."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w74-0.15",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Fund a loser",
+     "fromWord": 74,
+     "size": 100,
+     "y": 480
+    },
+    {
+     "text": "for ten years?",
+     "fromWord": 77,
+     "size": 120,
+     "y": 640,
+     "accent": [
+      "ten years?"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "question",
+     "x": 540,
+     "y": 1190,
+     "s": 3,
+     "at": "w76"
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w81-0.1",
+   "transition": "fade",
+   "signoff": "Would you keep funding it?",
+   "fromWord": 72,
+   "outro": "Follow for more",
+   "outroWord": 81,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}

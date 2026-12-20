@@ -1,4 +1,8 @@
-## Latest: 2026-12-19
+## Latest: 2026-12-20
+- Carousel: A tailor who couldn't afford the patent invented jeans. Levi's built a $6.28B brand. (5 THINGS YOU DIDN'T KNOW, number cover)
+- Reel: Steve Jobs paid about $10M for Pixar. Disney paid $7.4B (v2, voice Jon, music curious-1)
+
+##  2026-12-19
 - Carousel: Starbucks sells $10B more. McDonald's keeps 4x the profit. (BRAND VS BRAND, number cover)
 - Reel: VF paid $2.1B for Supreme, sold it for $1.5B (v2, voice Jon, music curious-1)
 

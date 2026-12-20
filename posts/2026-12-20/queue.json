@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "5 THINGS YOU DIDN'T KNOW",
+   "time_utc": "2026-12-20T12:00:00Z",
+   "files": [
+    "posts/2026-12-20/CAROUSEL/1.jpg",
+    "posts/2026-12-20/CAROUSEL/2.jpg",
+    "posts/2026-12-20/CAROUSEL/3.jpg",
+    "posts/2026-12-20/CAROUSEL/4.jpg",
+    "posts/2026-12-20/CAROUSEL/5.jpg",
+    "posts/2026-12-20/CAROUSEL/6.jpg",
+    "posts/2026-12-20/CAROUSEL/7.jpg"
+   ],
+   "caption": "Levi's was reportedly funded by a tailor who couldn't afford the patent 👖\n\n1) In 1872 Reno tailor Jacob Davis asked supplier Levi Strauss to help pay for a patent on riveted work pants.\n2) The patent was granted on May 20, 1873. Levi's original jean was known as \"XX\" until 1890, then the 501.\n3) In 2013 Levi's put its name on the 49ers' stadium in a deal reported at about $220M over 20 years.\n4) Public in 1971, private in 1985, public again in 2019.\n5) Fiscal 2025 revenue: $6.28B.\n\nWhich Levi's would you keep forever? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: HISTORY.com; NPR (May 2023); Levi Strauss & Co. Q4 FY2025 results and 10-K (Jan 2026); Fortune (Mar 2019); Santa Clara Stadium Authority report and Fox News (2013). The $220M stadium figure combines two agreements (naming rights and team sponsorship).\n\n#behindthebrand #business #businessstrategy #levis #denim #jeans #brandstory #entrepreneur #fashion #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-20T18:00:00Z",
+   "files": [
+    "posts/2026-12-20/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-20/REEL/reel-cover.jpg",
+   "caption": "Steve Jobs paid about $10 million for Pixar. Twenty years later, Disney paid $7.4 billion 🎬\n\nIn 1986 Jobs bought Pixar's computer graphics unit from Lucasfilm (reportedly about $10M). It lost money for years, and he reportedly covered the shortfalls himself.\nToy Story arrived in 1995 and Pixar went public days later.\nIn 2006 Disney bought it in an all-stock deal worth $7.4B.\n\nWould you keep funding a money-loser for ten years? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: HISTORY.com (Disney-Pixar deal, Jan 2006); Biography.com; Computer History Museum; Fortune (2025). The $10M 1986 price is as widely reported; accounts differ on how it split between technology and cash.\nVisuals: original line-art animation\n\n#behindthebrand #business #businessstrategy #pixar #disney #stevejobs #animation #entrepreneur #investing #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

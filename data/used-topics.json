@@ -388,5 +388,19 @@
   "angle": "VF paid $2.1B 2020, sold $1.5B 2024; >$700M write-downs FY2023",
   "series": "reel",
   "format": "reel"
+ },
+ {
+  "date": "2026-12-20",
+  "brand": "Levi's",
+  "angle": "5 facts: Davis rivet patent 1873, XX->501, stadium naming $220M, IPO 2019, FY2025 $6.28B",
+  "series": "5 THINGS YOU DIDN'T KNOW",
+  "format": "carousel"
+ },
+ {
+  "date": "2026-12-20",
+  "brand": "Pixar",
+  "angle": "Jobs ~$10M 1986, Disney $7.4B stock 2006, funded losses",
+  "series": "reel",
+  "format": "reel"
  }
 ]

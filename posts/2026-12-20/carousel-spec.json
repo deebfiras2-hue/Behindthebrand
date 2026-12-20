@@ -1,0 +1,17 @@
+{
+ "cover": {"pill":"5 THINGS YOU DIDN'T KNOW","hero":"6.28","hero_cur":"$","hero_suf":"B","hero_size":300,"hero_y":230,"label":"LEVI'S · 2025 REVENUE",
+  "headline":"A tailor who couldn't afford the patent invented jeans. {Levi's built a $6.28B brand.}","hsize":70},
+ "slides":[
+ {"label":"FACT 1 OF 5","kicker":"THE TAILOR","headline":"He needed a {partner.}","hsize":100,
+  "body":"In *1872,* a Reno tailor named *Jacob Davis* wrote to his fabric supplier, *Levi Strauss.* He had a trick: *metal rivets* on the stress points of work pants. But he *lacked the money* to file the patent, so he asked Strauss to *fund it.*","bsize":42,"source":"HISTORY.com; NPR (May 2023)"},
+ {"label":"FACT 2 OF 5","kicker":"THE PATENT","headline":"May 20, {1873.}","hsize":104,
+  "body":"The two men received *U.S. patent No. 139,121* for riveted pocket openings. It is the date most often given as the *birth of blue jeans.* Levi's still calls its original jean the *501.* Until *1890,* it was known as *\"XX.\"*","bsize":42,"source":"HISTORY.com; NPR; Levi Strauss & Co."},
+ {"label":"FACT 3 OF 5","kicker":"THE STADIUM","headline":"A jeans brand bought a {stadium name.}","hsize":92,
+  "body":"In *2013,* Levi's agreed to put its name on the *San Francisco 49ers'* new home. The deal was reported at about *$220 million over 20 years,* a mix of naming rights and *team sponsorship.* Today it is *Levi's Stadium.*","bsize":42,"source":"Santa Clara Stadium Authority report; Fox News; Sports Business Daily (2013)"},
+ {"label":"FACT 4 OF 5","kicker":"THE COMEBACK","headline":"Public. Private. {Public again.}","hsize":96,
+  "body":"Levi's first sold shares in *1971,* then went *private* in *1985.* In *March 2019* it returned to the *NYSE,* priced at *$17* a share and raising *$623 million.* The exchange even relaxed its *no-jeans rule* for the day.","bsize":42,"source":"Fortune (Mar 2019); Levi Strauss & Co."},
+ {"label":"FACT 5 OF 5","kicker":"THE NUMBERS","headline":"{$6.28 billion} in sales.","hsize":100,
+  "body":"In *fiscal 2025,* Levi Strauss & Co. reported *$6.28 billion* in revenue, up *4%* as reported and *7%* organic. Net income from continuing operations rose to *$502 million* from *$210 million* a year earlier.","bsize":42,"source":"Levi Strauss & Co. Q4 FY2025 results (Jan 28, 2026); Form 10-K"}
+ ],
+ "last":{"headline":"A great {idea} still needs someone to back it.","body":"A tailor had the rivets. A merchant had the money. Together they built a brand that is still going 150 years later. Which Levi's would you keep forever: the 501, or something else?"}
+}
