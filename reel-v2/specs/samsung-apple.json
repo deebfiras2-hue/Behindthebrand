@@ -1,0 +1,389 @@
+{
+ "id": "samsung-apple",
+ "duration": 39.0,
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "samsung-apple/voice.mp3",
+  "words": "samsung-apple/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -21,
+  "gapDb": -15,
+  "tailDb": -13
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "A P P L E ,   2 0 2 0",
+   "lines": [
+    {
+     "text": "Apple paid its",
+     "fromWord": 0,
+     "size": 84,
+     "y": 470
+    },
+    {
+     "text": "biggest rival",
+     "fromWord": 4,
+     "size": 110,
+     "y": 600
+    },
+    {
+     "text": "almost $1B.",
+     "fromWord": 6,
+     "size": 170,
+     "y": 800,
+     "accent": [
+      "$1B."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "banknote",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w10-0.15",
+   "transition": "fade",
+   "label": "T H E   R E A S O N",
+   "lines": [
+    {
+     "text": "For buying",
+     "fromWord": 10,
+     "size": 100,
+     "y": 480
+    },
+    {
+     "text": "too few",
+     "fromWord": 12,
+     "size": 130,
+     "y": 640
+    },
+    {
+     "text": "screens.",
+     "fromWord": 14,
+     "size": 150,
+     "y": 820,
+     "accent": [
+      "screens."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "phone",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w14"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w15-0.15",
+   "transition": "fade",
+   "label": "T H E   T W I S T",
+   "lines": [
+    {
+     "text": "Samsung makes",
+     "fromWord": 18,
+     "size": 92,
+     "y": 500
+    },
+    {
+     "text": "rival phones.",
+     "fromWord": 20,
+     "size": 130,
+     "y": 670,
+     "accent": [
+      "phones."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "speechBubble",
+     "x": 540,
+     "y": 1190,
+     "s": 3,
+     "at": "w21"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w25-0.15",
+   "transition": "fade",
+   "label": "I N S I D E   Y O U R   I P H O N E",
+   "lines": [
+    {
+     "text": "But it also makes",
+     "fromWord": 25,
+     "size": 84,
+     "y": 470
+    },
+    {
+     "text": "the screens",
+     "fromWord": 28,
+     "size": 110,
+     "y": 620
+    },
+    {
+     "text": "inside iPhones.",
+     "fromWord": 31,
+     "size": 120,
+     "y": 790,
+     "accent": [
+      "iPhones."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "phone",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w32"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w34-0.15",
+   "transition": "fade",
+   "label": "T H E   C O N T R A C T",
+   "lines": [
+    {
+     "text": "The contract",
+     "fromWord": 34,
+     "size": 84,
+     "y": 470
+    },
+    {
+     "text": "had a minimum",
+     "fromWord": 37,
+     "size": 100,
+     "y": 610
+    },
+    {
+     "text": "order.",
+     "fromWord": 40,
+     "size": 160,
+     "y": 790,
+     "accent": [
+      "order."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "contract",
+     "x": 540,
+     "y": 1190,
+     "s": 3,
+     "at": "w39"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w41-0.15",
+   "transition": "fade",
+   "label": "2 0 2 0",
+   "lines": [
+    {
+     "text": "In 2020,",
+     "fromWord": 41,
+     "size": 160,
+     "y": 500,
+     "accent": [
+      "2020,"
+     ]
+    },
+    {
+     "text": "Apple fell",
+     "fromWord": 44,
+     "size": 110,
+     "y": 720
+    },
+    {
+     "text": "short.",
+     "fromWord": 46,
+     "size": 160,
+     "y": 880,
+     "accent": [
+      "short."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "cross",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w46"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w47-0.1",
+   "transition": "fade",
+   "title": "A research firm estimated the penalty at",
+   "value": 950,
+   "at": "w54",
+   "countDur": 1.4,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 0,
+   "caption": "ESTIMATE BY DSCC, 2020 (UNCONFIRMED)",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w59-0.15",
+   "transition": "fade",
+   "label": "S A M S U N G ' S   D I S P L A Y   U N I T",
+   "lines": [
+    {
+     "text": "It turned a",
+     "fromWord": 59,
+     "size": 84,
+     "y": 470
+    },
+    {
+     "text": "loss",
+     "fromWord": 66,
+     "size": 170,
+     "y": 620,
+     "accent": [
+      "loss"
+     ]
+    },
+    {
+     "text": "into a profit.",
+     "fromWord": 69,
+     "size": 120,
+     "y": 860,
+     "accent": [
+      "profit."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w71"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w72-0.15",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Your toughest",
+     "fromWord": 74,
+     "size": 92,
+     "y": 500
+    },
+    {
+     "text": "rival can be",
+     "fromWord": 76,
+     "size": 92,
+     "y": 640
+    },
+    {
+     "text": "your best",
+     "fromWord": 79,
+     "size": 110,
+     "y": 790
+    },
+    {
+     "text": "customer.",
+     "fromWord": 81,
+     "size": 150,
+     "y": 950,
+     "accent": [
+      "customer."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w82-0.15",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Sell to your",
+     "fromWord": 82,
+     "size": 100,
+     "y": 480
+    },
+    {
+     "text": "biggest",
+     "fromWord": 86,
+     "size": 120,
+     "y": 640
+    },
+    {
+     "text": "competitor?",
+     "fromWord": 88,
+     "size": 130,
+     "y": 810,
+     "accent": [
+      "competitor?"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "question",
+     "x": 540,
+     "y": 1190,
+     "s": 3,
+     "at": "w88"
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w89-0.1",
+   "transition": "fade",
+   "signoff": "Would you sell to a rival?",
+   "fromWord": 82,
+   "outro": "Follow for more",
+   "outroWord": 89,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}

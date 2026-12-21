@@ -1,0 +1,23 @@
+{
+ "cover": {"pill":"HOW THEY MAKE MONEY","hero":"6.8","hero_cur":"$","hero_suf":"B","hero_size":330,"hero_y":230,
+  "label":"FORD, 2025",
+  "headline":"Ford's work-vehicle unit earned {as much as the whole company.}"},
+ "slides":[
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE SURPRISE","headline":"It isn't the {Mustang.}",
+   "body":"In *2025,* Ford's *Ford Pro* unit, which sells trucks and vans to businesses and governments, made *$6.8 billion* in EBIT. The *whole company's* adjusted EBIT was also *$6.8 billion.* One division carried the rest.","hsize":96,"bsize":42,
+   "source":"Ford Q4 2025 results (Feb 2026). EBIT = Ford's adjusted measure"},
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE COMPARISON","headline":"Smaller sales. {Bigger} profit.","kind":"rows",
+   "rows":[["$66.3B","*Ford Pro* sales, with *$6.8B* EBIT and a *10.3%* margin."],["$101.0B","*Ford Blue,* the gas cars, with *$3.0B* EBIT and a *3.0%* margin."]],
+   "lsize":50,"hsize":92,
+   "body":"Ford Pro sold *a third less* than Ford Blue, yet earned *more than double* the profit.","bsize":40,
+   "source":"Ford Q4 2025 results (Feb 2026); comparison is our calculation"},
+  {"label":"HOW THEY MAKE MONEY","kicker":"THE COST","headline":"The EV unit lost {$4.8B.}",
+   "body":"*Ford Model e* sold just *$6.7 billion* of vehicles in *2025* and lost *$4.8 billion* before interest and tax. Big EV write-downs in the fourth quarter pushed Ford to a *net loss of $8.2 billion.* Work vehicles paid for it.","hsize":96,"bsize":40,
+   "source":"Ford Q4 2025 results (Feb 2026)"},
+  {"label":"HOW THEY MAKE MONEY","kicker":"WHY IT KEEPS PAYING","headline":"Businesses {keep buying.}",
+   "body":"In the *U.S.* in *2025,* Super Duty pickups had their *best year since 2004,* and Transit vans hit *record* volume. Ford Pro also sells *paid software:* *818,000* subscriptions by *Q3 2025.*","hsize":96,"bsize":40,
+   "source":"Ford Q3 and Q4 2025 results; Super Duty +10% in 2025"}
+ ],
+ "last":{"headline":"Sell the {tool,} not just the {toy.}",
+  "body":"Ford's best customers aren't buying a weekend ride. They're buying something that makes them money, again and again. Would you rather sell cars to families or trucks to businesses?"}
+}

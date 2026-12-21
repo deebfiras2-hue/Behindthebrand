@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "HOW THEY MAKE MONEY",
+   "time_utc": "2026-12-21T12:00:00Z",
+   "files": [
+    "posts/2026-12-21/CAROUSEL/1.jpg",
+    "posts/2026-12-21/CAROUSEL/2.jpg",
+    "posts/2026-12-21/CAROUSEL/3.jpg",
+    "posts/2026-12-21/CAROUSEL/4.jpg",
+    "posts/2026-12-21/CAROUSEL/5.jpg",
+    "posts/2026-12-21/CAROUSEL/6.jpg"
+   ],
+   "caption": "Ford's work-vehicle unit earned as much as the whole company 🛻\n\nIn 2025, Ford Pro (trucks and vans for businesses) made $6.8B in EBIT on $66.3B of sales.\nThe whole company's adjusted EBIT was also $6.8B.\nFord Blue, the gas cars, made $3.0B on $101.0B. The EV unit lost $4.8B.\n\nWould you rather sell cars to families or trucks to businesses? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Ford Q4 2025 earnings release and results (Feb 2026); Ford Q3 2025 results (Oct 2025). EBIT is Ford's adjusted measure.\n\n#behindthebrand #business #businessstrategy #ford #fordpro #trucks #automotive #entrepreneur #howtheymakemoney #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-21T18:00:00Z",
+   "files": [
+    "posts/2026-12-21/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-21/REEL/reel-cover.jpg",
+   "caption": "Apple reportedly paid Samsung almost $1 billion for buying too few screens 📱\n\nSamsung sells phones that compete with the iPhone. It also makes OLED screens for iPhones.\nIn 2020, a research firm (DSCC) estimated Apple paid about $950M for missing a minimum order, reportedly turning Samsung's display business from a loss into a profit.\nNeither company publicly confirmed the figure.\n\nWould you sell to your biggest competitor? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: 9to5Mac, iMore, AppleInsider (July 2020, citing DSCC estimate; unconfirmed by Apple or Samsung).\nVisuals: original line-art animation\n\n#behindthebrand #business #businessstrategy #apple #samsung #iphone #tech #entrepreneur #supplychain #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

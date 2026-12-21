@@ -153,7 +153,7 @@
  },
  {
   "date": "2026-12-03",
-  "brand": "Hermès",
+  "brand": "Herm\u00e8s",
   "angle": "Birkin scarcity pricing; 41% margin; $10.1M prototype",
   "series": "WHY IT COSTS THAT",
   "format": "carousel"
@@ -400,6 +400,20 @@
   "date": "2026-12-20",
   "brand": "Pixar",
   "angle": "Jobs ~$10M 1986, Disney $7.4B stock 2006, funded losses",
+  "series": "reel",
+  "format": "reel"
+ },
+ {
+  "date": "2026-12-21",
+  "brand": "Ford",
+  "angle": "Ford Pro EBIT $6.8B = whole-company adj. EBIT; Blue $3.0B; Model e -$4.8B 2025",
+  "series": "HOW THEY MAKE MONEY",
+  "format": "carousel"
+ },
+ {
+  "date": "2026-12-21",
+  "brand": "Samsung / Apple",
+  "angle": "Apple reportedly paid Samsung ~$950M 2020 for missing OLED minimum order",
   "series": "reel",
   "format": "reel"
  }

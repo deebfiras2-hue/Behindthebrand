@@ -1,4 +1,8 @@
-## Latest: 2026-12-20
+## Latest: 2026-12-21
+- Carousel: Ford's work-vehicle unit earned as much as the whole company (HOW THEY MAKE MONEY, Ford, number cover)
+- Reel: Apple reportedly paid Samsung almost $1B for buying too few screens (v2, voice Jon, music curious-1)
+
+## 2026-12-20
 - Carousel: A tailor who couldn't afford the patent invented jeans. Levi's built a $6.28B brand. (5 THINGS YOU DIDN'T KNOW, number cover)
 - Reel: Steve Jobs paid about $10M for Pixar. Disney paid $7.4B (v2, voice Jon, music curious-1)
 
