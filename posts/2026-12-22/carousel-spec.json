@@ -1,0 +1,19 @@
+{
+ "cover": {"pill":"MARKETING TRICK","hero":"107","hero_suf":"%","hero_size":330,"hero_y":230,"label":"OLD SPICE BODY WASH · ONE MONTH, 2010",
+  "headline":"Old Spice's ad wasn't aimed at men. {Sales more than doubled in a month.}","hsize":72},
+ "slides":[
+ {"label":"MARKETING TRICK","kicker":"THE PROBLEM","headline":"Old Spice was {losing} ground.","hsize":96,
+  "body":"By *2006,* the brand, around since the *1930s,* was slipping, and *Procter & Gamble* hired the agency *Wieden+Kennedy.* Their insight: in men's body wash, *women did a big share of the buying.* D&AD's case study puts it at *more than half.*","bsize":40,
+  "source":"D&AD case study; The Drum (2022)"},
+ {"label":"MARKETING TRICK","kicker":"THE TRICK","headline":"Sell to the {one who buys.}","hsize":96,
+  "body":"In *February 2010,* \"The Man Your Man Could Smell Like\" launched with *Isaiah Mustafa.* He spoke to *the women* in the room, not the men: *\"Hello, ladies.\"* The ad was made for *couples* watching together.","bsize":40,
+  "source":"D&AD; The Drum; CSMonitor (July 2010)"},
+ {"label":"MARKETING TRICK","kicker":"THE SECOND MOVE","headline":"{186} videos in 2.5 days.","hsize":100,
+  "body":"On *July 13, 2010,* Old Spice invited fans to tweet questions. In about *two and a half days,* Mustafa filmed *186 personal video replies,* per the agency. *Computerworld* reported Old Spice videos held *7 of YouTube's top 10* that Friday.","bsize":40,
+  "source":"Wieden+Kennedy; Computerworld (July 2010)"},
+ {"label":"MARKETING TRICK","kicker":"THE RESULT","headline":"Sales: {+107%.}","hsize":110,
+  "body":"Nielsen data reported by *Brandweek* showed Old Spice body wash sales up *107% in a single month* (summer 2010). That was a *short-term spike.* Other measures showed smaller gains, but Old Spice was reported as the *No. 1 men's body wash.*","bsize":40,
+  "source":"Brandweek/Nielsen (July 2010) via Techdirt; W+K case study. One-month figure"}
+ ],
+ "last":{"headline":"Talk to who {pays,} not just who uses.","body":"The best ad of 2010 for a men's product spoke to women. Know who actually opens the wallet. Which ad can you still quote word for word?"}
+}

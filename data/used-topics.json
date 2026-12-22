@@ -153,7 +153,7 @@
  },
  {
   "date": "2026-12-03",
-  "brand": "Herm\u00e8s",
+  "brand": "Hermès",
   "angle": "Birkin scarcity pricing; 41% margin; $10.1M prototype",
   "series": "WHY IT COSTS THAT",
   "format": "carousel"
@@ -414,6 +414,20 @@
   "date": "2026-12-21",
   "brand": "Samsung / Apple",
   "angle": "Apple reportedly paid Samsung ~$950M 2020 for missing OLED minimum order",
+  "series": "reel",
+  "format": "reel"
+ },
+ {
+  "date": "2026-12-22",
+  "brand": "Old Spice",
+  "angle": "Wieden+Kennedy 2010 campaign aimed at women who buy; 186 video replies; +107% one-month body wash sales",
+  "series": "MARKETING TRICK",
+  "format": "carousel"
+ },
+ {
+  "date": "2026-12-22",
+  "brand": "Netflix",
+  "angle": "paid sharing May 2023: +5.9M Q2, +8.76M Q3",
   "series": "reel",
   "format": "reel"
  }

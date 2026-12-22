@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "MARKETING TRICK",
+   "time_utc": "2026-12-22T12:00:00Z",
+   "files": [
+    "posts/2026-12-22/CAROUSEL/1.jpg",
+    "posts/2026-12-22/CAROUSEL/2.jpg",
+    "posts/2026-12-22/CAROUSEL/3.jpg",
+    "posts/2026-12-22/CAROUSEL/4.jpg",
+    "posts/2026-12-22/CAROUSEL/5.jpg",
+    "posts/2026-12-22/CAROUSEL/6.jpg"
+   ],
+   "caption": "Old Spice's ad wasn't aimed at men. Sales more than doubled in a month 🧴\n\nOld Spice body wash was losing ground, and women did a big share of the buying.\nSo the 2010 ad (\"Hello, ladies\") spoke to them.\nThen Isaiah Mustafa filmed 186 personal video replies to fans in about 2.5 days.\nNielsen data reported by Brandweek showed body wash sales up 107% in one month (a short-term spike).\n\nWhich ad can you still quote word for word? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: D&AD case study; Wieden+Kennedy; Computerworld (July 2010); Brandweek/Nielsen via Techdirt (July 2010); The Drum (2022).\n\n#behindthebrand #business #businessstrategy #oldspice #marketing #advertising #branding #entrepreneur #marketingtrick #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-22T18:00:00Z",
+   "files": [
+    "posts/2026-12-22/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-22/REEL/reel-cover.jpg",
+   "caption": "Netflix told people to stop sharing passwords. Then it added almost 15 million subscribers 📺\n\nFor years, Netflix tolerated account sharing.\nIn May 2023 it began charging extra (about $7.99 a month in the U.S.).\nIt then reported +5.9M subscribers in Q2 2023 and +8.76M in Q3 2023. Cheaper ad plans helped too.\n\nWould you pay to keep sharing an account? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Netflix Q2 and Q3 2023 shareholder letters; CNBC, Hollywood Reporter, Fortune (July/Oct 2023).\nVisuals: original line-art animation\n\n#behindthebrand #business #businessstrategy #netflix #streaming #passwordsharing #subscription #entrepreneur #tech #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

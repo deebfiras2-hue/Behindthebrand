@@ -1,0 +1,351 @@
+{
+ "id": "netflix-sharing",
+ "theme": "behindthebrand",
+ "mode": "lineart",
+ "voice": {
+  "src": "netflix-sharing/voice.mp3",
+  "words": "netflix-sharing/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -21,
+  "gapDb": -15,
+  "tailDb": -13
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1470,
+  "size": 58
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "la-reveal",
+   "start": 0,
+   "transition": "cut",
+   "label": "N E T F L I X",
+   "lines": [
+    {
+     "text": "Netflix told",
+     "fromWord": 0,
+     "size": 96,
+     "y": 470
+    },
+    {
+     "text": "people to stop",
+     "fromWord": 2,
+     "size": 110,
+     "y": 620
+    },
+    {
+     "text": "sharing.",
+     "fromWord": 5,
+     "size": 170,
+     "y": 800,
+     "accent": [
+      "sharing."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "phone",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w7-0.1",
+   "transition": "fade",
+   "title": "Then it added almost",
+   "value": 14.7,
+   "at": "w11",
+   "countDur": 1.6,
+   "prefix": "",
+   "suffix": "M",
+   "decimals": 1,
+   "caption": "NEW SUBSCRIBERS IN TWO QUARTERS, 2023",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w14-0.15",
+   "transition": "fade",
+   "label": "F O R   Y E A R S",
+   "lines": [
+    {
+     "text": "For years,",
+     "fromWord": 14,
+     "size": 100,
+     "y": 480
+    },
+    {
+     "text": "Netflix looked",
+     "fromWord": 16,
+     "size": 100,
+     "y": 630
+    },
+    {
+     "text": "the other way.",
+     "fromWord": 19,
+     "size": 120,
+     "y": 790,
+     "accent": [
+      "way."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "crowd",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w21"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w29-0.15",
+   "transition": "fade",
+   "label": "M A Y   2 0 2 3",
+   "lines": [
+    {
+     "text": "In May 2023,",
+     "fromWord": 29,
+     "size": 130,
+     "y": 480,
+     "accent": [
+      "2023,"
+     ]
+    },
+    {
+     "text": "it started",
+     "fromWord": 33,
+     "size": 100,
+     "y": 650
+    },
+    {
+     "text": "charging extra",
+     "fromWord": 35,
+     "size": 110,
+     "y": 800,
+     "accent": [
+      "extra"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "priceTag",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w36"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w39-0.1",
+   "transition": "fade",
+   "title": "About",
+   "value": 7.99,
+   "at": "w40",
+   "countDur": 1.2,
+   "prefix": "$",
+   "suffix": " / MO",
+   "decimals": 2,
+   "caption": "EXTRA MEMBER FEE, U.S., 2023",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w47-0.15",
+   "transition": "fade",
+   "label": "T H E   F E A R",
+   "lines": [
+    {
+     "text": "Analysts feared",
+     "fromWord": 47,
+     "size": 92,
+     "y": 480
+    },
+    {
+     "text": "people would",
+     "fromWord": 49,
+     "size": 100,
+     "y": 640
+    },
+    {
+     "text": "cancel.",
+     "fromWord": 51,
+     "size": 170,
+     "y": 820,
+     "accent": [
+      "cancel."
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "cross",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w51"
+    }
+   ]
+  },
+  {
+   "type": "la-counter",
+   "start": "w52-0.1",
+   "transition": "fade",
+   "title": "Instead, Netflix added",
+   "value": 5.9,
+   "at": "w55",
+   "countDur": 1.1,
+   "prefix": "",
+   "suffix": "M",
+   "decimals": 1,
+   "caption": "NEW SUBSCRIBERS, Q2 2023",
+   "y": 900
+  },
+  {
+   "type": "la-counter",
+   "start": "w65-0.1",
+   "transition": "fade",
+   "title": "and nearly",
+   "value": 8.8,
+   "at": "w67",
+   "countDur": 1.1,
+   "prefix": "",
+   "suffix": "M",
+   "decimals": 1,
+   "caption": "MORE IN Q3 2023",
+   "y": 900
+  },
+  {
+   "type": "la-reveal",
+   "start": "w72-0.15",
+   "transition": "fade",
+   "label": "A L S O",
+   "lines": [
+    {
+     "text": "Cheaper",
+     "fromWord": 72,
+     "size": 110,
+     "y": 500
+    },
+    {
+     "text": "ad plans",
+     "fromWord": 73,
+     "size": 130,
+     "y": 660
+    },
+    {
+     "text": "helped too.",
+     "fromWord": 75,
+     "size": 100,
+     "y": 840,
+     "accent": [
+      "helped"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 1330,
+     "s": 3,
+     "at": "w75"
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w77-0.15",
+   "transition": "fade",
+   "label": "T H E   L E S S O N",
+   "lines": [
+    {
+     "text": "Free riders",
+     "fromWord": 79,
+     "size": 110,
+     "y": 500
+    },
+    {
+     "text": "can be your",
+     "fromWord": 81,
+     "size": 92,
+     "y": 660
+    },
+    {
+     "text": "next",
+     "fromWord": 84,
+     "size": 110,
+     "y": 810
+    },
+    {
+     "text": "customers.",
+     "fromWord": 85,
+     "size": 150,
+     "y": 970,
+     "accent": [
+      "customers."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w86-0.15",
+   "transition": "fade",
+   "label": "Y O U R   C A L L",
+   "lines": [
+    {
+     "text": "Pay to keep",
+     "fromWord": 88,
+     "size": 100,
+     "y": 480
+    },
+    {
+     "text": "sharing?",
+     "fromWord": 91,
+     "size": 150,
+     "y": 650,
+     "accent": [
+      "sharing?"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "kind": "question",
+     "x": 540,
+     "y": 1190,
+     "s": 3,
+     "at": "w91"
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w94-0.1",
+   "transition": "fade",
+   "signoff": "Would you pay to share?",
+   "fromWord": 86,
+   "outro": "Follow for more",
+   "outroWord": 94,
+   "note": "@behindthebrand.explained"
+  }
+ ]
+}
