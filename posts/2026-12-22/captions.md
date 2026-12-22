@@ -18,9 +18,11 @@ Sources: D&AD case study; Wieden+Kennedy; Computerworld (July 2010); Brandweek/N
 
 #behindthebrand #business #businessstrategy #oldspice #marketing #advertising #branding #entrepreneur #marketingtrick #businessstories
 
-## Reel - Netflix paid sharing (engine v2, LINEART, theme behindthebrand, no photos)
-Voice: Jon (eleven_v3, MFZUKuGQUsGJPQjTS4wC), sped 1.1x, long pauses trimmed. Music: assets/music/curious-1.mp3. needs_sound false.
-Script: see reel-script.txt
+## Reel - Netflix paid sharing (engine v2, MAGAZINE mode, theme behindthebrand, no photos)
+Re-made 2026-12-22 in MAGAZINE mode (spec reel-v2/specs/netflix-mag.json = reel-spec.json). Old LINEART render kept as REEL/reel-old-lineart.mp4.
+Voice: ElevenLabs Jon (eleven_v3, MFZUKuGQUsGJPQjTS4wC) via reel-v2/scripts/voice.mjs, sped 1.1x, pauses trimmed to 0.28 s. Music: assets/music/curious-2.mp3. needs_sound false (burned-in captions). 30.7 s.
+Script (75 words, tightened; facts unchanged): Netflix told people to stop sharing passwords. Then it added almost fifteen million subscribers. For years, millions watched on someone else's account. In May twenty twenty-three, Netflix started charging about eight dollars a month per extra member in the U.S. Analysts expected cancellations. Instead? Five point nine million new subscribers that quarter. Nearly nine million the next. Cheaper ad plans helped too. The lesson: free riders can become customers. Would you pay to keep sharing?
+On screen: +14.7M (5.89M Q2 2023 + 8.76M Q3 2023), $7.99 per extra member a month (U.S., from May 2023).
 
 Netflix told people to stop sharing passwords. Then it added almost 15 million subscribers 📺
 
@@ -41,4 +43,4 @@ Visuals: original line-art animation
 - Old Spice: D&AD case study (women >50% of body wash purchases); W+K (186 videos in 2.5 days, July 2010); Computerworld (7 of top 10 YouTube videos); Brandweek/Nielsen via Techdirt (107% one-month body wash spike, July 2010; other measures showed smaller gains); CSMonitor July 2010.
 - Netflix: Q2 2023 letter/CNBC/THR/Fortune (+5.9M, 238.4M; extra member $7.99); Q3 2023 letter (+8.76M, 247.15M). Ad tier also contributed.
 ## Photo credits
-- None: number cover and line-art reel.
+- None: number cover and MAGAZINE motion-graphics reel (no photos).

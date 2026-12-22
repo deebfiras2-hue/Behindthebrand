@@ -11,6 +11,19 @@ import {Finish} from './components/Finish';
 import {TopBar} from './components/TopBar';
 import {KineticTitle} from './scenes/KineticTitle';
 import {clamp, smooth} from './lib/anim';
+import {MagReel} from './magazine/MagReel';
+import {DEFAULT_MODE} from './themes';
+
+/** spec.mode, else inferred from the first scene (la-* = lineart, mg-* = magazine, legacy GRAPHICS types = graphics), else DEFAULT_MODE */
+export const resolveMode = (p: ReelSpec): 'graphics' | 'lineart' | 'magazine' => {
+  if (p.mode) return p.mode;
+  const t = p.scenes[0]?.type ?? '';
+  if (t.startsWith('la-')) return 'lineart';
+  if (t.startsWith('mg-')) return 'magazine';
+  if (t && SCENES[t]) return 'graphics';
+  return DEFAULT_MODE;
+};
+
 
 
 export type ResolvedProps = ReelSpec & {words: Word[]; durationSec: number};
@@ -58,7 +71,7 @@ export const collectSfx = (p: ResolvedProps, tl: Timed[]): Sfx[] => {
   return cues.filter((c, i) => !cues.slice(0, i).some((o) => o.src === c.src && Math.abs(o.at - c.at) < 0.1));
 };
 
-const musicVolume = (t: number, words: Word[], m: NonNullable<ReelSpec['music']>, dur: number) => {
+export const musicVolume = (t: number, words: Word[], m: NonNullable<ReelSpec['music']>, dur: number) => {
   const db = (x: number) => Math.pow(10, x / 20);
   const speech = db(m.speechDb ?? -21), gap = db(m.gapDb ?? -13), tail = db(m.tailDb ?? -8);
   const lastEnd = words[words.length - 1][2];
@@ -75,7 +88,9 @@ const musicVolume = (t: number, words: Word[], m: NonNullable<ReelSpec['music']>
   return clamp(v * fadeIn * fadeOut, 0, 1);
 };
 
-export const Reel: React.FC<ResolvedProps> = (p) => {
+export const Reel: React.FC<ResolvedProps> = (p) => (resolveMode(p) === 'magazine' ? <MagReel {...p} /> : <ClassicReel {...p} />);
+
+const ClassicReel: React.FC<ResolvedProps> = (p) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const tl = useMemo(() => timeline(p, fps), [p, fps]);
@@ -86,7 +101,7 @@ export const Reel: React.FC<ResolvedProps> = (p) => {
   }, [tl]);
   const sfxVol = p.sfxVolume ?? 1;
   const theme = useThemeSetup(p.theme);
-  const lineart = (p.mode ?? (tl[0]?.type.startsWith('la-') ? 'lineart' : 'graphics')) === 'lineart';
+  const lineart = resolveMode(p) === 'lineart';
   const narHidden = useMemo(() => {
     const ranges = tl.filter((s) => s.narration === false || s.type === 'la-end' || s.type === 'la-reveal').map((s) => [s.t0, s.t1]);
     return (t: number) => ranges.some(([a, b]) => t >= a - 0.05 && t < b - 0.05);

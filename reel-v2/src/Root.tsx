@@ -2,7 +2,7 @@ import React from 'react';
 import {CalculateMetadataFunction, Composition, staticFile} from 'remotion';
 import {Reel, ResolvedProps} from './Reel';
 import {ReelSpec, Word} from './spec';
-import demo from '../specs/zwei-friseure.json';
+import demo from '../specs/netflix-mag.json';
 
 const resolve: CalculateMetadataFunction<ResolvedProps> = async ({props}) => {
   const fps = props.fps ?? 30;

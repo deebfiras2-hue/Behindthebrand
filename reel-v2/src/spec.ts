@@ -27,9 +27,12 @@ export type ReelSpec = {
   id: string;
   /** colours / fonts / logo / end card: "zoomedout" | "behindthebrand" | "chispa" (src/themes.ts) */
   theme?: string;
-  /** "graphics" (photo/news scenes + top bar + word captions) or "lineart" (la-* scenes + typed narration).
-   *  Default: "lineart" when the first scene is an la-* scene. */
-  mode?: 'graphics' | 'lineart';
+  /** "magazine" (DEFAULT for Behind The Brand: mg-* scenes, full-bleed cream/ink, big word captions, progress bar),
+   *  "graphics" (photo/news scenes + top bar + word captions) or "lineart" (la-* scenes + typed narration).
+   *  Default: inferred from the first scene type (mg-* / la-* / legacy), else DEFAULT_MODE in src/themes.ts. */
+  mode?: 'graphics' | 'lineart' | 'magazine';
+  /** MAGAZINE: last-second sign-off (wordmark + handle over the final scene); false = none */
+  end?: {dur?: number; handle?: string} | false;
   /** LINEART narration: typed word by word, one sentence at a time (pos "bottom" = lower-left, "top" = top-left) */
   narration?: {pos?: 'bottom' | 'top'; x?: number; y?: number; size?: number; width?: number} | false;
   fps?: number;
@@ -46,6 +49,9 @@ export type ReelSpec = {
     replace?: {from: number; to: number; text: string}[]; // merge word indices [from..to] into one token
     maxWords?: number;
     y?: number;
+    /** MAGAZINE: words always drawn green, caption size (px) */
+    green?: string[];
+    size?: number;
   };
   scenes: SceneBase[];
   sfx?: Sfx[];

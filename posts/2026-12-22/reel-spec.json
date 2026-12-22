@@ -1,351 +1,48 @@
 {
- "id": "netflix-sharing",
+ "id": "netflix-mag",
  "theme": "behindthebrand",
- "mode": "lineart",
- "voice": {
-  "src": "netflix-sharing/voice.mp3",
-  "words": "netflix-sharing/words.json"
- },
- "music": {
-  "src": "music/curious-1.mp3",
-  "speechDb": -21,
-  "gapDb": -15,
-  "tailDb": -13
- },
- "narration": {
-  "pos": "bottom",
-  "y": 1470,
-  "size": 58
- },
- "cover": {
-  "frame": 60
+ "mode": "magazine",
+ "voice": {"src": "netflix-mag/voice.mp3", "words": "netflix-mag/words.json"},
+ "music": {"src": "music/curious-2.mp3", "speechDb": -20, "gapDb": -16, "tailDb": -14},
+ "duration": 30.7,
+ "cover": {"frame": 12},
+ "captions": {
+  "replace": [
+   {"from": 11, "to": 12, "text": "15 million"},
+   {"from": 24, "to": 25, "text": "2023"},
+   {"from": 30, "to": 31, "text": "$8"},
+   {"from": 44, "to": 47, "text": "5.9 million"},
+   {"from": 53, "to": 54, "text": "9 million"}
+  ],
+  "green": ["15 million", "$8", "5.9 million", "9 million"]
  },
  "scenes": [
-  {
-   "type": "la-reveal",
-   "start": 0,
-   "transition": "cut",
-   "label": "N E T F L I X",
-   "lines": [
-    {
-     "text": "Netflix told",
-     "fromWord": 0,
-     "size": 96,
-     "y": 470
-    },
-    {
-     "text": "people to stop",
-     "fromWord": 2,
-     "size": 110,
-     "y": 620
-    },
-    {
-     "text": "sharing.",
-     "fromWord": 5,
-     "size": 170,
-     "y": 800,
-     "accent": [
-      "sharing."
-     ]
-    }
-   ],
-   "items": [
-    {
-     "kind": "phone",
-     "x": 540,
-     "y": 1330,
-     "s": 3,
-     "at": "w5"
-    }
-   ]
-  },
-  {
-   "type": "la-counter",
-   "start": "w7-0.1",
-   "transition": "fade",
-   "title": "Then it added almost",
-   "value": 14.7,
-   "at": "w11",
-   "countDur": 1.6,
-   "prefix": "",
-   "suffix": "M",
-   "decimals": 1,
-   "caption": "NEW SUBSCRIBERS IN TWO QUARTERS, 2023",
-   "y": 900
-  },
-  {
-   "type": "la-reveal",
-   "start": "w14-0.15",
-   "transition": "fade",
-   "label": "F O R   Y E A R S",
-   "lines": [
-    {
-     "text": "For years,",
-     "fromWord": 14,
-     "size": 100,
-     "y": 480
-    },
-    {
-     "text": "Netflix looked",
-     "fromWord": 16,
-     "size": 100,
-     "y": 630
-    },
-    {
-     "text": "the other way.",
-     "fromWord": 19,
-     "size": 120,
-     "y": 790,
-     "accent": [
-      "way."
-     ]
-    }
-   ],
-   "items": [
-    {
-     "kind": "crowd",
-     "x": 540,
-     "y": 1330,
-     "s": 3,
-     "at": "w21"
-    }
-   ]
-  },
-  {
-   "type": "la-reveal",
-   "start": "w29-0.15",
-   "transition": "fade",
-   "label": "M A Y   2 0 2 3",
-   "lines": [
-    {
-     "text": "In May 2023,",
-     "fromWord": 29,
-     "size": 130,
-     "y": 480,
-     "accent": [
-      "2023,"
-     ]
-    },
-    {
-     "text": "it started",
-     "fromWord": 33,
-     "size": 100,
-     "y": 650
-    },
-    {
-     "text": "charging extra",
-     "fromWord": 35,
-     "size": 110,
-     "y": 800,
-     "accent": [
-      "extra"
-     ]
-    }
-   ],
-   "items": [
-    {
-     "kind": "priceTag",
-     "x": 540,
-     "y": 1330,
-     "s": 3,
-     "at": "w36"
-    }
-   ]
-  },
-  {
-   "type": "la-counter",
-   "start": "w39-0.1",
-   "transition": "fade",
-   "title": "About",
-   "value": 7.99,
-   "at": "w40",
-   "countDur": 1.2,
-   "prefix": "$",
-   "suffix": " / MO",
-   "decimals": 2,
-   "caption": "EXTRA MEMBER FEE, U.S., 2023",
-   "y": 900
-  },
-  {
-   "type": "la-reveal",
-   "start": "w47-0.15",
-   "transition": "fade",
-   "label": "T H E   F E A R",
-   "lines": [
-    {
-     "text": "Analysts feared",
-     "fromWord": 47,
-     "size": 92,
-     "y": 480
-    },
-    {
-     "text": "people would",
-     "fromWord": 49,
-     "size": 100,
-     "y": 640
-    },
-    {
-     "text": "cancel.",
-     "fromWord": 51,
-     "size": 170,
-     "y": 820,
-     "accent": [
-      "cancel."
-     ]
-    }
-   ],
-   "items": [
-    {
-     "kind": "cross",
-     "x": 540,
-     "y": 1330,
-     "s": 3,
-     "at": "w51"
-    }
-   ]
-  },
-  {
-   "type": "la-counter",
-   "start": "w52-0.1",
-   "transition": "fade",
-   "title": "Instead, Netflix added",
-   "value": 5.9,
-   "at": "w55",
-   "countDur": 1.1,
-   "prefix": "",
-   "suffix": "M",
-   "decimals": 1,
-   "caption": "NEW SUBSCRIBERS, Q2 2023",
-   "y": 900
-  },
-  {
-   "type": "la-counter",
-   "start": "w65-0.1",
-   "transition": "fade",
-   "title": "and nearly",
-   "value": 8.8,
-   "at": "w67",
-   "countDur": 1.1,
-   "prefix": "",
-   "suffix": "M",
-   "decimals": 1,
-   "caption": "MORE IN Q3 2023",
-   "y": 900
-  },
-  {
-   "type": "la-reveal",
-   "start": "w72-0.15",
-   "transition": "fade",
-   "label": "A L S O",
-   "lines": [
-    {
-     "text": "Cheaper",
-     "fromWord": 72,
-     "size": 110,
-     "y": 500
-    },
-    {
-     "text": "ad plans",
-     "fromWord": 73,
-     "size": 130,
-     "y": 660
-    },
-    {
-     "text": "helped too.",
-     "fromWord": 75,
-     "size": 100,
-     "y": 840,
-     "accent": [
-      "helped"
-     ]
-    }
-   ],
-   "items": [
-    {
-     "kind": "chart",
-     "x": 540,
-     "y": 1330,
-     "s": 3,
-     "at": "w75"
-    }
-   ]
-  },
-  {
-   "type": "la-reveal",
-   "start": "w77-0.15",
-   "transition": "fade",
-   "label": "T H E   L E S S O N",
-   "lines": [
-    {
-     "text": "Free riders",
-     "fromWord": 79,
-     "size": 110,
-     "y": 500
-    },
-    {
-     "text": "can be your",
-     "fromWord": 81,
-     "size": 92,
-     "y": 660
-    },
-    {
-     "text": "next",
-     "fromWord": 84,
-     "size": 110,
-     "y": 810
-    },
-    {
-     "text": "customers.",
-     "fromWord": 85,
-     "size": 150,
-     "y": 970,
-     "accent": [
-      "customers."
-     ]
-    }
-   ]
-  },
-  {
-   "type": "la-reveal",
-   "start": "w86-0.15",
-   "transition": "fade",
-   "label": "Y O U R   C A L L",
-   "lines": [
-    {
-     "text": "Pay to keep",
-     "fromWord": 88,
-     "size": 100,
-     "y": 480
-    },
-    {
-     "text": "sharing?",
-     "fromWord": 91,
-     "size": 150,
-     "y": 650,
-     "accent": [
-      "sharing?"
-     ]
-    }
-   ],
-   "items": [
-    {
-     "kind": "question",
-     "x": 540,
-     "y": 1190,
-     "s": 3,
-     "at": "w91"
-    }
-   ]
-  },
-  {
-   "type": "la-end",
-   "start": "w94-0.1",
-   "transition": "fade",
-   "signoff": "Would you pay to share?",
-   "fromWord": 86,
-   "outro": "Follow for more",
-   "outroWord": 94,
-   "note": "@behindthebrand.explained"
-  }
+  {"type": "mg-hook", "start": 0, "kicker": "Netflix · 2023", "big": "{+}14.7{M}", "headline": "subscribers after\nNetflix [charged]\nfor sharing", "headSize": 118},
+  {"type": "mg-statement", "start": "w5-0.05", "text": "Stop\nsharing\n[passwords.]", "fromWord": 4},
+  {"type": "mg-counter", "start": "w7-0.05", "value": 14.7, "decimals": 1, "prefix": "+", "suffix": "M", "at": "w10", "countDur": 0.9,
+   "label": "new subscribers", "labelAt": "w12", "sub": "Q2 + Q3 2023", "source": "Source: Netflix shareholder letters, 2023"},
+  {"type": "mg-statement", "start": "w14-0.05", "text": "For {years,}", "fromWord": 14, "size": 190},
+  {"type": "mg-statement", "start": "w16-0.05", "bg": "cream", "text": "millions\nwatched on\n[someone else's]\naccount.", "fromWord": 16},
+  {"type": "mg-timeline", "start": "w22-0.05", "bg": "ink", "rows": [
+    {"date": "For years", "text": "Sharing tolerated", "at": 0.05},
+    {"date": "May 2023", "text": "Paid sharing in the {U.S.}", "at": "w23"}
+   ]},
+  {"type": "mg-statement", "start": "w26-0.05", "bg": "cream", "text": "Netflix\nstarted\n[charging.]", "fromWord": 26},
+  {"type": "mg-tag", "start": "w29-0.08", "bg": "ink", "transition": "slide", "value": "$7.99", "label": "per extra member", "sub": "a month · U.S.", "at": 0},
+  {"type": "mg-receipt", "start": "w34-0.05", "bg": "cream", "title": "NETFLIX", "step": 0.3,
+   "lines": [{"l": "WHERE", "r": "U.S."}, {"l": "SINCE", "r": "MAY 2023"}, {"l": "EXTRA MEMBER", "r": "$7.99"}],
+   "total": {"l": "TOTAL/MO", "r": "$7.99"}},
+  {"type": "mg-statement", "start": "w40-0.05", "bg": "ink", "text": "Analysts\nexpected\n[cancellations.]", "fromWord": 40},
+  {"type": "mg-statement", "start": "w43-0.05", "bg": "cream", "text": "{Instead?}", "fromWord": 43, "size": 220},
+  {"type": "mg-counter", "start": "w44-0.05", "bg": "ink", "value": 5.9, "decimals": 1, "prefix": "+", "suffix": "M", "at": 0.1, "countDur": 0.9,
+   "label": "new subscribers", "labelAt": "w48", "sub": "Q2 2023", "source": "Source: Netflix Q2 2023 shareholder letter"},
+  {"type": "mg-bars", "start": "w50-0.05", "bg": "cream", "transition": "slide", "title": "Subscribers [added]", "bars": [
+    {"label": "Q2 2023", "value": 5.89, "decimals": 2, "prefix": "+", "suffix": "M", "at": 0.1},
+    {"label": "Q3 2023", "value": 8.76, "decimals": 2, "prefix": "+", "suffix": "M", "highlight": true, "at": "w53"}
+   ], "source": "Source: Netflix Q2 + Q3 2023 shareholder letters"},
+  {"type": "mg-statement", "start": "w57-0.05", "bg": "ink", "text": "Cheaper\n[ad plans]\nhelped too.", "fromWord": 57},
+  {"type": "mg-statement", "start": "w62-0.05", "bg": "cream", "text": "The {lesson:}", "fromWord": 62, "size": 180},
+  {"type": "mg-quote", "start": "w64-0.05", "bg": "ink", "text": "Free riders\ncan become\n{customers.}", "fromWord": 64, "attribution": "The lesson"},
+  {"type": "mg-statement", "start": "w69-0.05", "bg": "cream", "text": "Would you\n{pay} to keep\n[sharing?]", "fromWord": 69}
  ]
 }

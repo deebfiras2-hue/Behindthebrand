@@ -1,9 +1,95 @@
-> **Copy of the reel engine from Newsdaily/reel-v2** (themes + LINEART line-art mode). In this repo the default theme is
-> **`behindthebrand`** (`DEFAULT_THEME` in `src/themes.ts`), the studio preview opens `specs/zwei-friseure.json`, and
+> **Copy of the reel engine from Newsdaily/reel-v2** (themes + LINEART line-art mode) **plus the Behind The Brand MAGAZINE mode (default, below)**. In this repo the default theme is
+> **`behindthebrand`** (`DEFAULT_THEME` in `src/themes.ts`), the studio preview opens `specs/netflix-mag.json`, and
 > `scripts/sync.mjs` pulls SFX + music from this repo's `../assets/sfx` and `../assets/music`. The ZOOMED OUT news demo
 > (`specs/bepicolombo.json` + `public/demo`) is not copied — the docs below still mention it. Changes to the engine should
 > go to Newsdaily/reel-v2 first and be copied over.
 > Setup: `cd reel-v2 && npm ci && npx remotion browser ensure`; render: `node scripts/render.mjs specs/<id>.json OUT.mp4 --cover C.jpg --sheet S.jpg`.
+
+# MAGAZINE mode - default for Behind The Brand
+
+Bold, full-screen, fast "business-magazine" motion reels. **This is the default** (`DEFAULT_MODE = 'magazine'` in
+`src/themes.ts`; a spec without `"mode"` whose first scene is `mg-*` or unknown renders as MAGAZINE). LINEART and
+GRAPHICS still work (`"mode": "lineart"` / `"graphics"`, or an `la-*` / legacy first scene) but are no longer used for
+daily reels. Code: `src/magazine/` (`brand.tsx` palette/fonts/logo/wordmark/rich text, `scenes.tsx` scene types,
+`MagReel.tsx` compositor). Reference reel: `specs/netflix-mag.json` -> `posts/2026-12-22/REEL/reel.mp4`.
+
+**Brand**: cream `#F3EEE4`, ink `#111111`, money green `#0E9F6E`, warm gray `#6B675F`, rule `#D9D2C4`; Gelasio
+(Bold / Bold Italic) + Barlow (Bold / SemiBold) from `public/themes/behindthebrand`; wordmark `BEHIND the BRAND`
+(green italic *the*); green price-tag logo with cream B (`TagLogo`).
+
+## Daily routine (per reel)
+
+```bash
+cd reel-v2 && npm ci && npx remotion browser ensure          # once per container
+# 1. voice - NEVER silent: ElevenLabs (config/voice.json "main" = Jon, eleven_v3, /with-timestamps);
+#    on ANY ElevenLabs error (payment, quota, network, silent audio) -> edge-tts en-US-AndrewMultilingualNeural +8%
+#    (WordBoundary events -> words.json). Prints "VOICE ENGINE: elevenlabs|edge-tts"; exits 1 only if both fail.
+node scripts/voice.mjs <id> ../posts/<date>/reel-script.txt --tempo 1.1 --max-gap 0.28
+#    -> public/<id>/voice.mp3 (-16 LUFS), public/<id>/words.json [[word,start,end],...], public/<id>/voice.meta.json
+# 2. write specs/<id>.json (below), check stills, render:
+node scripts/stills.mjs specs/<id>.json /tmp/sheet.jpg 0,60,150,300,450,600,750,900 --scale 0.4
+node scripts/render.mjs specs/<id>.json ../posts/<date>/REEL/reel.mp4 \
+     --cover ../posts/<date>/REEL/reel-cover.jpg --sheet ../posts/<date>/REEL/contact-sheet.jpg --concurrency 4
+```
+~31 s reel: ~75 s render + ~15 s audio passes on 4 vCPU. The sheet is 12 frames (frame 0 first, end sign-off last).
+`edge-tts` needs `pip install edge-tts` (voice.mjs installs it on demand) and uses `SSL_CERT_FILE` / `HTTPS_PROXY`.
+
+## Rules
+
+1. **Frame 0 is the hook** (`mg-hook`): no fade, no logo intro. Cream card, HUGE number / 2-4 word shock line
+   (Gelasio Bold 260-340 px, `{+}`/`{M}`/`$` in green) + 4-8 word headline (96-120 px) with a green marker under one
+   word (sweeps in by 0.4 s), slow push-in 1.00 -> 1.06. `cover.frame` 12 (= marker done) is the cover JPEG.
+2. Every scene is **full-bleed cream or ink** (alternates automatically; force with `"bg"`). Nothing under 64 px
+   except source lines. Content in the middle: not top 220 px, not bottom 380 px, 60 px sides. Captions at y 1250.
+3. **Pacing**: a new visual every 1.0-1.5 s (statement scenes light up word by word with the voice, so longer
+   scenes still change). Transitions: `punch` (default: hard cut + scale 1.08 -> 1.0 in 6 frames), `slide`
+   (slide-wipe from the right), `slideUp`, `cut`. SFX ~12 dB under the voice on cuts and number hits (automatic).
+   6 px green progress bar on the top edge.
+4. **Captions** (sound off!): Barlow Bold 80 px caps, 1-3 words, centred at y 1250; ink on cream / cream on ink
+   with soft shadow, active word green. Hidden on `mg-hook`, `mg-statement`, `mg-quote` (they already show the
+   words; override with `"captions": true/false`). Map spoken numbers to digits with `captions.replace`.
+5. **Script** 55-80 words / 20-32 s: sentence 1 = the hook card; no "In this video"; end with one punchy lesson
+   line + short question that loops back into frame 0. Last 1.0 s: wordmark + `@behindthebrand.explained` over the
+   final scene (`"end": {"dur": 1.0}`; `false` = off). `duration` = last word end + ~1.0 s.
+6. **Music** from `music/*.mp3`, ducked from the word timings: `speechDb -20, gapDb -16, tailDb -14`
+   (~20 dB under the voice). Final mix -14 LUFS (render.mjs).
+7. **Photos** only with a legal licence (Wikimedia Commons CC / PD); credit goes in `credit` and the caption.
+
+## Spec
+
+```jsonc
+{
+  "id": "netflix-mag", "theme": "behindthebrand", "mode": "magazine",
+  "voice": {"src": "netflix-mag/voice.mp3", "words": "netflix-mag/words.json"},
+  "music": {"src": "music/curious-2.mp3", "speechDb": -20, "gapDb": -16, "tailDb": -14},
+  "duration": 30.7, "cover": {"frame": 12},
+  "captions": {"replace": [{"from": 11, "to": 12, "text": "15 million"}], "green": ["15 million"]},
+  "scenes": [
+    {"type": "mg-hook", "start": 0, "kicker": "Netflix · 2023", "big": "{+}14.7{M}", "headline": "subscribers after\nNetflix [charged]\nfor sharing", "headSize": 118},
+    {"type": "mg-statement", "start": "w5-0.05", "text": "Stop\nsharing\n[passwords.]", "fromWord": 4},
+    {"type": "mg-counter", "start": "w7-0.05", "value": 14.7, "decimals": 1, "prefix": "+", "suffix": "M", "at": "w10", "label": "new subscribers", "sub": "Q2 + Q3 2023", "source": "Source: Netflix shareholder letters, 2023"}
+  ]
+}
+```
+Text markup in every text prop: `{word}` = green, `[word]` = green marker sweeping under it, `\n` = line break
+(text auto-fits the width; break into 2-4 short lines to get 140-160 px type). Times: number = seconds (scene `start`
+absolute, props inside a scene relative to the scene start), `"w12"` / `"w12-0.1"` = start of word 12 in words.json.
+
+| type | what | props |
+|---|---|---|
+| `mg-hook` | frame-0 hook / cover card (cream) | `big`, `headline`, `kicker` (green box), `bigSize`, `headSize`, `markAt` |
+| `mg-statement` | bold kinetic statement, words light up with the voice (unspoken words ghosted), one `[marker]` word | `text`, `fromWord` (word index of the first token), `at` (if not synced), `size` (default fit <= 160), `kicker`, `italic` |
+| `mg-counter` | big number counting up (240-300 px), green prefix/suffix, Barlow caps label in a green highlighter box | `value`, `from`, `decimals`, `prefix`, `suffix`, `at`, `countDur`, `label`, `labelAt`, `sub`, `source` |
+| `mg-receipt` | white paper receipt printing line by line (tick per line), green TOTAL with pop | `title`, `lines [{l, r, at}]`, `total {l, r, at}`, `step` |
+| `mg-tag` | green price tag drops in on a string and swings to rest, shows a number | `value`, `label`, `sub`, `at` |
+| `mg-bars` | full-width horizontal bars with counting values; names as text (no logos); `highlight` = green | `title`, `bars [{label, value, prefix, suffix, decimals, highlight, at}]`, `max`, `source` |
+| `mg-timeline` | timeline rows (date in green caps + Gelasio line), rows light up in turn | `rows [{date, text, at}]` |
+| `mg-quote` | quote / lesson card: big green quote mark, Gelasio Bold Italic, words light up | `text`, `fromWord`, `attribution`, `size` |
+| `mg-photo` | full-bleed photo with Ken Burns + ink gradient + headline (legal photos only) | `src`, `credit` (required), `title`, `kicker`, `focus [x,y]`, `push` |
+
+All scenes take `bg` (`cream`/`ink`), `transition`, `captions`, `source` (small source line).
+
+---
 
 # ZOOMED OUT — Reel engine v2 (Remotion)
 

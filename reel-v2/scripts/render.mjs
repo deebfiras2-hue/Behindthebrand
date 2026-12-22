@@ -68,15 +68,17 @@ if (cover) {
 }
 const sheet = opt('--sheet');
 if (sheet) {
-  // 8 frames at scene midpoints (skips transitions), spread over the reel
+  // 12 frames at scene midpoints (skips transitions), spread over the reel
   const dur = parseFloat(sh('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out]));
   const st = (x) => (typeof x === 'number' ? x : (([, i, d]) => spec.words[+i][1] + (d ? +d : 0))(/^w(\d+)([+-][\d.]+)?$/.exec(x)));
   const t0s = spec.scenes.map((sc) => st(sc.start));
-  let mids = t0s.map((a, i) => (a + (t0s[i + 1] ?? dur)) / 2 + 0.15);
-  while (mids.length > 8) mids.splice(Math.floor(mids.length / 2) - 1, 1);
-  while (mids.length < 8) mids.push(dur * (mids.length + 0.5) / 9);
-  const n = 8, sel = mids.sort((a, b) => a - b).map((t) => `eq(n\\,${Math.round(t * 30)})`).join('+');
-  run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', out, '-vf', `select='${sel}',scale=360:640,tile=4x2:padding=8:color=0x0B0B0F`, '-frames:v', '1', '-q:v', '3', path.resolve(sheet)]);
+  let mids = t0s.map((a, i) => Math.min(a + 0.9, (a + (t0s[i + 1] ?? dur)) / 2 + 0.25));
+  mids[0] = 0; // frame 0 = the hook card
+  if (mids.length > 11) mids = Array.from({length: 11}, (_, i) => mids[Math.round((i * (mids.length - 1)) / 10)]);
+  mids.push(dur - 0.4); // last frame: sign-off over the final scene
+  while (mids.length < 12) mids.push(dur * (mids.length + 0.5) / 13);
+  const n = 12, sel = mids.sort((a, b) => a - b).map((t) => `eq(n\\,${Math.round(t * 30)})`).join('+');
+  run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', out, '-vf', `select='${sel}',scale=360:640,tile=4x3:padding=8:color=0x0B0B0F`, '-frames:v', '1', '-q:v', '3', path.resolve(sheet)]);
 }
 const loud = execFileSync('bash', ['-c', `ffmpeg -hide_banner -nostats -i "${out}" -af ebur128=peak=true -f null - 2>&1 | grep -E "^\\s+(I:|Peak:)" | tail -2`], {encoding: 'utf8'});
 console.log(`\nrendered ${out}\nrender time ${((t1 - t0) / 1000).toFixed(0)} s (total ${((Date.now() - t0) / 1000).toFixed(0)} s)\n${loud}`);

@@ -5,6 +5,8 @@ import {C} from './theme';
 
 /** default when a spec has no "theme" (each repo's copy of the engine sets its own) */
 export const DEFAULT_THEME = 'behindthebrand';
+/** default reel mode when a spec sets no "mode" and its first scene does not imply one: MAGAZINE (mg-* scenes) */
+export const DEFAULT_MODE: 'magazine' | 'graphics' | 'lineart' = 'magazine';
 
 export type FontFile = {family: string; url: string; weight?: string; range?: string};
 export type Theme = {
