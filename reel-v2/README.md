@@ -5,6 +5,44 @@
 > go to Newsdaily/reel-v2 first and be copied over.
 > Setup: `cd reel-v2 && npm ci && npx remotion browser ensure`; render: `node scripts/render.mjs specs/<id>.json OUT.mp4 --cover C.jpg --sheet S.jpg`.
 
+# CARTOON mode: characters act out the story
+
+`"mode": "cartoon"`. Real characters with faces, poses, props, sets and their own voices; words are only captions plus one
+short card at a time. Code: `src/cartoon/` (`rig.tsx` characters, poses, faces; `props.tsx`; `sets.tsx`; `CartoonReel.tsx`
+director). Reference: `specs/netflix-cartoon.json` -> `preview/cartoon-netflix/reel.mp4`.
+
+```bash
+node scripts/voice-cast.mjs <id> script.txt --tempo 1.15   # prints the index of every word (w0, w1, ...) for the spec
+node scripts/stills.mjs specs/<id>.json /tmp/s.jpg 10,130,250,400,550,700,850,1000 --scale 0.4
+node scripts/render.mjs specs/<id>.json OUT.mp4 --cover C.jpg --sheet S.jpg
+```
+**Script**: one line per speaker, `N: ...` = narrator (Jon), `MAX:` / `MIA:` / `BOSS:` = characters (`cast` in
+`config/voice.json`; tags like `[shocked]` allowed), `(beat)` = 0.4 s pause. Give characters 2-4 short, funny reactions. A
+character must never speak for the real company or a real person: company facts belong to the narrator.
+The spec also needs `"lines": "<id>/lines.json"` and `"env": "<id>/env.json"` (lip-sync is automatic from these).
+
+**Cast** (keep them the same in every reel): `max` = everyday customer, green hoodie; `mia` = his sharp friend, yellow
+sweater; `boss` = the company, red suit, `"badge": "BRAND NAME"`; `penny` + `omar` = investors / analysts; `bro`, `roomie`,
+`nana`; `extra1`, `extra2`, ... = random passers-by. Never draw a real person or a company logo.
+
+**Scene**: `{"type": "ct", "start": "w13-0.08", "set": ..., "cam": [...], "actors": [...], "props": [...], "title": {...}}`
+- `set`: livingroom, office, street, shop, factory, night, studio, rays (green, win), red (shock). Transition `slide` (default), `punch`, `cut`.
+- `cam`: `[{at, x, y, z, dur}]`; centre is 540,960; no `dur` = fast zoom-punch.
+- actor: `who, x, y` (feet, default 1330), `s` (1.0-1.3 full body, 1.7 close-up), `flip, turn` (-1..1), `look [x,y]`, `sit: 1`, `pose, face, hold {kind, hand l|r|both}`, `dance`, and
+  `keys: [{at, pose, face, look, turn, x+dur (walks), hop, hold}]`. Everything tweens by itself.
+- poses: idle wave toast shrug armsUp open hips point pointUp think facepalm shock bite hold eat sign unroll give behind crossed sad
+- faces: neutral happy joy smirk sly shock worried sad annoyed angry bored curious
+- props: sofa tv (state play|lock|ad) popcorn popcornBurst phone bill placard coin coinRain hearts (state break) confetti table desk laptop chart (state up|down) tweet bubble crown doors plant lamp box product coffee moneybag exclaim building window (holds an `actor`); `at, out, enter pop|drop|rise|none, z` (actors are z 10)
+- `title {text, at, out}` OR `counter {value, prefix, suffix, decimals, label, at}`: one at a time, 1-5 words. `source` = small line. `shake`, `flash`, `sfx`.
+- times: number = seconds after the scene start, `"w12-0.1"` = word time.
+
+**Rules**: frame 0 already shows characters doing something odd + the hook card. Each sentence is ACTED (someone does,
+gets, loses or reacts to something), never just written. 9-12 scenes in 30-38 s, someone changes pose or face at least once a
+second. At least 2 jokes and one shocked close-up. Keep faces free: no prop, card or title over a face; heads below y 540 when a
+title or counter is up; feet at or above y 1350 (captions sit at y 1430). Always look at the stills before rendering.
+
+---
+
 # MAGAZINE mode - default for Behind The Brand
 
 Bold, full-screen, fast "business-magazine" motion reels. **This is the default** (`DEFAULT_MODE = 'magazine'` in

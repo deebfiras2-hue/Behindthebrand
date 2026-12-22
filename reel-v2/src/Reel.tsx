@@ -12,13 +12,15 @@ import {TopBar} from './components/TopBar';
 import {KineticTitle} from './scenes/KineticTitle';
 import {clamp, smooth} from './lib/anim';
 import {MagReel} from './magazine/MagReel';
+import {CartoonReel} from './cartoon/CartoonReel';
 import {DEFAULT_MODE} from './themes';
 
 /** spec.mode, else inferred from the first scene (la-* = lineart, mg-* = magazine, legacy GRAPHICS types = graphics), else DEFAULT_MODE */
-export const resolveMode = (p: ReelSpec): 'graphics' | 'lineart' | 'magazine' => {
+export const resolveMode = (p: ReelSpec): 'graphics' | 'lineart' | 'magazine' | 'cartoon' => {
   if (p.mode) return p.mode;
   const t = p.scenes[0]?.type ?? '';
   if (t.startsWith('la-')) return 'lineart';
+  if (t === 'ct') return 'cartoon';
   if (t.startsWith('mg-')) return 'magazine';
   if (t && SCENES[t]) return 'graphics';
   return DEFAULT_MODE;
@@ -88,7 +90,10 @@ export const musicVolume = (t: number, words: Word[], m: NonNullable<ReelSpec['m
   return clamp(v * fadeIn * fadeOut, 0, 1);
 };
 
-export const Reel: React.FC<ResolvedProps> = (p) => (resolveMode(p) === 'magazine' ? <MagReel {...p} /> : <ClassicReel {...p} />);
+export const Reel: React.FC<ResolvedProps> = (p) => {
+  const mode = resolveMode(p);
+  return mode === 'cartoon' ? <CartoonReel {...p} /> : mode === 'magazine' ? <MagReel {...p} /> : <ClassicReel {...p} />;
+};
 
 const ClassicReel: React.FC<ResolvedProps> = (p) => {
   const frame = useCurrentFrame();

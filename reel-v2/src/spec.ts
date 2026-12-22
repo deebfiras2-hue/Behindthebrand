@@ -30,7 +30,10 @@ export type ReelSpec = {
   /** "magazine" (DEFAULT for Behind The Brand: mg-* scenes, full-bleed cream/ink, big word captions, progress bar),
    *  "graphics" (photo/news scenes + top bar + word captions) or "lineart" (la-* scenes + typed narration).
    *  Default: inferred from the first scene type (mg-* / la-* / legacy), else DEFAULT_MODE in src/themes.ts. */
-  mode?: 'graphics' | 'lineart' | 'magazine';
+  mode?: 'graphics' | 'lineart' | 'magazine' | 'cartoon';
+  /** CARTOON: who speaks when + 30 fps loudness for lip-sync (files written by scripts/voice-cast.mjs) */
+  lines?: {who: string; s: number; e: number; w0: number; w1: number}[] | string;
+  env?: number[] | string;
   /** MAGAZINE: last-second sign-off (wordmark + handle over the final scene); false = none */
   end?: {dur?: number; handle?: string} | false;
   /** LINEART narration: typed word by word, one sentence at a time (pos "bottom" = lower-left, "top" = top-left) */
