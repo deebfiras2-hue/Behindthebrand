@@ -5,7 +5,7 @@
 > go to Newsdaily/reel-v2 first and be copied over.
 > Setup: `cd reel-v2 && npm ci && npx remotion browser ensure`; render: `node scripts/render.mjs specs/<id>.json OUT.mp4 --cover C.jpg --sheet S.jpg`.
 
-# CARTOON mode: characters act out the story
+# CARTOON mode: characters act out the story - DEFAULT for daily reels since 2026-12-23 (owner decision)
 
 `"mode": "cartoon"`. Real characters with faces, poses, props, sets and their own voices; words are only captions plus one
 short card at a time. Code: `src/cartoon/` (`rig.tsx` characters, poses, faces; `props.tsx`; `sets.tsx`; `CartoonReel.tsx`
@@ -51,9 +51,9 @@ title or counter is up; feet at or above y 1350 (captions sit at y 1430). Always
 
 ---
 
-# MAGAZINE mode - default for Behind The Brand
+# MAGAZINE mode - fallback only, if a CARTOON render fails
 
-Bold, full-screen, fast "business-magazine" motion reels. **This is the default** (`DEFAULT_MODE = 'magazine'` in
+Bold, full-screen, fast "business-magazine" motion reels. **Used only as fallback since 2026-12-23** (still the engine default: `DEFAULT_MODE = 'magazine'` in
 `src/themes.ts`; a spec without `"mode"` whose first scene is `mg-*` or unknown renders as MAGAZINE). LINEART and
 GRAPHICS still work (`"mode": "lineart"` / `"graphics"`, or an `la-*` / legacy first scene) but are no longer used for
 daily reels. Code: `src/magazine/` (`brand.tsx` palette/fonts/logo/wordmark/rich text, `scenes.tsx` scene types,
