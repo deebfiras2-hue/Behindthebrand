@@ -1,0 +1,160 @@
+{
+ "id": "netflix-cartoon-v2", "theme": "behindthebrand", "mode": "cartoon",
+ "voice": {"src": "netflix-cartoon-v2/voice.mp3", "words": "netflix-cartoon-v2/words.json"},
+ "lines": "netflix-cartoon-v2/lines.json", "env": "netflix-cartoon-v2/env.json",
+ "music": {"src": "music/curious-2.mp3", "speechDb": -19, "gapDb": -15, "tailDb": -13, "mute": [["w9-0.05", "w15-0.1"], ["w30-0.15", "w36-0.05"], ["w52-0.1", "w54-0.1"], ["w96-0.15", "w99+0.5"]]},
+ "duration": 41.4, "cover": {"frame": 20}, "end": {"dur": 1.75},
+ "captions": {"replace": [
+  {"from": 14, "to": 14, "text": "Surprise!"}, {"from": 39, "to": 40, "text": "2023"}, {"from": 47, "to": 48, "text": "$8"}, {"from": 52, "to": 53, "text": "$8?!"}, {"from": 63, "to": 64, "text": "15 million"}
+ ]},
+ "scenes": [
+  {"type": "ct", "start": 0, "set": "livingroom",
+   "cam": [{"at": 0, "x": 540, "y": 960, "z": 1}, {"at": "w8-0.08", "x": 330, "y": 960, "z": 1.5}, {"at": "w9-0.05", "x": 540, "y": 930, "z": 1.12}, {"at": "w13-0.1", "x": 540, "y": 1000, "z": 1.12}],
+   "props": [
+    {"kind": "tweet", "x": 540, "y": 380, "text": "Love is sharing\na password.", "sub": "Netflix, 2017", "z": 30, "keys": [{"at": "w8-0.15", "y": -500, "dur": 0.2}]},
+    {"kind": "hearts", "x": 540, "y": 1180, "z": 3, "n": 14, "w": 960, "h": 560, "out": "w13"},
+    {"kind": "hearts", "x": 540, "y": 1000, "z": 4, "n": 14, "w": 960, "h": 560, "state": "break", "at": "w13", "enter": "none"},
+    {"kind": "bill", "x": 540, "y": 950, "text": "NETFLIX", "sub": "$7.99", "w": 330, "h": 390, "z": 32, "at": "w13", "enter": "none"},
+    {"kind": "confetti", "x": 540, "y": 1000, "z": 4, "n": 70, "at": "w14", "enter": "none"},
+    {"kind": "cat", "x": 262, "y": 1405, "s": 1.0, "z": 40, "state": "sit", "keys": [{"at": "w8", "state": "judge"}, {"at": "w9", "state": "right"}, {"at": "w14", "state": "shock"}]}
+   ],
+   "actors": [
+    {"who": "max", "x": 225, "s": 1.18, "pose": "toast", "face": "joy", "turn": 0.35, "hold": {"kind": "phone", "hand": "r", "y": -30}, "z": 12, "keys": [
+      {"at": "w8-0.12", "pose": "aww", "face": "joy", "turn": 0, "hold": null}, {"at": "w9", "face": "curious", "pose": "idle", "look": [1, 0], "turn": 0.35}, {"at": "w14", "face": "shock", "pose": "shock", "hop": 90}]},
+    {"who": "boss", "x": 545, "s": 1.28, "badge": "NETFLIX", "pose": "open", "face": "happy", "keys": [
+      {"at": 0.7, "pose": "armsUp", "hop": 40}, {"at": 1.7, "pose": "open"}, {"at": "w9-0.02", "face": "sly", "pose": "behind", "look": [-0.8, 0]}, {"at": "w11", "look": [0.8, 0]}, {"at": "w13-0.05", "pose": "unroll", "face": "sly", "look": [0, 0]}, {"at": "w14", "face": "joy", "hop": 50}]},
+    {"who": "mia", "x": 868, "s": 1.18, "pose": "wave", "face": "happy", "turn": -0.35, "z": 12, "keys": [
+      {"at": "w9", "face": "curious", "pose": "idle", "look": [-1, 0]}, {"at": "w14+0.08", "face": "shock", "pose": "shock", "hop": 70, "turn": -0.4}]}
+   ],
+   "shake": "w13+0.12",
+   "sfx": [{"src": "sfx/hearts-chime.mp3", "at": "w8-0.1", "volume": 0.45}, {"src": "sfx/record-scratch.mp3", "at": "w9-0.12", "volume": 0.55}, {"src": "sfx/cat-hiss.mp3", "at": "w14+0.8", "volume": 0.3}]},
+
+  {"type": "ct", "start": "w15-0.06", "set": "night", "transition": "iris",
+   "cam": [{"at": 0, "x": 540, "y": 960, "z": 1.0}, {"at": "w25-0.05", "x": 790, "y": 1130, "z": 1.7}],
+   "props": [
+    {"kind": "building", "x": 540, "y": 1500, "z": 1},
+    {"kind": "window", "x": 290, "y": 860, "w": 380, "h": 390, "text": "MIA", "at": "w17-0.1", "enter": "none", "actor": {"who": "mia", "x": 0, "y": 130, "s": 0.95, "pose": "eat", "face": "happy", "turn": 0.2, "hold": {"kind": "popcorn", "hand": "l", "s": 0.9, "x": 34, "y": 10}}},
+    {"kind": "window", "x": 790, "y": 860, "w": 380, "h": 390, "text": "BROTHER", "color": "#BFE0D2", "at": "w21", "enter": "none", "actor": {"who": "bro", "x": 0, "y": 130, "s": 0.95, "pose": "armsUp", "face": "joy", "dance": true}},
+    {"kind": "window", "x": 290, "y": 1350, "w": 380, "h": 390, "text": "ROOMIE", "color": "#D9C8EE", "at": "w23", "enter": "none", "actor": {"who": "roomie", "x": 0, "y": 135, "s": 0.95, "pose": "think", "face": "smirk", "keys": [{"at": 0.5, "pose": "toast", "face": "happy"}]}},
+    {"kind": "window", "x": 790, "y": 1350, "w": 380, "h": 390, "text": "THE EX", "color": "#F5D26B", "at": "w25", "enter": "none", "actor": {"who": "max", "x": 0, "y": 130, "s": 0.95, "pose": "eat", "face": "smirk", "look": [-0.8, 0], "hold": {"kind": "popcorn", "hand": "l", "s": 0.9, "x": 34, "y": 10}, "keys": [{"at": 0.3, "look": [0.8, 0]}, {"at": 0.55, "face": "sly", "look": [0, 0]}]}},
+    {"kind": "cat", "x": 560, "y": 1334, "s": 0.55, "z": 20, "state": "left", "keys": [{"at": "w25", "state": "right"}]}
+   ],
+   "title": {"text": "1 account. {4 homes.}", "at": "w17", "out": "w25-0.1", "y": 196, "size": 92},
+   "sfx": [{"src": "sfx/munch.mp3", "at": "w25+0.15", "volume": 0.35}]},
+
+  {"type": "ct", "start": "w28-0.08", "set": "livingroom", "transition": "punch", "front": false,
+   "cam": [{"at": 0, "x": 560, "y": 980, "z": 1.2}],
+   "props": [{"kind": "sofa", "x": 560, "y": 1330, "w": 780}, {"kind": "cat", "x": 820, "y": 1190, "s": 0.95, "z": 9, "state": "left", "keys": [{"at": 0.6, "state": "judge"}]}],
+   "actors": [{"who": "max", "x": 520, "y": 1325, "s": 1.32, "sit": 1, "pose": "hold", "face": "happy", "hold": {"kind": "popcorn", "hand": "l", "x": 40}, "keys": [{"at": 0.05, "pose": "toast", "face": "happy", "look": [0.4, -0.3]}, {"at": 0.75, "face": "joy", "look": [0, 0]}]}]},
+
+  {"type": "ct", "start": "w30-0.12", "set": "studio", "transition": "cut",
+   "cam": [{"at": 0, "x": 540, "y": 1000, "z": 1.25}, {"at": 0.1, "x": 540, "y": 860, "z": 1.7, "dur": 1.9}],
+   "props": [{"kind": "sofa", "x": 540, "y": 1330, "w": 700, "color": "#7A3E5C"}],
+   "actors": [{"who": "mia", "x": 540, "y": 1325, "s": 1.3, "sit": 1, "pose": "crossed", "face": "bored", "keys": [{"at": "w35+0.35", "face": "annoyed", "look": [0.8, 0]}, {"at": "w35+0.75", "look": [0, 0]}]}],
+   "sfx": [{"src": "sfx/crickets.mp3", "at": "w35+0.1", "volume": 0.4}]},
+
+  {"type": "ct", "start": "w36-0.08", "set": "livingroom",
+   "cam": [{"at": 0, "x": 540, "y": 960, "z": 1.0}, {"at": "w47-0.1", "x": 610, "y": 960, "z": 1.12}, {"at": "w51-0.03", "x": 690, "y": 850, "z": 1.42}],
+   "title": {"text": "May {2023} · U.S.", "at": "w38", "out": "w45", "size": 120},
+   "props": [
+    {"kind": "sofa", "x": 330, "y": 1330, "w": 600, "s": 0.95},
+    {"kind": "tv", "x": 880, "y": 1190, "w": 330, "z": 4, "state": "play", "keys": [{"at": "w41", "state": "lock"}]},
+    {"kind": "cat", "x": 560, "y": 1270, "s": 0.72, "z": 13, "state": "sleep", "keys": [{"at": "w41+0.08", "state": "shock"}, {"at": "w43", "state": "right"}, {"at": "w51+0.1", "state": "judge"}]}
+   ],
+   "actors": [
+    {"who": "max", "x": 300, "y": 1325, "s": 1.12, "sit": 1, "pose": "eat", "face": "happy", "turn": 0.45, "look": [0.7, 0], "hold": {"kind": "popcorn", "hand": "l", "x": 40}, "keys": [
+      {"at": "w41+0.12", "face": "shock", "pose": "hold"}, {"at": "w43", "face": "worried"}, {"at": "w47", "look": [0.8, -0.5]}, {"at": "w51", "face": "shock"}]},
+    {"who": "boss", "x": 1300, "y": 1350, "s": 1.3, "flip": true, "badge": "NETFLIX", "pose": "behind", "face": "sly", "turn": 0.5, "look": [0.7, 0], "z": 14, "keys": [
+      {"at": "w42+0.05", "x": 815, "dur": 1.25}, {"at": "w46", "pose": "hips", "turn": 0.3},
+      {"at": "w47-0.05", "pose": "sign", "face": "happy", "turn": 0, "look": [0, 0], "hop": 50, "hold": {"kind": "placard", "hand": "r", "y": -90, "text": "$7.99", "sub": "a month", "w": 330, "h": 210}},
+      {"at": "w51-0.03", "face": "sly", "hop": 30, "hold": {"kind": "placard", "hand": "r", "y": -90, "text": "$7.99", "sub": "a month EXTRA", "color": "#C9302C", "w": 330, "h": 210}}]}
+   ],
+   "sfx": [{"src": "sfx/lock-clunk.mp3", "at": "w41", "volume": 0.7}, {"src": "sfx/boing.mp3", "at": "w47-0.05", "volume": 0.35}, {"src": "sfx/cash-register.mp3", "at": "w51-0.03", "volume": 0.5}]},
+
+  {"type": "ct", "start": "w52-0.12", "set": "red", "transition": "punch",
+   "cam": [{"at": 0, "x": 540, "y": 900, "z": 1.15}, {"at": "w53", "x": 540, "y": 880, "z": 1.5}],
+   "props": [{"kind": "popcornBurst", "x": 540, "y": 1050, "at": 0.05, "enter": "none", "z": 20, "n": 44}, {"kind": "cat", "x": 860, "y": 1230, "s": 0.9, "z": 9, "state": "shock", "keys": [{"at": 1.0, "state": "judge"}]}],
+   "actors": [{"who": "max", "x": 500, "y": 1560, "s": 1.75, "pose": "hold", "face": "worried", "keys": [{"at": 0.03, "pose": "shock", "face": "shock", "hop": 80}, {"at": 0.95, "pose": "facepalm", "face": "sad"}]}],
+   "shake": 0.05, "sfx": [{"src": "sfx/boing.mp3", "at": 0.02, "volume": 0.4}]},
+
+  {"type": "ct", "start": "w54-0.08", "set": "office",
+   "cam": [{"at": 0, "x": 540, "y": 960, "z": 1.02}, {"at": "w58", "x": 540, "y": 1010, "z": 1.12}],
+   "props": [{"kind": "chart", "x": 540, "y": 570, "w": 640, "h": 330, "state": "crash", "at": "w56-0.25", "enter": "none", "z": 3, "text": "WILL THEY QUIT?"}, {"kind": "desk", "x": 540, "y": 1370, "w": 1000, "z": 15}, {"kind": "cat", "x": 540, "y": 1146, "s": 0.85, "z": 16, "state": "judge", "keys": [{"at": "w57+0.1", "state": "right"}, {"at": "w58+0.1", "state": "shock"}]}],
+   "actors": [
+    {"who": "penny", "x": 250, "s": 1.2, "y": 1310, "pose": "bite", "face": "worried", "turn": 0.3, "look": [0.6, -0.5], "keys": [{"at": "w57+0.1", "pose": "shock", "face": "shock", "hop": 50}]},
+    {"who": "omar", "x": 830, "s": 1.22, "y": 1310, "pose": "think", "face": "worried", "turn": -0.3, "look": [-0.6, -0.5], "keys": [{"at": "w57+0.2", "pose": "facepalm", "face": "sad"}]}
+   ],
+   "shake": "w58", "sfx": [{"src": "sfx/crash.mp3", "at": "w58-0.12", "volume": 0.5}]},
+
+  {"type": "ct", "start": "w59-0.08", "set": "street",
+   "cam": [{"at": 0, "x": 540, "y": 960, "z": 1.35}, {"at": "w60", "x": 540, "y": 960, "z": 1.0, "dur": 0.45}],
+   "counter": {"value": 14.7, "decimals": 1, "prefix": "+", "suffix": "M", "at": "w61", "dur": 1.5, "label": "new subscribers"},
+   "source": "Apr-Sep 2023. Source: Netflix Q2 + Q3 shareholder letters",
+   "props": [
+    {"kind": "doors", "x": 540, "y": 1110, "w": 480, "s": 0.66, "text": "NETFLIX", "z": 2},
+    {"kind": "coinRain", "x": 540, "y": -80, "at": "w63", "enter": "none", "z": 9, "n": 60, "w": 1080},
+    {"kind": "moneybag", "x": 540, "y": 1400, "at": "w65", "enter": "drop", "z": 20, "s": 1.05},
+    {"kind": "cat", "x": 540, "y": 1262, "at": "w65+0.35", "enter": "drop", "z": 21, "s": 0.75, "state": "cool"}
+   ],
+   "actors": [
+    {"who": "boss", "x": 540, "y": 1290, "s": 1.02, "badge": "NETFLIX", "pose": "behind", "face": "curious", "z": 8, "dance": false, "keys": [{"at": 0.3, "look": [-1, 0]}, {"at": 0.6, "look": [1, 0]}, {"at": "w61", "pose": "armsUp", "face": "joy", "look": [0, 0], "hop": 60}, {"at": "w65", "hop": 40}, {"at": "w66", "hop": 40}, {"at": "w68", "hop": 40}]},
+    {"who": "extra1", "x": -260, "y": 1230, "s": 0.92, "z": 7, "face": "happy", "turn": 0.5, "keys": [{"at": 0.5, "x": 260, "dur": 1.2}, {"at": 1.8, "pose": "armsUp", "turn": 0, "hop": 50}, {"at": 2.6, "hop": 50}, {"at": 3.3, "hop": 50}]},
+    {"who": "nana", "x": -120, "y": 1360, "s": 1.02, "z": 14, "face": "joy", "turn": 0.5, "keys": [{"at": 0.4, "x": 150, "dur": 0.8}, {"at": 1.3, "pose": "armsUp", "turn": 0.2, "hop": 80}, {"at": 2.2, "hop": 80}, {"at": 3.1, "hop": 80}]},
+    {"who": "extra4", "x": 1340, "y": 1230, "s": 0.92, "z": 7, "face": "happy", "turn": -0.5, "keys": [{"at": 0.5, "x": 820, "dur": 1.2}, {"at": 1.9, "pose": "armsUp", "turn": 0, "hop": 50}, {"at": 2.8, "hop": 50}]},
+    {"who": "roomie", "x": 1220, "y": 1360, "s": 1.02, "z": 14, "face": "happy", "turn": -0.5, "keys": [{"at": 0.4, "x": 930, "dur": 0.9}, {"at": 1.5, "pose": "toast", "turn": -0.2, "hop": 40}, {"at": 2.5, "pose": "armsUp", "face": "joy", "hop": 60}]},
+    {"who": "extra9", "x": -420, "y": 1180, "s": 0.8, "z": 6, "face": "joy", "turn": 0.5, "keys": [{"at": 0.8, "x": 60, "dur": 1.3}, {"at": 2.2, "pose": "armsUp", "hop": 40}]},
+    {"who": "extra12", "x": 1500, "y": 1180, "s": 0.8, "z": 6, "face": "joy", "turn": -0.5, "keys": [{"at": 0.8, "x": 1015, "dur": 1.3}, {"at": 2.2, "pose": "armsUp", "hop": 40}]}
+   ],
+   "sfx": [{"src": "sfx/crowd-cheer.mp3", "at": "w61", "volume": 0.35}]},
+
+  {"type": "ct", "start": "w69-0.08", "set": "livingroom",
+   "cam": [{"at": 0, "x": 540, "y": 980, "z": 1.04}, {"at": "w74-0.08", "x": 640, "y": 860, "z": 1.3}],
+   "title": {"text": "Cheaper {ad plans}", "at": "w70-0.1", "out": "w74-0.15", "size": 100},
+   "props": [
+    {"kind": "sofa", "x": 250, "y": 1350, "w": 560, "s": 0.95, "color": "#4C8FBF", "z": 6},
+    {"kind": "table", "x": 730, "y": 1240, "w": 600, "z": 3},
+    {"kind": "window", "frame": "tv", "x": 730, "y": 980, "w": 540, "h": 370, "z": 4, "color": "#F5B82E", "at": 0.02, "enter": "none", "actor": {"who": "boss", "x": 0, "y": 270, "s": 0.95, "badge": "AD", "pose": "behind", "face": "sly", "keys": [{"at": 0.1, "y": 700}, {"at": 1.5, "y": 215, "pose": "open", "face": "joy"}, {"at": 2.5, "pose": "pointUp", "hop": 40}]}},
+    {"kind": "cat", "x": 530, "y": 1385, "s": 0.8, "z": 14, "state": "right", "keys": [{"at": "w75", "state": "judge"}]}
+   ],
+   "actors": [{"who": "bro", "x": 240, "y": 1345, "s": 1.08, "sit": 1, "pose": "hold", "face": "happy", "turn": 0.45, "look": [0.8, -0.2], "keys": [{"at": "w74", "face": "shock", "hop": 30}, {"at": "w76", "face": "annoyed", "look": [0.8, -0.2]}, {"at": "w77", "pose": "facepalm"}]}],
+   "sfx": [{"src": "sfx/gameshow.mp3", "at": "w74-0.1", "volume": 0.3}]},
+
+  {"type": "ct", "start": "w78-0.1", "set": "livingroom",
+   "cam": [{"at": 0, "x": 520, "y": 960, "z": 1.12}, {"at": "w79", "x": 540, "y": 960, "z": 1.06}],
+   "props": [
+    {"kind": "coin", "x": 535, "y": 1010, "w": 140, "state": "still", "at": "w78+0.5", "z": 9, "keys": [
+      {"at": "w79", "x": 500, "dur": 0.16}, {"at": "w80", "x": 575, "dur": 0.16}, {"at": "w80+0.2", "x": 495, "dur": 0.16}, {"at": "w81+0.05", "x": 570, "dur": 0.14}, {"at": "w82-0.05", "x": 690, "y": 985, "dur": 0.1}]},
+    {"kind": "cat", "x": 540, "y": 1398, "s": 0.85, "z": 20, "state": "sit", "keys": [{"at": "w79", "state": "left"}, {"at": "w80", "state": "right"}, {"at": "w80+0.2", "state": "left"}, {"at": "w81", "state": "right"}, {"at": "w82+0.1", "state": "judge"}]}
+   ],
+   "actors": [
+    {"who": "max", "x": 285, "s": 1.24, "pose": "crossed", "face": "annoyed", "look": [0.5, 0.2], "keys": [{"at": "w78+0.42", "pose": "tug", "face": "angry", "look": [0.7, 0.2]},
+      {"at": "w79", "x": 252, "dur": 0.16}, {"at": "w80", "x": 325, "dur": 0.16}, {"at": "w80+0.2", "x": 248, "dur": 0.16}, {"at": "w81+0.05", "x": 320, "dur": 0.14}, {"at": "w82", "x": 270, "pose": "sad", "face": "sad"}]},
+    {"who": "boss", "x": 805, "s": 1.24, "badge": "NETFLIX", "flip": true, "pose": "hips", "face": "sly", "turn": 0.4, "look": [0.7, 0], "keys": [{"at": "w78+0.42", "pose": "tug", "face": "happy"},
+      {"at": "w79", "x": 772, "dur": 0.16}, {"at": "w80", "x": 845, "dur": 0.16}, {"at": "w80+0.2", "x": 768, "dur": 0.16}, {"at": "w81+0.05", "x": 842, "dur": 0.14}, {"at": "w82-0.02", "x": 850, "pose": "give", "face": "joy", "hop": 60}]}
+   ],
+   "sfx": [{"src": "sfx/stretch.mp3", "at": "w78+0.55", "volume": 0.45}, {"src": "sfx/coin-ding.mp3", "at": "w82-0.03", "volume": 0.6}]},
+
+  {"type": "ct", "start": "w83-0.08", "set": "rays", "transition": "iris",
+   "cam": [{"at": 0, "x": 540, "y": 960, "z": 1.0}],
+   "title": {"text": "Free riders can\nbecome [customers.]", "at": "w85-0.05", "size": 108},
+   "props": [
+    {"kind": "confetti", "x": 540, "y": 900, "at": "w89", "enter": "none", "z": 4, "n": 90},
+    {"kind": "crown", "x": 310, "y": 658, "at": "w89-0.12", "enter": "drop", "z": 20, "s": 1.15},
+    {"kind": "cat", "x": 545, "y": 1395, "s": 0.8, "z": 20, "state": "judge", "keys": [{"at": "w89", "state": "happy"}]}
+   ],
+   "actors": [
+    {"who": "max", "x": 310, "y": 1350, "s": 1.24, "pose": "hips", "face": "bored", "keys": [{"at": "w85", "face": "curious", "look": [0, -0.6]}, {"at": "w89", "face": "joy", "pose": "hips"}]},
+    {"who": "boss", "x": 780, "y": 1350, "s": 1.24, "badge": "NETFLIX", "pose": "idle", "face": "happy", "turn": -0.3, "keys": [{"at": "w84", "pose": "pointUp"}, {"at": "w89", "pose": "armsUp", "face": "joy", "hop": 50}]}
+   ]},
+
+  {"type": "ct", "start": "w90-0.1", "set": "livingroom", "transition": "punch",
+   "cam": [{"at": 0, "x": 540, "y": 1000, "z": 1.0}, {"at": "w91-0.1", "x": 500, "y": 1010, "z": 1.1}, {"at": "w96-0.1", "x": 600, "y": 1000, "z": 1.05}],
+   "props": [{"kind": "cat", "x": 170, "y": 1400, "s": 1.0, "z": 20, "state": "sit", "keys": [{"at": "w92", "state": "right"}, {"at": "w96", "state": "judge"}]}],
+   "actors": [
+    {"who": "mia", "x": 470, "y": 1440, "s": 1.38, "pose": "hips", "face": "smirk", "z": 14, "keys": [{"at": "w91-0.08", "pose": "shrug", "face": "curious"}, {"at": "w96-0.05", "pose": "crossed", "face": "smirk", "turn": 0.4, "look": [0.9, 0]}, {"at": "w99+0.3", "face": "bored", "look": [0, 0], "turn": 0}]},
+    {"who": "max", "x": 850, "y": 1290, "s": 1.05, "pose": "behind", "face": "curious", "look": [0.8, -0.6], "turn": 0.3, "z": 9, "keys": [{"at": "w91", "face": "worried", "look": [-0.9, 0]}, {"at": "w93", "x": 1290, "dur": 0.55, "turn": 0.7}]},
+    {"who": "max", "at": "w95+0.1", "x": 1400, "y": 1430, "s": 1.3, "pose": "whisper", "face": "sly", "z": 16, "keys": [{"at": "w96-0.14", "x": 960, "rot": -13}, {"at": "w97", "look": [-0.8, 0]}, {"at": "w99", "look": [0, 0], "face": "worried"}]}
+   ],
+   "sfx": [{"src": "sfx/zip-away.mp3", "at": "w93", "volume": 0.4}, {"src": "sfx/cat-meow.mp3", "at": "w99+0.55", "volume": 0.6}]}
+ ]
+}

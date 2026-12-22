@@ -19,6 +19,7 @@ export const PROPS: Record<string, React.FC<PropArgs>> = {
     <g {...S} fill={color}>
       <rect x={-w / 2 + 40} y={-330} width={w - 80} height={250} rx={46} /><path d={`M0 -318 V-140`} fill="none" strokeWidth={5} opacity={0.4} />
       <rect x={-w / 2 + 60} y={-150} width={w - 120} height={100} rx={26} fill="#D96F4E" /><path d="M0 -146 V-56" fill="none" strokeWidth={5} />
+      <g transform={`translate(${w * 0.29} -196) rotate(12)`}><rect x={-62} y={-62} width={124} height={124} rx={26} fill="#F5B82E" /><path d="M-34 -10 H34 M-34 14 H34" stroke="#fff" strokeWidth={9} /></g>
       <rect x={-w / 2} y={-226} width={104} height={196} rx={44} /><rect x={w / 2 - 104} y={-226} width={104} height={196} rx={44} />
       <path d={`M${-w / 2 + 40} -30 v26 M${w / 2 - 40} -30 v26`} strokeWidth={18} />
     </g>
@@ -70,7 +71,7 @@ export const PROPS: Record<string, React.FC<PropArgs>> = {
   placard: ({text = '', sub, color = '#fff', w = 330, h = 200}) => (
     <g><rect x={-9} y={-20} width={18} height={150} rx={6} fill="#B98552" {...S} strokeWidth={6} /><g transform={`translate(0 ${-h})`}><rect x={-w / 2} y={0} width={w} height={h} rx={16} fill={color} {...S} /><Txt y={sub ? h * 0.56 : h * 0.64} size={h * 0.5} font={SERIF} max={w - 44} fill={color === '#fff' ? '#C9302C' : '#fff'}>{text}</Txt>{sub && <Txt y={h * 0.83} size={h * 0.21} max={w - 40} fill={color === '#fff' ? INK : '#fff'}>{sub}</Txt>}</g></g>
   ),
-  coin: ({t, w = 90}) => <g transform={`translate(0 ${-w / 2}) scale(${Math.cos(t * 5) * 0.35 + 0.65} 1)`}><Dollar r={w / 2} /></g>,
+  coin: ({t, w = 90, state}) => <g transform={`translate(0 ${-w / 2}) scale(${state === 'still' ? 1 : Math.cos(t * 5) * 0.35 + 0.65} 1)`}><Dollar r={w / 2} /></g>,
   coinRain: ({a, n = 34, w = 1000}) => <g>{Array.from({length: n}, (_, i) => { const d = rand(i + 5) * 2.6, k = a - d; if (k < 0) return null; const y = k * (760 + rand(i) * 320); return y > 1750 ? null : <g key={i} transform={`translate(${(rand(i + 40) - 0.5) * w} ${y}) rotate(${k * 200 * (rand(i) - 0.5)}) scale(${0.35 + 0.65 * Math.abs(Math.cos(k * 6 + i))} 1)`}><Dollar r={26 + rand(i + 8) * 16} /></g>; })}</g>,
   hearts: ({a, n = 12, w = 760, h = 640, state}) => <g>{Array.from({length: n}, (_, i) => {
     const T = 2.2, k = ((a + rand(i + 2) * T) % T) / T, x = (rand(i + 11) - 0.5) * w + Math.sin(k * 6 + i) * 24, broken = state === 'break';
@@ -79,16 +80,18 @@ export const PROPS: Record<string, React.FC<PropArgs>> = {
   })}</g>,
   confetti: ({a, n = 60, w = 1080}) => <g>{Array.from({length: n}, (_, i) => { const vx = (rand(i + 1) - 0.5) * w * 1.3, y = -(500 + rand(i + 7) * 900) * a + 900 * a * a; return y > 900 ? null : <rect key={i} x={-11} y={-7} width={22} height={14} rx={3} fill={['#0E9F6E', '#F5B82E', '#C9302C', '#4C8FBF', '#F3EEE4'][i % 5]} transform={`translate(${vx * Math.min(1, a * 1.3)} ${y}) rotate(${a * 500 * (rand(i) - 0.5)}) scale(1 ${Math.cos(a * 9 + i)})`} />; })}</g>,
   // apartment block behind up to 4 "window" props (x 290 / 790, y 760 / 1270)
-  building: ({color = '#7A4E48'}) => <g {...S}><rect x={-530} y={-1130} width={1060} height={2200} fill={color} />{Array.from({length: 34}, (_, i) => <path key={i} d={`M${-500 + rand(i) * 960} ${-1080 + rand(i + 60) * 1500} h46`} stroke="#5E3A36" strokeWidth={9} />)}<rect x={-560} y={-1160} width={1120} height={46} rx={8} fill="#5E3A36" /></g>,
+  building: ({color = '#7A4E48'}) => <g {...S}><rect x={-530} y={-1130} width={1060} height={2200} fill={color} />{Array.from({length: 34}, (_, i) => <path key={i} d={`M${-500 + rand(i) * 960} ${-1080 + rand(i + 60) * 2000} h46`} stroke="#5E3A36" strokeWidth={9} />)}{[[-250, -640], [250, -640], [-250, -150], [250, -150], [-250, 340], [250, 340]].map(([x, y], i) => <g key={i}><rect x={x - 190} y={y - 390} width={380} height={390} fill="#2E3350" strokeWidth={9} /><path d={`M${x} ${y - 390} v390 M${x - 190} ${y - 195} h380`} strokeWidth={7} /><path d={`M${x - 150} ${y - 230} l70 -110 M${x - 110} ${y - 220} l50 -80`} stroke="#4B527A" strokeWidth={12} /><rect x={x - 208} y={y - 6} width={416} height={26} rx={6} fill="#CFC5B4" /></g>)}<rect x={-560} y={-1160} width={1120} height={46} rx={8} fill="#5E3A36" /></g>,
   table: ({w = 420}) => <g {...S} fill="#8B5A3A"><path d={`M${-w / 2 + 40} -150 V0 M${w / 2 - 40} -150 V0`} strokeWidth={20} /><rect x={-w / 2} y={-172} width={w} height={34} rx={10} fill="#A9714A" /></g>,
   desk: ({w = 760}) => <g {...S}><rect x={-w / 2 + 20} y={-200} width={w - 40} height={200} fill="#8B5A3A" /><rect x={-w / 2} y={-228} width={w} height={40} rx={10} fill="#A9714A" /></g>,
   laptop: ({color = '#C9C2B4'}) => <g {...S}><path d="M-88 -126 H88 L98 0 H-98 Z" fill={color} /><circle cy={-62} r={13} fill={INK} stroke="none" /></g>,
-  chart: ({a, state = 'down', w = 440, h = 300, text}) => {
-    const k = clamp(a / 0.9), up = state === 'up', pts = (up ? [0.85, 0.72, 0.76, 0.5, 0.42, 0.1] : [0.15, 0.24, 0.18, 0.5, 0.62, 0.9]).map((y, i) => [-w / 2 + 40 + (i * (w - 80)) / 5, 30 + y * (h - 60)] as const);
+  chart: ({a, state: st = 'down', w = 440, h = 300, text}) => {
+    const crash = st === 'crash', state = crash ? 'down' : st, k = clamp(a / (crash ? 0.6 : 0.9)), up = state === 'up', pts = (up ? [0.85, 0.72, 0.76, 0.5, 0.42, 0.1] : [0.15, 0.24, 0.18, 0.5, 0.62, 0.9]).map((y, i) => [-w / 2 + 40 + (i * (w - 80)) / 5, 30 + y * (h - 60)] as const);
     const L = 1500, c = up ? M.green : '#C9302C', e = pts[5];
     return <g transform={`translate(0 ${-h})`}><rect x={-w / 2} y={0} width={w} height={h} rx={16} fill="#fff" {...S} />{[0.25, 0.5, 0.75].map((g) => <path key={g} d={`M${-w / 2 + 24} ${h * g} H${w / 2 - 24}`} stroke="#E4DED1" strokeWidth={5} />)}
       <path d={'M' + pts.map((p) => p.join(' ')).join(' L')} fill="none" stroke={c} strokeWidth={17} strokeLinejoin="round" strokeLinecap="round" strokeDasharray={L} strokeDashoffset={L * (1 - k * 0.45 - (k >= 1 ? 0.55 : 0))} />
-      {k > 0.95 && <path d={up ? 'M-34 6 L4 -14 L8 30' : 'M-36 4 L4 14 L8 -30'} transform={`translate(${e[0]} ${e[1]})`} fill="none" stroke={c} strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" />}
+      {crash && k >= 1 && <path d={`M${e[0]} ${e[1] - 4} V${e[1] + ease.in(clamp((a - 0.6) / 0.35)) * 1500}`} stroke={c} strokeWidth={17} />}
+      {crash && a > 0.7 && <path d={`M${e[0] - 46} ${h + 2} l16 -26 l14 14 l16 -30 l16 28 l18 -12 l12 26 Z`} fill={INK} />}
+      {!crash && k > 0.95 && <path d={up ? 'M-34 6 L4 -14 L8 30' : 'M-36 4 L4 14 L8 -30'} transform={`translate(${e[0]} ${e[1]})`} fill="none" stroke={c} strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" />}
       {text && <Txt y={h - 24} size={40} max={w - 60}>{text}</Txt>}</g>;
   },
   // tweet / quote card; origin = centre
@@ -97,6 +100,28 @@ export const PROPS: Record<string, React.FC<PropArgs>> = {
       <circle cx={-w / 2 + 64} cy={56} r={25} fill="#C9302C" {...S} strokeWidth={5} /><text x={-w / 2 + 106} y={70} fontFamily={SANS} fontWeight={700} fontSize={42} fill={M.gray}>{sub}</text>
       {ls.map((l, i) => <text key={i} x={0} y={96 + size * 0.95 + i * size * 1.1} textAnchor="middle" fontFamily={SERIF_IT} fontWeight={700} fontSize={size} fill={INK}>{l}</text>)}</g>); },
   bubble: ({text = '', w = 300, color = '#fff'}) => <g><path d={`M${-w / 2} -110 Q${-w / 2} -150 ${-w / 2 + 40} -150 H${w / 2 - 40} Q${w / 2} -150 ${w / 2} -110 V-40 Q${w / 2} 0 ${w / 2 - 40} 0 H20 L-26 44 L-22 0 H${-w / 2 + 40} Q${-w / 2} 0 ${-w / 2} -40 Z`} fill={color} {...S} /><Txt y={-46} size={86} max={w - 50}>{text}</Txt></g>,
+  // the cat: recurring silent commentator. states: sit judge left right shock sleep cool happy
+  cat: ({t, a, state = 'sit'}) => {
+    const F = '#4A4858', D = '#35333F', shock = state === 'shock', sleep = state === 'sleep', br = Math.sin(t * 2.4) * 2, bl = (t + 1.3) % 3.1 < 0.12 && !shock, lx = state === 'left' ? -9 : state === 'right' ? 9 : 0, lid = state === 'judge' ? 0.5 : 0.08, tail = Math.sin(t * (shock ? 30 : 2.6)) * (shock ? 4 : 16);
+    if (sleep) return <g {...S} fill={F}><path d={`M-118 0 C-140 ${-84 - br} -40 ${-128 - br} 30 ${-112 - br} C118 ${-96 - br} 132 0 104 0 Z`} /><path d="M100 -12 C60 22 -50 20 -92 -8" fill="none" stroke={INK} strokeWidth={34} /><path d="M100 -12 C60 22 -50 20 -92 -8" fill="none" stroke={D} strokeWidth={21} /><path d="M-124 -44 L-118 -96 L-86 -76 H-52 L-22 -98 L-16 -44 C-16 -4 -124 -4 -124 -44 Z" /><path d="M-102 -44 q10 9 20 0 M-60 -44 q10 9 20 0" fill="none" strokeWidth={6} /><path d="M-75 -30 h9" strokeWidth={8} stroke="#E88D8D" />{[0, 1, 2].map((i) => { const k = (t * 0.5 + i / 3) % 1; return <text key={i} x={-10 + k * 60} y={-110 - k * 90} fontFamily={SANS} fontWeight={700} fontSize={26 + k * 26} fill={INK} stroke="none" opacity={1 - k}>z</text>; })}</g>;
+    const up = shock ? -26 * Math.exp(-((a % 9) * 4)) : 0;
+    return (
+      <g {...S} fill={F} transform={`translate(0 ${up}) scale(${shock ? 0.94 : 1} ${shock ? 1.1 : 1})`}>
+        <path d={shock ? `M52 -22 C120 -30 ${104 + tail} -120 ${112 + tail} -190` : `M50 -20 C124 -16 ${112 + tail} -78 ${96 + tail} -118`} fill="none" strokeWidth={shock ? 50 : 34} /><path d={shock ? `M52 -22 C120 -30 ${104 + tail} -120 ${112 + tail} -190` : `M50 -20 C124 -16 ${112 + tail} -78 ${96 + tail} -118`} fill="none" stroke={D} strokeWidth={shock ? 37 : 21} strokeDasharray={shock ? '10 5' : undefined} />
+        <path d={`M-58 0 C-72 -70 -46 ${-124 - br} 0 ${-124 - br} C46 ${-124 - br} 72 -70 58 0 Z`} /><path d="M-26 -6 C-34 -54 -18 -88 0 -88 C18 -88 34 -54 26 -6 Z" fill="#F3EEE4" stroke="none" /><path d="M-30 0 v-30 M30 0 v-30 M-8 0 v-22 M8 0 v-22" fill="none" strokeWidth={5} />
+        <g transform={`translate(0 ${-162 - br}) rotate(${state === 'judge' ? 0 : Math.sin(t * 1.4) * 3})`}>
+          <path d="M-74 -8 L-78 -86 L-34 -58 H34 L78 -86 L74 -8 C74 62 -74 62 -74 -8 Z" /><path d="M-64 -44 L-66 -66 L-48 -54 Z M64 -44 L66 -66 L48 -54 Z" fill="#E88D8D" strokeWidth={4} /><path d="M-12 -56 v18 M0 -58 v24 M12 -56 v18" fill="none" stroke={D} strokeWidth={7} />
+          {state === 'cool' ? <path d="M-70 -20 H70 L62 14 Q36 26 10 8 L0 -6 L-10 8 Q-36 26 -62 14 Z" fill={INK} /> : state === 'happy' ? <path d="M-46 0 q14 -18 28 0 M18 0 q14 -18 28 0" fill="none" /> : bl ? <path d="M-48 -4 h30 M18 -4 h30" fill="none" /> : [-32, 32].map((x) => <g key={x}><circle cx={x} cy={-4} r={shock ? 27 : 21} fill="#D9F06B" strokeWidth={5} /><ellipse cx={x + lx} cy={-4} rx={shock ? 4 : state === 'sit' ? 10 : 7} ry={shock ? 8 : 14} fill={INK} stroke="none" />{lid > 0.1 && <path d={`M${x - 22} -4 A21 21 0 0 1 ${x + 22} -4 Z`} fill={F} strokeWidth={5} />}</g>)}
+          <path d="M-7 20 h14 l-7 8 Z" fill="#E88D8D" strokeWidth={4} />{shock ? <ellipse cx={0} cy={40} rx={11} ry={13} fill="#6E1420" strokeWidth={5} /> : <path d={state === 'judge' ? 'M-13 38 h26' : 'M-14 32 q7 9 14 0 q7 9 14 0'} fill="none" strokeWidth={5} />}
+          <path d="M-58 22 l-38 -5 M-58 31 l-36 6 M58 22 l38 -5 M58 31 l36 6" fill="none" strokeWidth={4} />
+        </g>
+        <path d={`M-42 ${-116 - br} Q0 ${-94 - br} 42 ${-116 - br}`} fill="none" stroke={M.green} strokeWidth={13} /><path d={`M-10 ${-104 - br} h20 v20 l-10 9 l-10 -9 Z`} fill={M.green} strokeWidth={5} />
+      </g>
+    );
+  },
+  emote: ({t, state = 'anger'}) => state === 'question' ? <text textAnchor="middle" fontFamily={SERIF} fontWeight={700} fontSize={150} fill="#fff" stroke={INK} strokeWidth={14} paintOrder="stroke" transform={`rotate(${Math.sin(t * 5) * 8})`}>?</text>
+    : state === 'dots' ? <g {...S} strokeWidth={6} fill="#fff"><rect x={-86} y={-104} width={172} height={84} rx={42} />{[0, 1, 2].map((i) => <circle key={i} cx={-42 + i * 42} cy={-62} r={11} fill={INK} stroke="none" opacity={(t * 2.2) % 4 > i ? 1 : 0.12} />)}</g>
+    : <g fill="none" stroke="#C9302C" strokeWidth={15} strokeLinecap="round" transform={`scale(${1 + Math.sin(t * 14) * 0.08})`}><path d="M-12 -44 Q-12 -12 -44 -12 M12 -44 Q12 -12 44 -12 M-12 44 Q-12 12 -44 12 M12 44 Q12 12 44 12" /></g>,
   crown: () => <g><path d="M-62 0 L-74 -70 L-34 -38 L0 -86 L34 -38 L74 -70 L62 0 Z" fill="#F7C53B" {...S} /><circle cx={0} cy={-20} r={9} fill="#C9302C" {...S} strokeWidth={4} /></g>,
   doors: ({a, text = '', w = 520, color = '#C9302C'}) => { const k = ease.out(clamp((a - 0.1) / 0.5)) * 0.8; return (
     <g {...S}><rect x={-w / 2} y={-780} width={w} height={780} fill="#EFE3CF" /><rect x={-w / 2 + 50} y={-560} width={w - 100} height={560} fill="#FFE9A8" />

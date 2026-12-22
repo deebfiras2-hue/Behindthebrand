@@ -46,7 +46,7 @@ export type ReelSpec = {
   tag?: string; // small category tag in the top bar, e.g. "SPACE"
   date?: string;
   voice: {src: string; words: Word[] | string; volume?: number};
-  music?: {src: string; speechDb?: number; gapDb?: number; tailDb?: number; offset?: number};
+  music?: {src: string; speechDb?: number; gapDb?: number; tailDb?: number; offset?: number; mute?: [number | string, number | string][]};
   captions?: {
     red?: string[]; // words (case-insensitive, punctuation ignored) drawn in red
     replace?: {from: number; to: number; text: string}[]; // merge word indices [from..to] into one token

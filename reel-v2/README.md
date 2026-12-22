@@ -36,8 +36,16 @@ sweater; `boss` = the company, red suit, `"badge": "BRAND NAME"`; `penny` + `oma
 - `title {text, at, out}` OR `counter {value, prefix, suffix, decimals, label, at}`: one at a time, 1-5 words. `source` = small line. `shake`, `flash`, `sfx`.
 - times: number = seconds after the scene start, `"w12-0.1"` = word time.
 
+**Comedy tools (v2, the standard to match: `specs/netflix-cartoon-v2.json` -> `preview/cartoon-netflix-v2/reel.mp4`)**
+- `cat` prop = the silent commentator, in most scenes, never in front of a price or a face. `keys: [{at, state}]` with sit, judge, left, right, shock, sleep, cool, happy.
+- Deadpan: cut (`"transition": "cut"`) to one still person on `studio`, slow `cam` push, `sfx/crickets.mp3`. Sarcastic one-liners work best from `mia`.
+- `music.mute: [["w9", "w14"]]` stops the music dead before a punchline; keep loud effects off the punchline word itself.
+- Gags in props: placard that flips to a worse price (`keys` + `hold`), `chart` state `crash`, tug-of-war (pose `tug` + a `coin` moved by `keys`), someone inside the TV (`window` + `"frame": "tv"`), emote (question, dots, anger). More poses: tug, whisper, aww.
+- Transition `iris` for a time jump. End on a joke AFTER the question (Max: "Asking for a friend.").
+- Effects in `assets/sfx`: record-scratch cash-register cat-meow cat-hiss crowd-cheer munch crickets boing lock-clunk paper-unroll stretch coin-ding zip-away hearts-chime crash gameshow. New one: `node scripts/sfx.mjs name "description" seconds`.
+
 **Rules**: frame 0 already shows characters doing something odd + the hook card. Each sentence is ACTED (someone does,
-gets, loses or reacts to something), never just written. 9-12 scenes in 30-38 s, someone changes pose or face at least once a
+gets, loses or reacts to something), never just written. 9-12 scenes in 32-42 s, someone changes pose or face at least once a
 second. At least 2 jokes and one shocked close-up. Keep faces free: no prop, card or title over a face; heads below y 540 when a
 title or counter is up; feet at or above y 1350 (captions sit at y 1430). Always look at the stills before rendering.
 

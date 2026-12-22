@@ -1,0 +1,19 @@
+[
+{"who":"n","s":0,"e":3.053,"w0":0,"w1":7,"text":"Netflix once tweeted: \"Love is sharing a password.\""},
+{"who":"max","s":3.173,"e":3.807,"w0":8,"w1":8,"text":"Awww!"},
+{"who":"n","s":3.927,"e":5.154,"w0":9,"w1":13,"text":"Then it sent the bill."},
+{"who":"boss","s":5.274,"e":6.43,"w0":14,"w1":14,"text":"Surpriiise!"},
+{"who":"n","s":6.55,"e":10.706,"w0":15,"w1":27,"text":"For years, one account fed everybody. Your brother. Your roommate. Even your ex."},
+{"who":"max","s":10.826,"e":12.121,"w0":28,"w1":29,"text":"Thanks, Mia!"},
+{"who":"mia","s":12.241,"e":13.628,"w0":30,"w1":35,"text":"We broke up two years ago."},
+{"who":"n","s":14.148,"e":19.924,"w0":36,"w1":51,"text":"But in May twenty twenty-three, Netflix said: sharing outside your home? Eight dollars a month. Extra."},
+{"who":"max","s":20.044,"e":21.497,"w0":52,"w1":53,"text":"Eight dollars?!"},
+{"who":"n","s":21.617,"e":23.465,"w0":54,"w1":58,"text":"Investors worried people would quit."},
+{"who":"n","s":23.585,"e":28.011,"w0":59,"w1":68,"text":"Instead? Netflix added almost fifteen million subscribers in six months."},
+{"who":"n","s":28.131,"e":29.627,"w0":69,"w1":73,"text":"Cheaper ad plans helped, too."},
+{"who":"boss","s":29.747,"e":31.167,"w0":74,"w1":77,"text":"But first... an ad!"},
+{"who":"max","s":31.287,"e":33.423,"w0":78,"w1":82,"text":"Fine... I'll get my own."},
+{"who":"n","s":33.543,"e":36.189,"w0":83,"w1":89,"text":"The lesson? Free riders can become customers."},
+{"who":"mia","s":36.309,"e":38.469,"w0":90,"w1":95,"text":"So, whose password are you using?"},
+{"who":"max","s":38.589,"e":39.492,"w0":96,"w1":99,"text":"Asking for a friend."}
+]

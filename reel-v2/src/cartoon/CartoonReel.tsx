@@ -9,17 +9,17 @@ import {fitSize, loadMagFonts, M, RichText, SANS, SERIF, TagLogo, Wordmark} from
 import {Sfx, Word} from '../spec';
 import {CharState, Character, faceOf, INK, poseOf} from './rig';
 import {PROPS} from './props';
-import {SETS} from './sets';
+import {FRONT, SETS} from './sets';
 
 type Time = number | string;
 export type Key = {at: Time; dur?: number; x?: number; y?: number; s?: number; rot?: number; pose?: string; face?: string; look?: [number, number]; turn?: number; hold?: Held | null; hop?: number; sit?: number; state?: string; text?: string; o?: number};
 type Held = {kind: string; hand?: 'l' | 'r' | 'both'; text?: string; sub?: string; s?: number; x?: number; y?: number; w?: number; h?: number; color?: string; state?: string};
 export type Actor = {who: string; x: number; y?: number; s?: number; flip?: boolean; z?: number; pose?: string; face?: string; look?: [number, number]; turn?: number; sit?: number; hold?: Held; badge?: string; hat?: string; keys?: Key[]; at?: Time; dance?: boolean; seed?: number};
-export type PropSpec = {kind: string; x: number; y: number; s?: number; rot?: number; z?: number; at?: Time; out?: Time; flip?: boolean; text?: string; sub?: string; color?: string; w?: number; h?: number; n?: number; state?: string; enter?: 'pop' | 'drop' | 'rise' | 'none'; keys?: Key[]; actor?: Actor};
+export type PropSpec = {kind: string; x: number; y: number; s?: number; rot?: number; z?: number; at?: Time; out?: Time; flip?: boolean; text?: string; sub?: string; color?: string; w?: number; h?: number; n?: number; state?: string; enter?: 'pop' | 'drop' | 'rise' | 'none'; keys?: Key[]; actor?: Actor; frame?: 'window' | 'tv'};
 type CamKey = {at: Time; x?: number; y?: number; z?: number; dur?: number};
 type Title = {text: string; at?: Time; out?: Time; size?: number; y?: number; box?: string; color?: string};
 type Counter = {value: number; from?: number; decimals?: number; prefix?: string; suffix?: string; at?: Time; dur?: number; label?: string; y?: number};
-export type CtScene = Timed & {set: string; cam?: CamKey[]; actors?: Actor[]; props?: PropSpec[]; title?: Title; counter?: Counter; source?: string; shake?: Time; flash?: Time; sfx?: {src: string; at: Time; volume?: number}[]};
+export type CtScene = Timed & {set: string; cam?: CamKey[]; actors?: Actor[]; props?: PropSpec[]; title?: Title; counter?: Counter; source?: string; shake?: Time; flash?: Time; sfx?: {src: string; at: Time; volume?: number}[]; front?: boolean};
 
 /** scene-local seconds: number = seconds after the scene start, "w12-0.1" = word time */
 const loc = (v: Time | undefined, s: {t0: number}, words: Word[], d = 0) => (v === undefined ? d : typeof v === 'number' ? v : startSec(v, words) - s.t0);
@@ -43,6 +43,7 @@ const ActorView: React.FC<{a: Actor; sc: CtScene; t: number; words: Word[]; talk
   let pose = {...poseOf(a.pose), sit: a.sit ?? 0}, face = faceOf(a.face), look: [number, number] = a.look ?? [0, 0], hold: Held | null | undefined = a.hold, turn = a.turn;
   let hop = 0, walk = 0, phase = 0;
   for (const k of keys) {
+    if (k.hop && t < k.t && t > k.t - 0.13) pose = {...pose, squash: pose.squash + 0.1 * Math.sin(((t - k.t + 0.13) / 0.13) * Math.PI)}; // crouch before a jump
     if (t < k.t) continue;
     const s = spr(t - k.t);
     if (k.pose) pose = mix(pose, {...poseOf(k.pose), sit: pose.sit}, s);
@@ -84,7 +85,7 @@ const PropView: React.FC<{p: PropSpec; i: number; sc: CtScene; t: number; words:
         <clipPath id={id}><rect x={-w / 2} y={-h} width={w} height={h} /></clipPath>
         <g clipPath={`url(#${id})`}><rect x={-w / 2} y={-h} width={w} height={h} fill={p.color ?? '#F7CF9A'} /><g opacity={0.35 + 0.12 * Math.sin(t * 11 + i)}><rect x={-w / 2} y={-h} width={w} height={h} fill="#FF8F6B" /></g>
           {p.actor && <ActorView a={{...p.actor, at: undefined}} sc={sc} t={Math.max(0, a)} words={words} talkOf={talkOf} />}</g>
-        <rect x={-w / 2} y={-h} width={w} height={h} fill="none" stroke={INK} strokeWidth={9} /><rect x={-w / 2 - 18} y={-6} width={w + 36} height={26} rx={6} fill="#F3EEE4" stroke={INK} strokeWidth={7} />
+        {p.frame === 'tv' ? <g fill="none"><rect x={-w / 2 - 12} y={-h - 12} width={w + 24} height={h + 24} rx={22} stroke={INK} strokeWidth={38} /><rect x={-w / 2 - 12} y={-h - 12} width={w + 24} height={h + 24} rx={22} stroke="#3A3842" strokeWidth={24} /><path d={`M-60 ${28} l-40 60 h200 l-40 -60 Z`} fill="#3A3842" stroke={INK} strokeWidth={7} /></g> : <><rect x={-w / 2} y={-h} width={w} height={h} fill="none" stroke={INK} strokeWidth={9} /><rect x={-w / 2 - 18} y={-6} width={w + 36} height={26} rx={6} fill="#F3EEE4" stroke={INK} strokeWidth={7} /></>}
         {text && <g transform={`translate(0 ${-h + 6})`}><rect x={-105} y={-36} width={210} height={62} rx={31} fill={M.green} stroke={INK} strokeWidth={6} /><text y={11} textAnchor="middle" fontFamily={SANS} fontWeight={700} fontSize={44} fill="#fff">{text}</text></g>}
       </g>
     );
@@ -106,6 +107,7 @@ const Scene: React.FC<{sc: CtScene; words: Word[]; talkOf: (who: string, abs: nu
     ...(sc.props ?? []).map((p, i) => ({z: p.z ?? 5, n: <PropView key={'p' + i} p={p} i={i} sc={sc} t={t} words={words} talkOf={(w) => talkOf(w, sc.t0 + t)} />})),
     ...(sc.actors ?? []).map((a, i) => ({z: a.z ?? 10, n: <ActorView key={'a' + i} a={a} sc={sc} t={t} words={words} talkOf={(w) => talkOf(w, sc.t0 + t)} />})),
   ].sort((a, b) => a.z - b.z);
+  const Front = FRONT[sc.set], fz = 1 + (z - 1) * 0.8;
   return (
     <AbsoluteFill style={{background: INK}}>
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute'}}>
@@ -114,6 +116,8 @@ const Scene: React.FC<{sc: CtScene; words: Word[]; talkOf: (who: string, abs: nu
           {items.map((i) => i.n)}
         </g>
       </svg>
+      {Front && sc.front !== false && <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute', filter: 'blur(3px)'}}><g transform={`translate(${540 + Math.sin(sh * 70) * amp * 1.4} 960) scale(${fz}) translate(${-540 - (cx - 540) * 1.5} ${-960 - (cy - 960) * 0.6 + (fz - 1) * -420})`}><Front t={t} /></g></svg>}
+      <AbsoluteFill style={{background: 'radial-gradient(120% 78% at 50% 44%, rgba(255,240,200,0.13) 0%, rgba(255,240,200,0) 45%, rgba(25,10,40,0.42) 100%)'}} />
       {sc.title && <TitleView o={sc.title} at={loc(sc.title.at, sc, words, -5)} out={loc(sc.title.out, sc, words, 1e9)} t={t} />}
       {sc.counter && <CounterView c={sc.counter} at={loc(sc.counter.at, sc, words, 0)} t={t} />}
       {sc.source && <div style={{position: 'absolute', left: 0, right: 0, top: 1552, textAlign: 'center', fontFamily: SANS, fontWeight: 600, fontSize: 32, color: '#fff'}}><span style={{background: 'rgba(23,19,15,0.72)', borderRadius: 10, padding: '4px 16px'}}>{sc.source}</span></div>}
@@ -192,7 +196,7 @@ const EndMark: React.FC<{handle: string}> = ({handle}) => {
 };
 
 // ---------------------------------------------------------------- reel
-const PROP_SFX: Record<string, Sfx> = {bill: {src: 'sfx/whoosh-deep.mp3', at: 0, volume: 0.45}, window: {src: 'sfx/pop.mp3', at: 0, volume: 0.6}};
+const PROP_SFX: Record<string, Sfx> = {bill: {src: 'sfx/paper-unroll.mp3', at: 0, volume: 0.6}, crown: {src: 'sfx/coin-ding.mp3', at: 0.15, volume: 0.5}, coinRain: {src: 'sfx/cash-register.mp3', at: 0, volume: 0.45}, window: {src: 'sfx/pop.mp3', at: 0, volume: 0.6}};
 export const CartoonReel: React.FC<ResolvedProps> = (p) => {
   const frame = useCurrentFrame(), {fps, durationInFrames} = useVideoConfig(), t = frame / fps;
   const [ready, setReady] = useState(typeof document === 'undefined');
@@ -215,6 +219,8 @@ export const CartoonReel: React.FC<ResolvedProps> = (p) => {
     });
     return c.filter((a, i) => !c.slice(0, i).some((b) => b.src === a.src && Math.abs(a.at - b.at) < 0.1));
   }, [tl, p]);
+  // comic timing: the music stops dead in these windows
+  const mutes = useMemo(() => (p.music?.mute ?? []).map(([a, b]) => [startSec(a, p.words), startSec(b, p.words)] as const), [p]);
   const endCfg = p.end, endF = durationInFrames - Math.round((endCfg === false ? 0 : endCfg?.dur ?? 1.6) * fps);
   if (!ready) return <AbsoluteFill style={{background: M.cream}} />;
   const cur = tl.findIndex((s) => frame >= s.f0 && frame < s.f1);
@@ -223,15 +229,16 @@ export const CartoonReel: React.FC<ResolvedProps> = (p) => {
       {tl.map((s, i) => {
         if (i !== cur && i !== cur - 1) return <Sequence key={i} from={s.f0} durationInFrames={Math.max(1, s.f1 - s.f0)}><span /></Sequence>;
         const local = frame - s.f0, kind = (s.transition as string) ?? (i ? 'slide' : 'cut'), q = ease.out(clamp(local / 9));
-        if (i === cur - 1 && frame - tl[cur].f0 >= 9) return null;
+        if (i === cur - 1 && frame - tl[cur].f0 >= 13) return null;
         const tf = i === cur && kind === 'slide' ? `translateX(${(1 - q) * 1080}px)` : i === cur && kind === 'punch' ? `scale(${lerp(1.18, 1, ease.out(clamp(local / 7)))})` : undefined;
-        return <Sequence key={i} from={s.f0} durationInFrames={s.f1 - s.f0 + 10}><AbsoluteFill style={{transform: tf, overflow: 'hidden', boxShadow: tf ? '-30px 0 60px rgba(0,0,0,0.35)' : undefined}}><Scene sc={s} words={p.words} talkOf={talkOf} /></AbsoluteFill></Sequence>;
+        const iris = i === cur && kind === 'iris' && local < 13 ? `circle(${smooth(local / 12) * 1150}px at 540px 900px)` : undefined;
+        return <Sequence key={i} from={s.f0} durationInFrames={s.f1 - s.f0 + 13}><AbsoluteFill style={{transform: tf, clipPath: iris, overflow: 'hidden', boxShadow: tf ? '-30px 0 60px rgba(0,0,0,0.35)' : undefined}}><Scene sc={s} words={p.words} talkOf={talkOf} /></AbsoluteFill></Sequence>;
       })}
       <Captions groups={groups} t={t} />
       {endCfg !== false && <Sequence from={endF} layout="none"><EndMark handle={endCfg?.handle ?? '@behindthebrand.explained'} /></Sequence>}
       <div style={{position: 'absolute', left: 0, top: 0, height: 10, width: `${((frame + 1) / durationInFrames) * 100}%`, background: M.green}} />
       <Audio src={staticFile(p.voice.src)} volume={p.voice.volume ?? 1} />
-      {p.music && <Audio src={staticFile(p.music.src)} startFrom={Math.round((p.music.offset ?? 0) * fps)} volume={(f) => musicVolume(f / fps, p.words, p.music!, p.durationSec)} />}
+      {p.music && <Audio src={staticFile(p.music.src)} startFrom={Math.round((p.music.offset ?? 0) * fps)} volume={(f) => musicVolume(f / fps, p.words, p.music!, p.durationSec) * (mutes.some(([a, b]) => f / fps >= a && f / fps < b) ? 0 : 1)} />}
       {cues.map((c, i) => <Sequence key={'s' + i} from={Math.max(0, Math.round(c.at * fps))} durationInFrames={Math.round(2 * fps)} layout="none"><Audio src={staticFile(c.src)} volume={(c.volume ?? 0.3) * (p.sfxVolume ?? 1)} /></Sequence>)}
     </AbsoluteFill>
   );

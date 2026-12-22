@@ -27,6 +27,9 @@ export const POSES: Record<string, Partial<Pose>> = {
   eat: {lx: -46, ly: -262, rx: 34, ry: -388, tilt: 3},
   sign: {rx: 158, ry: -440, lx: -74, ly: -212, tilt: -4},
   unroll: {lx: -142, ly: -300, rx: 142, ry: -300, spread: 8},
+  tug: {rx: 168, ry: -290, lx: -96, ly: -250, lean: -11, spread: 22, turn: 0.4},
+  whisper: {rx: 78, ry: -400, lean: -4, tilt: -8, lx: -80, ly: -210},
+  aww: {lx: -72, ly: -400, rx: 72, ry: -400, tilt: 11},
   give: {rx: 172, ry: -300, lean: 5, turn: 0.45},
   behind: {lx: -30, ly: -232, rx: 30, ry: -232, lean: -2},
   crossed: {lx: 56, ly: -282, rx: -56, ry: -270, tilt: -6},
@@ -52,12 +55,12 @@ export const FACES: Record<string, Partial<Face>> = {
 };
 
 // ------------------------------------------------------------------ looks (the cast)
-export type Look = {skin: string; hair: string; hairStyle: 'messy' | 'long' | 'bun' | 'bald' | 'bob' | 'curly' | 'short' | 'cap' | 'slick' | 'afro'; top: string; legs: string; shoes?: string; outfit?: 'hoodie' | 'sweater' | 'suit' | 'tee' | 'blazer'; tie?: string; glasses?: boolean; stache?: boolean; beard?: boolean; lashes?: boolean; earrings?: boolean; wide?: number; tall?: number; accent?: string};
+export type Look = {skin: string; hair: string; hairStyle: 'messy' | 'long' | 'bun' | 'bald' | 'bob' | 'curly' | 'short' | 'cap' | 'slick' | 'afro'; top: string; legs: string; shoes?: string; outfit?: 'hoodie' | 'sweater' | 'suit' | 'tee' | 'blazer'; tie?: string; glasses?: boolean; stache?: boolean; beard?: boolean; lashes?: boolean; earrings?: boolean; wide?: number; tall?: number; iris?: string; accent?: string};
 export const LOOKS: Record<string, Look> = {
   // recurring cast: keep these stable, viewers should recognise them
-  max: {skin: '#F2B98C', hair: '#6B3A1E', hairStyle: 'messy', top: '#0E9F6E', legs: '#34558B', shoes: '#F3EEE4', outfit: 'hoodie', accent: '#0B7F58'},
+  max: {skin: '#F2B98C', hair: '#6B3A1E', hairStyle: 'messy', top: '#0E9F6E', legs: '#34558B', shoes: '#F3EEE4', outfit: 'hoodie', accent: '#0B7F58', iris: '#3C7A4E'},
   mia: {skin: '#B9764A', hair: '#2A1A17', hairStyle: 'curly', top: '#F5B82E', legs: '#7A3E5C', shoes: '#F3EEE4', outfit: 'sweater', lashes: true, earrings: true, accent: '#D99A12'},
-  boss: {skin: '#F0C3A0', hair: '#8D8A86', hairStyle: 'slick', top: '#C9302C', legs: '#2B2B33', shoes: '#17130F', outfit: 'suit', tie: '#17130F', stache: true, wide: 1.22, accent: '#A32420'},
+  boss: {skin: '#F0C3A0', hair: '#8D8A86', hairStyle: 'slick', top: '#C9302C', legs: '#2B2B33', shoes: '#17130F', outfit: 'suit', tie: '#17130F', iris: '#3F6E8C', stache: true, wide: 1.22, accent: '#A32420'},
   penny: {skin: '#F6CFB0', hair: '#E0A33A', hairStyle: 'bob', top: '#4C5C9A', legs: '#2B2B33', shoes: '#17130F', outfit: 'blazer', glasses: true, lashes: true, accent: '#3A4879'},
   omar: {skin: '#8A5535', hair: '#1D1512', hairStyle: 'short', top: '#5F6C7B', legs: '#2B2B33', shoes: '#17130F', outfit: 'suit', tie: '#0E9F6E', beard: true, accent: '#4A5562'},
   bro: {skin: '#F2B98C', hair: '#6B3A1E', hairStyle: 'cap', top: '#E8663C', legs: '#34558B', shoes: '#F3EEE4', outfit: 'tee', accent: '#2F6FB0'},
@@ -89,7 +92,7 @@ const Limb: React.FC<{a: V; j: V; e: V; w: number; color: string}> = ({a, j, e, 
   // round the joint a little so elbows look like cloth, not like a folding ruler
   const q = 0.72, p1: V = [lerp(a[0], j[0], q), lerp(a[1], j[1], q)], p2: V = [lerp(e[0], j[0], q), lerp(e[1], j[1], q)];
   const d = `M${a[0]} ${a[1]} L${p1[0]} ${p1[1]} Q${j[0]} ${j[1]} ${p2[0]} ${p2[1]} L${e[0]} ${e[1]}`;
-  return <g fill="none" strokeLinecap="round" strokeLinejoin="round"><path d={d} stroke={INK} strokeWidth={w + SW * 2} /><path d={d} stroke={color} strokeWidth={w} /></g>;
+  return <g fill="none" strokeLinecap="round" strokeLinejoin="round"><path d={d} stroke={INK} strokeWidth={w + SW * 2} /><path d={d} stroke={color} strokeWidth={w} /><path d={d} stroke="rgba(20,10,30,0.13)" strokeWidth={w * 0.3} transform={`translate(${w * 0.27} ${w * 0.16})`} /><path d={d} stroke="rgba(255,255,255,0.2)" strokeWidth={w * 0.15} transform={`translate(${-w * 0.24} ${-w * 0.12})`} /></g>;
 };
 
 const Hand: React.FC<{p: V; from: V; skin: string; point?: boolean; side: number}> = ({p, from, skin, point, side}) => {
@@ -149,7 +152,9 @@ const FaceArt: React.FC<{l: Look; f: Face; turn: number; look: V; blink: number;
         <clipPath id={c}><ellipse cx={cx} cy={0} rx={rx} ry={ry} /></clipPath>
         <ellipse cx={cx} cy={0} rx={rx} ry={ry} fill="#fff" />
         <g clipPath={`url(#${c})`}>
-          <circle cx={cx + look[0] * 10 + turn * 6} cy={2 + look[1] * 12} r={14.5 * f.pupil} fill={INK} />
+          <circle cx={cx + look[0] * 10 + turn * 6} cy={2 + look[1] * 12} r={18.5 * f.pupil} fill={l.iris ?? '#6B3F22'} />
+          <circle cx={cx + look[0] * 10 + turn * 6} cy={2 + look[1] * 12} r={13 * f.pupil} fill={INK} />
+          <circle cx={cx + look[0] * 10 + turn * 6 - 6 * f.pupil} cy={9 * f.pupil + look[1] * 12} r={3 * f.pupil} fill="rgba(255,255,255,0.75)" />
           <circle cx={cx + look[0] * 10 + turn * 6 + 5 * f.pupil} cy={-4 + look[1] * 12} r={5 * f.pupil} fill="#fff" />
           <rect x={cx - 50} y={-90} width={100} height={90 + ly} fill={l.skin} />
           <rect x={cx - 50} y={-90} width={100} height={90 + ly} fill={skinD} />
@@ -225,7 +230,7 @@ export const Character: React.FC<{who: string; s: CharState; t: number; seed?: n
   };
   const swing = Math.sin(s.phase) * 38 * s.walk;
   const arm = (side: number) => {
-    const sh = rot(side * 64 * W, shY + 22), hand: V = [side < 0 ? p.lx * (W > 1 ? 1.06 : 1) + swing : p.rx * (W > 1 ? 1.06 : 1) + swing, (side < 0 ? p.ly : p.ry) + dySh + Math.sin(t * 2.1 + side + seed) * 3];
+    const sh = rot(side * 64 * W, shY + 22), hand: V = [side < 0 ? p.lx * (W > 1 ? 1.06 : 1) + swing : p.rx * (W > 1 ? 1.06 : 1) + swing, (side < 0 ? p.ly : p.ry) + dySh + Math.sin(t * 2.1 + side + seed) * 3 - Math.max(0, Math.sin(t * 10 + side)) * 20 * s.talk];
     // elbows point outwards (and a little down)
     const k1 = ik(sh, hand, 84, 86, 1), k2 = ik(sh, hand, 84, 86, -1), sc = (k: typeof k1) => side * k.j[0] + 0.3 * k.j[1], k = sc(k1) > sc(k2) ? k1 : k2;
     const pointing = side > 0 && who_points(p);
@@ -248,6 +253,7 @@ export const Character: React.FC<{who: string; s: CharState; t: number; seed?: n
       {[-1, 1].map(leg)}
       <g transform={`rotate(${lean} 0 ${hipY})`}>
         <path d={`M${-tw} ${shY + 26} C${-tw} ${shY - 6} ${-tw * 0.6} ${shY - 12} -30 ${shY - 12} L30 ${shY - 12} C${tw * 0.6} ${shY - 12} ${tw} ${shY - 6} ${tw} ${shY + 26} C${tw + (W > 1 ? 22 : 0)} ${hipY - 60} ${bw + 8} ${hipY} ${bw} ${hipY + 16} Q0 ${hipY + 30} ${-bw} ${hipY + 16} C${-bw - 8} ${hipY} ${-tw - (W > 1 ? 22 : 0)} ${hipY - 60} ${-tw} ${shY + 26} Z`} fill={l.top} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+        <path d={`M${tw - 5} ${shY + 28} C${tw + (W > 1 ? 16 : -4)} ${hipY - 60} ${bw + 4} ${hipY} ${bw - 4} ${hipY + 12} L${bw * 0.45} ${hipY + 19} C${bw * 0.8} ${hipY - 40} ${tw * 0.72} ${shY + 80} ${tw * 0.6} ${shY - 6} Z`} fill="rgba(20,10,30,0.15)" />
         {(l.outfit === 'suit' || l.outfit === 'blazer') && <g stroke={INK} strokeWidth={5} strokeLinejoin="round">
           <path d={`M-34 ${shY - 10} L0 ${shY + 84} L34 ${shY - 10} Z`} fill="#fff" />
           {l.tie && <path d={`M-9 ${shY + 8} L9 ${shY + 8} L13 ${shY + 62} L0 ${shY + 80} L-13 ${shY + 62} Z`} fill={l.tie} />}
@@ -266,6 +272,7 @@ export const Character: React.FC<{who: string; s: CharState; t: number; seed?: n
         <path d="M-62 88 C-30 112 40 112 78 66 C60 118 -20 124 -62 88 Z" fill="rgba(120,50,20,0.13)" />
         <FaceArt l={l} f={s.face} turn={p.turn} look={s.look} blink={s.face.eye > 1.15 ? 0 : blink} talk={s.talk} t={t} />
         <HairFront l={l} t={t + seed} />
+        <path d="M-72 -84 Q-46 -112 -8 -117" fill="none" stroke="rgba(255,255,255,0.26)" strokeWidth={11} strokeLinecap="round" />
         {l.earrings && [-1, 1].map((k) => <circle key={k} cx={k * 106} cy={38} r={10} fill="#F3EEE4" stroke={INK} strokeWidth={5} />)}
       </g>
       {!behind && arm(-1)}{!behind && arm(1)}
