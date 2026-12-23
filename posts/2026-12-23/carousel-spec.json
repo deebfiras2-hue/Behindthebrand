@@ -1,0 +1,22 @@
+{
+ "cover": {"pill":"FOUNDER STORY","hero":"5","hero_suf":"¢","hero_size":420,"hero_y":210,"label":"KFC · PER CHICKEN SOLD, 1950s",
+  "headline":"A nickel per chicken built KFC. {Not the cooking.}","hsize":76},
+ "slides":[
+ {"label":"FOUNDER STORY","kicker":"THE SETBACK","headline":"A new road {killed} his café.","hsize":96,
+  "body":"Harland Sanders served travelers at his Corbin, Kentucky café. Then U.S. 25 was *rerouted about seven miles west* to link to a new interstate. The *tourists vanished.* In *1956,* at *65,* he sold the business at auction.","bsize":40,
+  "source":"Smithsonian Magazine"},
+ {"label":"FOUNDER STORY","kicker":"THE PIVOT","headline":"He sold the {recipe,} not the chicken.","hsize":92,
+  "body":"Sanders had already signed his first franchisee, *Pete Harman* of Salt Lake City, in the *early 1950s.* The deal: Harman paid about *a nickel* for every chicken sold. No restaurant to build. The *cooking* was someone else's job.","bsize":40,
+  "source":"Biography; Smithsonian Magazine"},
+ {"label":"FOUNDER STORY","kicker":"THE FRANCHISEE'S TRICK","headline":"The name came from {Harman.}","hsize":96,
+  "body":"Per the *Smithsonian,* Harman put *\"Kentucky Fried Chicken\"* in his window, and later pushed the *bucket,* the *carry-out* idea and the slogan *\"finger-lickin' good.\"* Harman went on to run *300+ franchises.*","bsize":40,
+  "source":"Smithsonian Magazine"},
+ {"label":"FOUNDER STORY","kicker":"THE GRIND","headline":"{600+} outlets by 1964.","hsize":110,
+  "body":"Sanders drove between towns in *Indiana and Ohio,* sleeping in his car, pitching *small family restaurants.* By *1964,* more than *600 franchised outlets* sold his chicken, each paying him a few cents a piece.","bsize":40,
+  "source":"Smithsonian Magazine; Biography"},
+ {"label":"FOUNDER STORY","kicker":"THE PAYOFF","headline":"$2M in 1964. $285M in 1971.","hsize":88,
+  "body":"In *1964,* Sanders sold the company for *$2 million* to a group led by *John Y. Brown Jr.* and *Jack Massey.* By *1971,* with *3,500+ restaurants,* it sold to Heublein for *$285 million.* Sanders stayed on as the face of the brand.","bsize":40,
+  "source":"Yahoo Finance; Biography; ABC News (via Yahoo)"}
+ ],
+ "last":{"headline":"Own the {recipe.} Let others cook.","body":"Sanders never got rich from frying chicken. He got rich when other people's kitchens paid him per bucket. Which business would you rather own: the kitchen or the recipe?"}
+}

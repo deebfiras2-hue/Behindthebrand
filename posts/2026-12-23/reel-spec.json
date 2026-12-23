@@ -1,0 +1,1149 @@
+{
+ "id": "marvel",
+ "theme": "behindthebrand",
+ "mode": "cartoon",
+ "voice": {
+  "src": "marvel/voice.mp3",
+  "words": "marvel/words.json"
+ },
+ "lines": "marvel/lines.json",
+ "env": "marvel/env.json",
+ "music": {
+  "src": "music/curious-2.mp3",
+  "speechDb": -19,
+  "gapDb": -15,
+  "tailDb": -13,
+  "mute": [
+   [
+    "w68+0.2",
+    "w70+0.1"
+   ]
+  ]
+ },
+ "duration": 32.2,
+ "cover": {
+  "frame": 20
+ },
+ "end": {
+  "dur": 1.75
+ },
+ "captions": {
+  "replace": [
+   {
+    "from": 2,
+    "to": 4,
+    "text": "$4 billion"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "text": "$4 billion?!"
+   },
+   {
+    "from": 10,
+    "to": 12,
+    "text": "2009"
+   },
+   {
+    "from": 15,
+    "to": 16,
+    "text": "37×"
+   },
+   {
+    "from": 31,
+    "to": 32,
+    "text": "5,000"
+   },
+   {
+    "from": 46,
+    "to": 48,
+    "text": "$30 billion"
+   },
+   {
+    "from": 53,
+    "to": 54,
+    "text": "$30 billion?!"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "ct",
+   "start": 0,
+   "set": "office",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "at": "w6",
+     "x": 560,
+     "y": 980,
+     "z": 1.15
+    }
+   ],
+   "counter": {
+    "value": 4,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 0,
+    "label": "Disney pays for Marvel",
+    "at": 0,
+    "dur": 1.2
+   },
+   "props": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1370,
+     "w": 1000,
+     "z": 15
+    },
+    {
+     "kind": "moneybag",
+     "x": 545,
+     "y": 1170,
+     "at": "w3",
+     "enter": "drop",
+     "z": 16,
+     "s": 0.95
+    },
+    {
+     "kind": "cat",
+     "x": 890,
+     "y": 1160,
+     "s": 0.7,
+     "z": 16,
+     "state": "judge",
+     "keys": [
+      {
+       "at": "w6",
+       "state": "shock"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "boss",
+     "x": 790,
+     "y": 1330,
+     "s": 1.25,
+     "flip": true,
+     "badge": "DISNEY",
+     "pose": "give",
+     "face": "sly",
+     "turn": 0.3,
+     "keys": [
+      {
+       "at": "w3",
+       "pose": "give",
+       "hop": 40
+      },
+      {
+       "at": "w5",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "who": "omar",
+     "x": 260,
+     "y": 1330,
+     "s": 1.2,
+     "pose": "idle",
+     "face": "curious",
+     "turn": 0.3,
+     "keys": [
+      {
+       "at": "w3",
+       "face": "shock",
+       "pose": "shock",
+       "hop": 50
+      },
+      {
+       "at": "w6",
+       "face": "joy",
+       "pose": "armsUp"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/cash-register.mp3",
+     "at": "w3",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w7-0.08",
+   "set": "red",
+   "transition": "punch",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 900,
+     "z": 1.2
+    },
+    {
+     "at": "w8",
+     "x": 540,
+     "y": 880,
+     "z": 1.45
+    }
+   ],
+   "props": [
+    {
+     "kind": "cat",
+     "x": 850,
+     "y": 1230,
+     "s": 0.9,
+     "z": 9,
+     "state": "shock"
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": 500,
+     "y": 1560,
+     "s": 1.75,
+     "pose": "shock",
+     "face": "shock",
+     "hop": 70,
+     "keys": [
+      {
+       "at": 0.9,
+       "pose": "facepalm",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "shake": 0.05,
+   "sfx": [
+    {
+     "src": "sfx/boing.mp3",
+     "at": 0.02,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w9-0.08",
+   "set": "office",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "at": "w24",
+     "x": 540,
+     "y": 1000,
+     "z": 1.12
+    }
+   ],
+   "title": {
+    "text": "In {2009}",
+    "at": "w9",
+    "out": "w14-0.05",
+    "size": 120
+   },
+   "counter": {
+    "value": 37,
+    "suffix": "×",
+    "decimals": 0,
+    "label": "Marvel's expected earnings",
+    "at": "w15",
+    "dur": 1.2
+   },
+   "source": "Disney-Marvel deal, Aug 2009. Source: Reuters",
+   "props": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 700,
+     "w": 620,
+     "h": 300,
+     "state": "up",
+     "at": "w15",
+     "enter": "none",
+     "z": 3,
+     "text": "EARNINGS"
+    },
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1370,
+     "w": 1000,
+     "z": 15
+    },
+    {
+     "kind": "cat",
+     "x": 540,
+     "y": 1146,
+     "s": 0.8,
+     "z": 16,
+     "state": "judge",
+     "keys": [
+      {
+       "at": "w21",
+       "state": "shock"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "penny",
+     "x": 250,
+     "y": 1310,
+     "s": 1.2,
+     "pose": "idle",
+     "face": "curious",
+     "turn": 0.3,
+     "keys": [
+      {
+       "at": "w18",
+       "pose": "think"
+      },
+      {
+       "at": "w22",
+       "pose": "shock",
+       "face": "shock",
+       "hop": 50
+      }
+     ]
+    },
+    {
+     "who": "omar",
+     "x": 830,
+     "y": 1310,
+     "s": 1.2,
+     "pose": "idle",
+     "face": "curious",
+     "turn": -0.3,
+     "keys": [
+      {
+       "at": "w20",
+       "pose": "facepalm",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/gameshow.mp3",
+     "at": "w15-0.1",
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w25-0.08",
+   "set": "studio",
+   "transition": "cut",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 1000,
+     "z": 1.25
+    },
+    {
+     "at": 0.1,
+     "x": 540,
+     "y": 880,
+     "z": 1.65,
+     "dur": 0.9
+    }
+   ],
+   "props": [
+    {
+     "kind": "sofa",
+     "x": 540,
+     "y": 1330,
+     "w": 700,
+     "color": "#7A3E5C"
+    }
+   ],
+   "actors": [
+    {
+     "who": "mia",
+     "x": 540,
+     "y": 1325,
+     "s": 1.3,
+     "sit": 1,
+     "pose": "crossed",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": 0.5,
+       "face": "bored",
+       "look": [
+        0.8,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w26-0.1",
+   "set": "shop",
+   "transition": "slide",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "at": "w38",
+     "x": 540,
+     "y": 1000,
+     "z": 1.15
+    }
+   ],
+   "counter": {
+    "value": 5000,
+    "suffix": "+",
+    "decimals": 0,
+    "label": "characters",
+    "at": "w29",
+    "dur": 1.4
+   },
+   "props": [
+    {
+     "kind": "cat",
+     "x": 545,
+     "y": 1395,
+     "s": 0.75,
+     "z": 20,
+     "state": "judge",
+     "keys": [
+      {
+       "at": "w34",
+       "state": "happy"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "boss",
+     "x": 540,
+     "y": 1340,
+     "s": 1.2,
+     "badge": "DISNEY",
+     "pose": "open",
+     "face": "happy",
+     "z": 14,
+     "keys": [
+      {
+       "at": "w34",
+       "pose": "armsUp",
+       "hop": 40
+      }
+     ]
+    },
+    {
+     "who": "extra1",
+     "x": 160,
+     "y": 1260,
+     "s": 0.95,
+     "z": 7,
+     "face": "joy",
+     "pose": "armsUp",
+     "turn": 0.3,
+     "keys": [
+      {
+       "at": "w34",
+       "hop": 50
+      },
+      {
+       "at": "w36",
+       "hop": 50
+      }
+     ]
+    },
+    {
+     "who": "extra2",
+     "x": 900,
+     "y": 1260,
+     "s": 0.95,
+     "z": 7,
+     "face": "sly",
+     "pose": "hips",
+     "turn": -0.3,
+     "keys": [
+      {
+       "at": "w35",
+       "hop": 50
+      }
+     ]
+    },
+    {
+     "who": "extra3",
+     "x": 330,
+     "y": 1340,
+     "s": 1.0,
+     "z": 8,
+     "face": "happy",
+     "pose": "wave",
+     "turn": 0.2,
+     "keys": [
+      {
+       "at": "w37",
+       "hop": 40
+      }
+     ]
+    },
+    {
+     "who": "extra4",
+     "x": 760,
+     "y": 1340,
+     "s": 1.0,
+     "z": 8,
+     "face": "joy",
+     "pose": "toast",
+     "turn": -0.2,
+     "keys": [
+      {
+       "at": "w37",
+       "hop": 40
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crowd-cheer.mp3",
+     "at": "w34",
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w39-0.08",
+   "set": "street",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.3
+    },
+    {
+     "at": "w40",
+     "x": 540,
+     "y": 960,
+     "z": 1.0,
+     "dur": 0.45
+    }
+   ],
+   "counter": {
+    "value": 30,
+    "prefix": "$",
+    "suffix": "B+",
+    "decimals": 0,
+    "label": "Marvel box office since 2009",
+    "at": "w44",
+    "dur": 2.0
+   },
+   "source": "Source: The Numbers (MCU films, worldwide gross)",
+   "props": [
+    {
+     "kind": "doors",
+     "x": 540,
+     "y": 1110,
+     "w": 480,
+     "s": 0.66,
+     "text": "CINEMA",
+     "z": 2
+    },
+    {
+     "kind": "coinRain",
+     "x": 540,
+     "y": -80,
+     "at": "w46",
+     "enter": "none",
+     "z": 9,
+     "n": 60,
+     "w": 1080
+    },
+    {
+     "kind": "moneybag",
+     "x": 300,
+     "y": 1400,
+     "at": "w48",
+     "enter": "drop",
+     "z": 20,
+     "s": 1.0
+    },
+    {
+     "kind": "cat",
+     "x": 790,
+     "y": 1262,
+     "at": "w49",
+     "enter": "drop",
+     "z": 21,
+     "s": 0.75,
+     "state": "cool"
+    }
+   ],
+   "actors": [
+    {
+     "who": "boss",
+     "x": 540,
+     "y": 1290,
+     "s": 1.02,
+     "badge": "DISNEY",
+     "pose": "behind",
+     "face": "curious",
+     "z": 8,
+     "keys": [
+      {
+       "at": "w44",
+       "pose": "armsUp",
+       "face": "joy",
+       "hop": 60
+      },
+      {
+       "at": "w48",
+       "hop": 40
+      },
+      {
+       "at": "w50",
+       "hop": 40
+      }
+     ]
+    },
+    {
+     "who": "extra5",
+     "x": -260,
+     "y": 1230,
+     "s": 0.92,
+     "z": 7,
+     "face": "happy",
+     "turn": 0.5,
+     "keys": [
+      {
+       "at": 0.5,
+       "x": 240,
+       "dur": 1.2
+      },
+      {
+       "at": 1.8,
+       "pose": "armsUp",
+       "turn": 0,
+       "hop": 50
+      },
+      {
+       "at": 2.8,
+       "hop": 50
+      }
+     ]
+    },
+    {
+     "who": "extra6",
+     "x": 1340,
+     "y": 1230,
+     "s": 0.92,
+     "z": 7,
+     "face": "happy",
+     "turn": -0.5,
+     "keys": [
+      {
+       "at": 0.5,
+       "x": 840,
+       "dur": 1.2
+      },
+      {
+       "at": 1.9,
+       "pose": "armsUp",
+       "turn": 0,
+       "hop": 50
+      },
+      {
+       "at": 2.9,
+       "hop": 50
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crowd-cheer.mp3",
+     "at": "w44",
+     "volume": 0.35
+    },
+    {
+     "src": "sfx/coin-ding.mp3",
+     "at": "w47",
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w53-0.1",
+   "set": "red",
+   "transition": "punch",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 900,
+     "z": 1.15
+    },
+    {
+     "at": "w54",
+     "x": 540,
+     "y": 880,
+     "z": 1.5
+    }
+   ],
+   "props": [
+    {
+     "kind": "popcornBurst",
+     "x": 540,
+     "y": 1050,
+     "at": 0.05,
+     "enter": "none",
+     "z": 20,
+     "n": 44
+    },
+    {
+     "kind": "cat",
+     "x": 860,
+     "y": 1230,
+     "s": 0.9,
+     "z": 9,
+     "state": "shock"
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": 500,
+     "y": 1560,
+     "s": 1.75,
+     "pose": "shock",
+     "face": "shock",
+     "hop": 80,
+     "keys": [
+      {
+       "at": 0.9,
+       "pose": "facepalm",
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "shake": 0.05,
+   "sfx": [
+    {
+     "src": "sfx/boing.mp3",
+     "at": 0.02,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w55-0.1",
+   "set": "night",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.05
+    },
+    {
+     "at": "w61",
+     "x": 540,
+     "y": 1010,
+     "z": 1.2
+    }
+   ],
+   "title": {
+    "text": "Once {bankrupt}",
+    "at": "w58",
+    "out": "w61+0.3",
+    "size": 116
+   },
+   "props": [
+    {
+     "kind": "chart",
+     "x": 540,
+     "y": 680,
+     "w": 640,
+     "h": 330,
+     "state": "crash",
+     "at": "w58",
+     "enter": "none",
+     "z": 3,
+     "text": "MARVEL"
+    },
+    {
+     "kind": "cat",
+     "x": 850,
+     "y": 1330,
+     "s": 0.8,
+     "z": 20,
+     "state": "judge",
+     "keys": [
+      {
+       "at": "w60",
+       "state": "shock"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "omar",
+     "x": 330,
+     "y": 1330,
+     "s": 1.3,
+     "pose": "idle",
+     "face": "worried",
+     "turn": 0.3,
+     "keys": [
+      {
+       "at": "w58",
+       "pose": "facepalm",
+       "face": "sad"
+      }
+     ]
+    }
+   ],
+   "shake": "w59",
+   "sfx": [
+    {
+     "src": "sfx/crash.mp3",
+     "at": "w59-0.1",
+     "volume": 0.5
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w62-0.1",
+   "set": "rays",
+   "transition": "iris",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    }
+   ],
+   "title": {
+    "text": "Bought: [stories.]\nNot profits.",
+    "at": "w63",
+    "size": 104
+   },
+   "props": [
+    {
+     "kind": "confetti",
+     "x": 540,
+     "y": 900,
+     "at": "w65",
+     "enter": "none",
+     "z": 4,
+     "n": 80
+    },
+    {
+     "kind": "crown",
+     "x": 300,
+     "y": 658,
+     "at": "w65",
+     "enter": "drop",
+     "z": 20,
+     "s": 1.1
+    },
+    {
+     "kind": "cat",
+     "x": 545,
+     "y": 1395,
+     "s": 0.8,
+     "z": 20,
+     "state": "judge",
+     "keys": [
+      {
+       "at": "w65",
+       "state": "happy"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "boss",
+     "x": 640,
+     "y": 1350,
+     "s": 1.2,
+     "badge": "DISNEY",
+     "pose": "sign",
+     "face": "sly",
+     "turn": -0.3,
+     "hold": {
+      "kind": "placard",
+      "hand": "r",
+      "y": -90,
+      "text": "STORIES",
+      "sub": "not profits",
+      "w": 290,
+      "h": 210
+     },
+     "keys": [
+      {
+       "at": "w65",
+       "face": "joy",
+       "hop": 50
+      }
+     ]
+    },
+    {
+     "who": "max",
+     "x": 250,
+     "y": 1350,
+     "s": 1.2,
+     "pose": "hips",
+     "face": "curious",
+     "keys": [
+      {
+       "at": "w66",
+       "face": "joy",
+       "pose": "armsUp",
+       "hop": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w69-0.08",
+   "set": "studio",
+   "transition": "cut",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 1000,
+     "z": 1.25
+    },
+    {
+     "at": 0.1,
+     "x": 540,
+     "y": 860,
+     "z": 1.7,
+     "dur": 0.9
+    }
+   ],
+   "props": [
+    {
+     "kind": "sofa",
+     "x": 540,
+     "y": 1330,
+     "w": 700,
+     "color": "#7A3E5C"
+    }
+   ],
+   "actors": [
+    {
+     "who": "mia",
+     "x": 540,
+     "y": 1325,
+     "s": 1.3,
+     "sit": 1,
+     "pose": "crossed",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": 0.6,
+       "look": [
+        0.8,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crickets.mp3",
+     "at": 0.1,
+     "volume": 0.35
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w71-0.08",
+   "set": "livingroom",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.05
+    },
+    {
+     "at": "w76",
+     "x": 540,
+     "y": 980,
+     "z": 1.2
+    }
+   ],
+   "props": [
+    {
+     "kind": "bill",
+     "x": 540,
+     "y": 330,
+     "text": "DISNEY",
+     "sub": "$4B CHECK",
+     "w": 360,
+     "h": 260,
+     "z": 30,
+     "at": "w73",
+     "enter": "drop"
+    },
+    {
+     "kind": "cat",
+     "x": 850,
+     "y": 1385,
+     "s": 0.85,
+     "z": 20,
+     "state": "judge",
+     "keys": [
+      {
+       "at": "w75",
+       "state": "right"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": 420,
+     "y": 1340,
+     "s": 1.25,
+     "pose": "think",
+     "face": "curious",
+     "keys": [
+      {
+       "at": "w73",
+       "pose": "sign",
+       "face": "worried",
+       "look": [
+        0,
+        -0.6
+       ]
+      }
+     ]
+    },
+    {
+     "who": "mia",
+     "x": 780,
+     "y": 1340,
+     "s": 1.2,
+     "pose": "crossed",
+     "face": "smirk",
+     "turn": -0.3
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w77-0.1",
+   "set": "livingroom",
+   "transition": "punch",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 1000,
+     "z": 1.0
+    },
+    {
+     "at": "w79",
+     "x": 520,
+     "y": 1010,
+     "z": 1.12
+    }
+   ],
+   "props": [
+    {
+     "kind": "cat",
+     "x": 170,
+     "y": 1400,
+     "s": 1.0,
+     "z": 20,
+     "state": "sit",
+     "keys": [
+      {
+       "at": "w78",
+       "state": "right"
+      },
+      {
+       "at": "w80",
+       "state": "judge"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": 640,
+     "y": 1430,
+     "s": 1.35,
+     "pose": "whisper",
+     "face": "sly",
+     "z": 16,
+     "keys": [
+      {
+       "at": "w79",
+       "face": "worried",
+       "look": [
+        -0.8,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/cat-meow.mp3",
+     "at": "w80+0.3",
+     "volume": 0.5
+    }
+   ]
+  }
+ ]
+}

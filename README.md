@@ -2,6 +2,10 @@
 - Carousel: Old Spice's ad wasn't aimed at men. Sales more than doubled in a month. (MARKETING TRICK, number cover)
 - Reel: Netflix told people to stop sharing passwords. Then it added almost 15 million subscribers (v2 MAGAZINE mode, voice Jon via ElevenLabs, music curious-2; old LINEART version kept as reel-old-lineart.mp4)
 
+## 2026-12-23
+- Carousel: A nickel per chicken built KFC. Not the cooking. (FOUNDER STORY, number cover)
+- Reel: Disney paid $4 billion for Marvel; the movies made over $30 billion (CARTOON mode, ElevenLabs voice)
+
 ## 2026-12-21
 - Carousel: Ford's work-vehicle unit earned as much as the whole company (HOW THEY MAKE MONEY, Ford, number cover)
 - Reel: Apple reportedly paid Samsung almost $1B for buying too few screens (v2, voice Jon, music curious-1)

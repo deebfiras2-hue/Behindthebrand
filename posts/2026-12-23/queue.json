@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "FOUNDER STORY",
+   "time_utc": "2026-12-23T12:00:00Z",
+   "files": [
+    "posts/2026-12-23/CAROUSEL/1.jpg",
+    "posts/2026-12-23/CAROUSEL/2.jpg",
+    "posts/2026-12-23/CAROUSEL/3.jpg",
+    "posts/2026-12-23/CAROUSEL/4.jpg",
+    "posts/2026-12-23/CAROUSEL/5.jpg",
+    "posts/2026-12-23/CAROUSEL/6.jpg",
+    "posts/2026-12-23/CAROUSEL/7.jpg"
+   ],
+   "caption": "A nickel per chicken built KFC. Not the cooking 🍗\n\nColonel Sanders' café died when a new highway bypassed it. He was 65.\nSo he sold the recipe instead: franchisees paid him about a nickel for every chicken sold.\nBy 1964 more than 600 outlets paid him. He sold the company for $2 million, and it later sold for $285 million.\n\nWould you rather own the kitchen or the recipe? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Smithsonian Magazine; Biography.com; Yahoo Finance (citing ABC News).\n\n#behindthebrand #business #kfc #colonelsanders #franchise #entrepreneur #founderstory #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-23T18:00:00Z",
+   "files": [
+    "posts/2026-12-23/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-23/REEL/reel-cover.jpg",
+   "caption": "Disney paid $4 billion for Marvel. Marvel movies have since made over $30 billion 🎬\n\nIn 2009 Disney agreed to buy Marvel for about $4 billion, roughly 37x Marvel's expected earnings.\nIt got 5,000+ characters in the deal.\nMarvel's movies have grossed over $30 billion worldwide at the box office (box office is revenue, not profit).\nDisney bought the stories, not the profits.\n\nWould you have signed that check? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Reuters and NBC News (Aug 2009); The Numbers (MCU box office).\n\n#behindthebrand #business #marvel #disney #entrepreneur #businessstories #acquisition",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}
