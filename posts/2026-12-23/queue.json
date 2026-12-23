@@ -17,7 +17,11 @@
    ],
    "caption": "A nickel per chicken built KFC. Not the cooking 🍗\n\nColonel Sanders' café died when a new highway bypassed it. He was 65.\nSo he sold the recipe instead: franchisees paid him about a nickel for every chicken sold.\nBy 1964 more than 600 outlets paid him. He sold the company for $2 million, and it later sold for $285 million.\n\nWould you rather own the kitchen or the recipe? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Smithsonian Magazine; Biography.com; Yahoo Finance (citing ABC News).\n\n#behindthebrand #business #kfc #colonelsanders #franchise #entrepreneur #founderstory #businessstories",
    "verified": true,
-   "status": "ready"
+   "status": "retry",
+   "container_id": "18108619142244452",
+   "container_status": "FINISHED",
+   "error": "publish: application request limit (code 4/2207051), retry got internal error (code -1); retry at 18:02 UTC",
+   "last_attempt_utc": "2026-12-23T12:0"
   },
   {
    "id": "r1",
