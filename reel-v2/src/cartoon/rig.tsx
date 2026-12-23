@@ -138,7 +138,7 @@ const HairFront: React.FC<{l: Look; t: number}> = ({l, t}) => {
 };
 
 // ------------------------------------------------------------------ face
-const FaceArt: React.FC<{l: Look; f: Face; turn: number; look: V; blink: number; talk: number; t: number}> = ({l, f, turn, look, blink, talk, t}) => {
+const FaceArt: React.FC<{l: Look; f: Face; turn: number; look: V; blink: number; talk: number; t: number; mask?: string}> = ({l, f, turn, look, blink, talk, t, mask}) => {
   const id = React.useId().replace(/[^a-zA-Z0-9]/g, '');
   const ox = turn * 30, skinD = 'rgba(120,50,20,0.22)';
   const eye = (side: number) => {
@@ -177,6 +177,7 @@ const FaceArt: React.FC<{l: Look; f: Face; turn: number; look: V; blink: number;
   return (
     <g>
       {f.blush > 0 && [-1, 1].map((s) => <ellipse key={s} cx={ox + s * 70} cy={36} rx={18} ry={11} fill="#E8553C" opacity={0.32 * f.blush} />)}
+      {mask && <path d={`M${ox - 98} -30 C${ox - 60} -58 ${ox - 22} -48 ${ox} -30 C${ox + 22} -48 ${ox + 60} -58 ${ox + 98} -30 C${ox + 92} 26 ${ox + 62} 50 ${ox + 34} 44 C${ox + 16} 38 ${ox + 10} 22 ${ox} 18 C${ox - 10} 22 ${ox - 16} 38 ${ox - 34} 44 C${ox - 62} 50 ${ox - 92} 26 ${ox - 98} -30 Z`} fill={mask} stroke={INK} strokeWidth={6} strokeLinejoin="round" />}
       {[-1, 1].map(eye)}
       {[-1, 1].map(brow)}
       {l.glasses && <g fill="rgba(255,255,255,0.14)" stroke={INK} strokeWidth={7}><circle cx={ox - 41} cy={1} r={36} /><circle cx={ox + 41} cy={1} r={36} /><path d={`M${ox - 6} -2 q6 -6 12 0`} fill="none" /></g>}
@@ -207,7 +208,7 @@ export const poseOf = (n?: string): Pose => ({...P0, ...(POSES[n ?? 'idle'] ?? b
 export const faceOf = (n?: string): Face => ({...F0, ...(FACES[n ?? 'neutral'] ?? bad('face', n!, FACES))});
 const bad = (k: string, n: string, all: object): never => { throw new Error(`Unknown ${k} "${n}". Use one of: ${Object.keys(all).join(', ')}`); };
 
-export const Character: React.FC<{who: string; s: CharState; t: number; seed?: number; badge?: string; flip?: boolean; held?: (hand: 'l' | 'r' | 'both') => React.ReactNode}> = ({who, s, t, seed = 1, badge, flip, held}) => {
+export const Character: React.FC<{who: string; s: CharState; t: number; seed?: number; badge?: string; flip?: boolean; cape?: string; mask?: string; held?: (hand: 'l' | 'r' | 'both') => React.ReactNode}> = ({who, s, t, seed = 1, badge, flip, cape, mask, held}) => {
   const l = lookFor(who), p = s.pose, W = l.wide ?? 1, H = l.tall ?? 1;
   const breathe = Math.sin(t * 2.6 + seed) * 2.6, sway = Math.sin(t * 1.7 + seed * 2) * 5;
   const cyc = 2.4 + rand(seed) * 1.6, bt = (t + rand(seed + 3) * cyc) % cyc, blink = bt < 0.14 ? Math.sin((bt / 0.14) * Math.PI) * 1.3 : 0;
@@ -248,6 +249,7 @@ export const Character: React.FC<{who: string; s: CharState; t: number; seed?: n
   const hx = rot(0, headY);
   return (
     <g transform={`scale(${H * (1 + p.squash)} ${H * (1 - p.squash)})`}>
+      {cape && <g transform={`rotate(${lean * 1.4} 0 ${hipY})`} stroke={INK} strokeWidth={SW} strokeLinejoin="round"><path d={`M-62 ${shY} C${-120} ${shY + 90} ${-150 + sway * 2} ${hipY + 20} ${-168 + sway * 3} ${hipY + 96} Q${-120 + sway * 3} ${hipY + 70} ${-84 + sway * 3} ${hipY + 104} Q${-40 + sway * 3} ${hipY + 74} ${sway * 3} ${hipY + 108} Q${42 + sway * 3} ${hipY + 74} ${84 + sway * 3} ${hipY + 104} Q${120 + sway * 3} ${hipY + 70} ${168 + sway * 3} ${hipY + 96} C${150 + sway * 2} ${hipY + 20} 120 ${shY + 90} 62 ${shY} Z`} fill={cape} /><path d={`M-70 ${shY + 60} Q-96 ${hipY} ${-88 + sway * 3} ${hipY + 84} M70 ${shY + 60} Q96 ${hipY} ${88 + sway * 3} ${hipY + 84}`} fill="none" opacity={0.3} /></g>}
       {behind && arm(-1)}{behind && arm(1)}
       <g transform={`translate(${hx[0]} ${hx[1]}) rotate(${lean + p.tilt})`}><HairBack l={l} sway={sway} /></g>
       {[-1, 1].map(leg)}
@@ -265,12 +267,13 @@ export const Character: React.FC<{who: string; s: CharState; t: number; seed?: n
         {l.outfit === 'tee' && <path d={`M-28 ${shY + 74} L0 ${shY + 50} L28 ${shY + 74} L0 ${shY + 98} Z`} fill={l.accent} />}
         {badge && <g transform={`translate(${42 * W} ${shY + 62}) scale(${flip ? -1 : 1} 1)`}><rect x={-34} y={-15} width={68} height={30} rx={5} fill="#fff" stroke={INK} strokeWidth={4} /><text y={6} textAnchor="middle" fontFamily="MG-Barlow" fontWeight={700} fontSize={badge.length > 6 ? 15 : 18} fill={INK}>{badge}</text></g>}
         <rect x={-20} y={shY - 30} width={40} height={32} fill={l.skin} />
+        {cape && <path d={`M-66 ${shY + 4} Q0 ${shY + 40} 66 ${shY + 4} L60 ${shY - 14} Q0 ${shY + 14} -60 ${shY - 14} Z`} fill={cape} stroke={INK} strokeWidth={5} strokeLinejoin="round" />}
       </g>
       <g transform={`translate(${hx[0]} ${hx[1]}) rotate(${lean + p.tilt + Math.sin(t * 1.3 + seed) * 1.2 + s.talk * 2 * Math.sin(t * 9)})`}>
         <g fill={l.skin} stroke={INK} strokeWidth={SW}><circle cx={-103 - p.turn * 4} cy={8} r={20} /><circle cx={103 - p.turn * 4} cy={8} r={20} /></g>
         <path d="M0 -118 C68 -118 106 -72 106 -8 C106 66 64 108 0 108 C-64 108 -106 66 -106 -8 C-106 -72 -68 -118 0 -118 Z" fill={l.skin} stroke={INK} strokeWidth={SW} />
         <path d="M-62 88 C-30 112 40 112 78 66 C60 118 -20 124 -62 88 Z" fill="rgba(120,50,20,0.13)" />
-        <FaceArt l={l} f={s.face} turn={p.turn} look={s.look} blink={s.face.eye > 1.15 ? 0 : blink} talk={s.talk} t={t} />
+        <FaceArt l={l} f={s.face} turn={p.turn} look={s.look} blink={s.face.eye > 1.15 ? 0 : blink} talk={s.talk} t={t} mask={mask} />
         <HairFront l={l} t={t + seed} />
         <path d="M-72 -84 Q-46 -112 -8 -117" fill="none" stroke="rgba(255,255,255,0.26)" strokeWidth={11} strokeLinecap="round" />
         {l.earrings && [-1, 1].map((k) => <circle key={k} cx={k * 106} cy={38} r={10} fill="#F3EEE4" stroke={INK} strokeWidth={5} />)}

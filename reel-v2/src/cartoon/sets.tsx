@@ -39,6 +39,17 @@ export const SETS: Record<string, React.FC<{t: number}>> = {
   shop: () => (
     <g><Full fill="#F6E3C0" /><g {...S}>{[0, 1, 2].map((r) => <g key={r}>{Array.from({length: 11}, (_, i) => <rect key={i} x={-60 + i * 112} y={462 + r * 200 - rand(i + r * 11) * 36} width={76} height={108 + rand(i + r * 11) * 36} rx={8} fill={['#C9302C', '#0E9F6E', '#F5B82E', '#4C8FBF', '#9B6BC9'][Math.floor(rand(i * 3 + r) * 5)]} strokeWidth={5} />)}<rect x={-100} y={568 + r * 200} width={1280} height={24} fill="#A9714A" /></g>)}</g><Floor fill="#D9B48A" /></g>
   ),
+  // night roof of a comic-book city
+  rooftop: ({t}) => (
+    <g><Full fill="#2C3566" />{Array.from({length: 40}, (_, i) => <circle key={i} cx={-300 + rand(i) * 1680} cy={-200 + rand(i + 50) * 900} r={3 + rand(i + 9) * 4} fill="#FFF1B8" opacity={0.5 + 0.5 * Math.sin(t * 2 + i)} />)}<circle cx={800} cy={640} r={150} fill="#FFF1B8" /><circle cx={755} cy={600} r={24} fill="#EEDC9A" /><circle cx={850} cy={690} r={34} fill="#EEDC9A" />
+      <g {...S}>{Array.from({length: 10}, (_, i) => { const h = 200 + rand(i + 21) * 330; return <g key={i}><rect x={-330 + i * 175} y={FLOOR - h} width={160} height={h} fill={i % 2 ? '#1B2148' : '#232B5A'} strokeWidth={5} />{Array.from({length: 6}, (_, k) => rand(i * 9 + k) > 0.45 && <rect key={k} x={-304 + i * 175 + (k % 2) * 64} y={FLOOR - h + 34 + Math.floor(k / 2) * 66} width={34} height={38} fill="#F5B82E" strokeWidth={4} />)}</g>; })}
+        <rect x={-400} y={FLOOR - 20} width={1880} height={70} fill="#8D7B8F" /><rect x={-400} y={FLOOR + 50} width={1880} height={1300} fill="#5B5272" />{Array.from({length: 12}, (_, i) => <path key={i} d={`M${-360 + rand(i) * 1700} ${FLOOR + 110 + rand(i + 30) * 700} h70`} stroke="#463E5C" strokeWidth={9} strokeLinecap="round" />)}</g></g>
+  ),
+  // cinema hall: curtain, bright screen, stage
+  cinema: ({t}) => (
+    <g><Full fill="#4A1E2C" /><g {...S}><rect x={110} y={330} width={860} height={640} rx={10} fill="#FFF6DC" /></g><path d="M540 330 L110 970 H970 Z" fill="#fff" opacity={0.35 + 0.08 * Math.sin(t * 12)} />
+      <g {...S}>{[-1, 1].map((k) => <g key={k} transform={`translate(${540 + k * 540} 0) scale(${k} 1)`}><path d="M420 -400 V1090 H-70 C-110 800 -60 500 -130 -400 Z" fill="#A32432" /><path d="M20 -400 C10 300 30 800 10 1090 M150 -400 C140 300 160 800 140 1090 M280 -400 V1090" fill="none" stroke="#7C1824" strokeWidth={14} /></g>)}<path d="M-400 -400 H1480 V170 Q1320 280 1160 180 Q1005 280 850 180 Q695 280 540 180 Q385 280 230 180 Q75 280 -80 180 Q-240 280 -400 170 Z" fill="#C9302C" /></g><Floor fill="#6E3346" /></g>
+  ),
   factory: ({t}) => (
     <g><Full fill="#B9C4C9" /><g {...S} fill="#93A2A9">{[0, 1, 2].map((i) => <rect key={i} x={60 + i * 340} y={420} width={260} height={210} fill="#DCEBF0" />)}<path d="M-200 760 H700 V1090" fill="none" strokeWidth={44} /><path d="M-200 760 H700 V1090" fill="none" stroke="#6E8088" strokeWidth={30} /></g><g transform={`translate(880 830) rotate(${t * 60})`} {...S} fill="#F5B82E">{[0, 45, 90, 135].map((a) => <rect key={a} x={-22} y={-120} width={44} height={240} transform={`rotate(${a})`} />)}<circle r={86} /><circle r={30} fill="#B9C4C9" /></g><Floor fill="#8A8F92" /></g>
   ),
@@ -52,5 +63,6 @@ export const FRONT: Record<string, React.FC<{t: number}>> = {
       <rect x={640} y={1676} width={170} height={34} rx={14} fill="#2B2A2E" /><circle cx={668} cy={1692} r={7} fill="#C9302C" strokeWidth={3} /></g>
       <path d={`M1120 2000 C${1000 + Math.sin(t) * 6} 1820 980 1660 ${1030 + Math.sin(t) * 8} 1560 C1090 1640 1120 1760 1130 1800 Z`} fill="#2F8F5B" {...S} /></g>
   ),
+  cinema: () => <g {...S} fill="#8E2230">{[0, 1, 2, 3].map((i) => <g key={i} transform={`translate(${60 + i * 320} 0)`}><path d="M-140 2100 V1790 Q-140 1700 -50 1700 H50 Q140 1700 140 1790 V2100 Z" /><path d="M-96 2100 V1810 Q-96 1750 -40 1750 H40 Q96 1750 96 1810 V2100" fill="#A93443" strokeWidth={5} /></g>)}</g>,
   office: () => <g {...S}><path d="M-60 1960 V1760 H330 V1960 Z" fill="#F3EEE4" />{[0, 1, 2, 3].map((i) => <path key={i} d={`M-30 ${1800 + i * 44} H${280 - i * 30}`} stroke="#C9C2B4" strokeWidth={13} />)}<path d="M820 1960 l-16 -190 h170 l-16 190 Z" fill="#0E9F6E" /><path d="M836 1768 q20 -60 -4 -110 M900 1768 q24 -60 0 -120" fill="none" stroke="#fff" strokeWidth={12} opacity={0.6} /></g>,
 };

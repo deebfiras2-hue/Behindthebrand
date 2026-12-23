@@ -19,25 +19,27 @@ Sources: Smithsonian Magazine; Biography.com; Yahoo Finance (citing ABC News).
 #behindthebrand #business #kfc #colonelsanders #franchise #entrepreneur #founderstory #businessstories
 
 ## Reel caption
-Disney paid $4 billion for Marvel. Marvel movies have since made over $30 billion 🎬
+Disney paid $4 billion for Marvel. Spider-Man's movie rights? Not included 🕷️
 
-In 2009 Disney agreed to buy Marvel for about $4 billion, roughly 37x Marvel's expected earnings.
-It got 5,000+ characters in the deal.
-Marvel's movies have grossed over $30 billion worldwide at the box office (box office is revenue, not profit).
-Disney bought the stories, not the profits.
+In 2009 Disney agreed to buy Marvel for about $4 billion, 37x Marvel's estimated earnings for that year. Marvel had filed for bankruptcy in 1996.
+Disney got 5,000+ characters. But Sony held the film rights to Spider-Man, and Fox held the X-Men.
+Since then, Marvel Studios films have grossed over $30 billion worldwide. That is box office, not profit, and it includes the Spider-Man films released by Sony.
+The lesson: don't just count the profits. Count the stories.
 
 Would you have signed that check? 👇
 
 Follow @behindthebrand.explained for the business moves behind the brands you know 🏷️
 
-Sources: Reuters and NBC News (Aug 2009); The Numbers (MCU box office).
+Animation with fictional characters. Voices made with AI.
+
+Sources: Reuters via NBC News (Aug 31, 2009); NBC Los Angeles, Sept 2009 (film rights at Sony and Fox); Screen Rant and Den of Geek (Marvel bankruptcy); The Walt Disney Company (box office).
 
 #behindthebrand #business #marvel #disney #entrepreneur #businessstories #acquisition
 
 ## Reel
-Script: reel-script.txt. Engine: CARTOON (owner decision 2026-12-23, spec reel-spec.json). VOICE ENGINE: elevenlabs x11. Music: assets/music/curious-2.mp3.
-Photos: none (Wikimedia rate-limited, 3 tries; no photo used).
+Script: reel-script-cartoon.txt. Engine: CARTOON (spec reel-spec.json = reel-v2/specs/marvel-cartoon.json). VOICE ENGINE: elevenlabs x14. Music: assets/music/upbeat-1.mp3.
+Photos: none.
 
 ## Sources
 KFC: Smithsonian Magazine (Colonel Sanders article); Biography.com; Yahoo Finance (ABC News).
-Marvel: Reuters/NBC News 2009 ($4B, 37x 2009 est. earnings, 5,000+ characters); The Numbers (MCU ~$34-36B worldwide gross).
+Marvel: Reuters via NBC News, Aug 31 2009 ($4B, 37x estimated 2009 earnings, 5,000+ characters); NBC Los Angeles, Sept 21 2009, citing LA Times (Sony owned Spider-Man, Fox owned X-Men movie rights); Screen Rant + Den of Geek (1996 bankruptcy); The Walt Disney Company, Dec 2026 (MCU films $36.15B worldwide in total, shown as "over $30B" since 2009).

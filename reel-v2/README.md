@@ -44,6 +44,11 @@ sweater; `boss` = the company, red suit, `"badge": "BRAND NAME"`; `penny` + `oma
 - Transition `iris` for a time jump. End on a joke AFTER the question (Max: "Asking for a friend.").
 - Effects in `assets/sfx`: record-scratch cash-register cat-meow cat-hiss crowd-cheer munch crickets boing lock-clunk paper-unroll stretch coin-ding zip-away hearts-chime crash gameshow. New one: `node scripts/sfx.mjs name "description" seconds`.
 
+**Heroes + cinema kit (2026-12-23, `specs/marvel-cartoon.json`)**
+- Actor fields `cape` and `mask` (colours) turn anyone into a generic hero; `color` on `cat` gives the cat a cape. Never copy a real hero's costume.
+- Props: `check` (giant cheque, also in `hold`), `crate` (open box, put actors at lower z with `s` 0.05 -> 1 to pop out), `coinStack` (n, h, p = seconds to grow), `wallet`, `moth`, `showcase` (state open|lock, text, sub), `popcornSea` (move y to flood), `comic`, `terminal` (state ok|no), `snackbar`.
+- Sets: `rooftop` (night city), `cinema` (curtain, screen, seats in front).
+
 **Rules**: frame 0 already shows characters doing something odd + the hook card. Each sentence is ACTED (someone does,
 gets, loses or reacts to something), never just written. 9-12 scenes in 32-42 s, someone changes pose or face at least once a
 second. At least 2 jokes and one shocked close-up. Keep faces free: no prop, card or title over a face; heads below y 540 when a

@@ -14,7 +14,7 @@ import {FRONT, SETS} from './sets';
 type Time = number | string;
 export type Key = {at: Time; dur?: number; x?: number; y?: number; s?: number; rot?: number; pose?: string; face?: string; look?: [number, number]; turn?: number; hold?: Held | null; hop?: number; sit?: number; state?: string; text?: string; o?: number};
 type Held = {kind: string; hand?: 'l' | 'r' | 'both'; text?: string; sub?: string; s?: number; x?: number; y?: number; w?: number; h?: number; color?: string; state?: string};
-export type Actor = {who: string; x: number; y?: number; s?: number; flip?: boolean; z?: number; pose?: string; face?: string; look?: [number, number]; turn?: number; sit?: number; hold?: Held; badge?: string; hat?: string; keys?: Key[]; at?: Time; dance?: boolean; seed?: number};
+export type Actor = {who: string; x: number; y?: number; s?: number; flip?: boolean; z?: number; pose?: string; face?: string; look?: [number, number]; turn?: number; sit?: number; hold?: Held; badge?: string; cape?: string; mask?: string; hat?: string; keys?: Key[]; at?: Time; dance?: boolean; seed?: number};
 export type PropSpec = {kind: string; x: number; y: number; s?: number; rot?: number; z?: number; at?: Time; out?: Time; flip?: boolean; text?: string; sub?: string; color?: string; w?: number; h?: number; n?: number; state?: string; enter?: 'pop' | 'drop' | 'rise' | 'none'; keys?: Key[]; actor?: Actor; frame?: 'window' | 'tv'};
 type CamKey = {at: Time; x?: number; y?: number; z?: number; dur?: number};
 type Title = {text: string; at?: Time; out?: Time; size?: number; y?: number; box?: string; color?: string};
@@ -63,7 +63,7 @@ const ActorView: React.FC<{a: Actor; sc: CtScene; t: number; words: Word[]; talk
     <g>
       <ellipse cx={x} cy={(y - hop) + 4} rx={(104 + hop * 0.2) * s} ry={15 * s} fill="rgba(23,19,15,0.22)" />
       <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${(a.flip ? -1 : 1) * s} ${s})`}>
-        <Character who={a.who} s={st} t={t + seed} seed={seed} badge={a.badge} flip={a.flip} held={hold ? heldNode(hold, t, a.flip) : undefined} />
+        <Character who={a.who} s={st} t={t + seed} seed={seed} badge={a.badge} cape={a.cape} mask={a.mask} flip={a.flip} held={hold ? heldNode(hold, t, a.flip) : undefined} />
       </g>
     </g>
   );
