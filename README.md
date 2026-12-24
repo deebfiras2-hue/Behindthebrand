@@ -1,3 +1,7 @@
+## 2026-12-24
+- Carousel: A Chanel bag costs double what it did in 2016 (WHY IT COSTS THAT, number cover)
+- Reel: Nike hoped to sell $3M of Jordan shoes; year one brought $126M (CARTOON mode, ElevenLabs voice)
+
 ## Latest: 2026-12-22
 - Carousel: Old Spice's ad wasn't aimed at men. Sales more than doubled in a month. (MARKETING TRICK, number cover)
 - Reel: Netflix told people to stop sharing passwords. Then it added almost 15 million subscribers (v2 MAGAZINE mode, voice Jon via ElevenLabs, music curious-2; old LINEART version kept as reel-old-lineart.mp4)

@@ -1,0 +1,19 @@
+{
+ "cover": {"pill":"WHY IT COSTS THAT","hero":"2","hero_suf":"×","hero_size":420,"hero_y":210,"label":"CHANEL CLASSIC FLAP · 2016–2025",
+  "headline":"A Chanel bag costs double what it did in 2016. {Not by accident.}","hsize":76},
+ "slides":[
+ {"label":"WHY IT COSTS THAT","kicker":"THE PRICE TAG","headline":"$4,900 to {$11,300.}","hsize":104,
+  "body":"In *2016,* a *medium Classic Flap* cost *$4,900* in the U.S. By *August 2025,* it was *$11,300,* more than double. Back in the *1980s,* it sold for about *$1,000.*","bsize":40,
+  "source":"Sotheby's"},
+ {"label":"WHY IT COSTS THAT","kicker":"THE RHYTHM","headline":"A price rise, {twice a year.}","hsize":92,
+  "body":"Chanel has long followed a *twice-yearly pricing strategy,* and prices have risen *at least once a year since 2016.* Reuters found the *2.55 bag* up almost *29%* in under a year: *€6,050* in December 2020, *€7,800* in November 2021.","bsize":40,
+  "source":"Sotheby's; Reuters (2021 analysis)"},
+ {"label":"WHY IT COSTS THAT","kicker":"THE OFFICIAL REASON","headline":"Chanel blames {costs.}","hsize":96,
+  "body":"In 2021 a Chanel spokesperson said it adjusts prices for *production costs, raw materials* and *exchange rates,* and that the rise hit only its *iconic models.* Bloomberg's take in 2021: Chanel was *aiming for Hermès status.*","bsize":40,
+  "source":"Reuters (via Investing.com, 2021); Bloomberg"},
+ {"label":"WHY IT COSTS THAT","kicker":"THE PROOF","headline":"Old bags now {sell for more.}","hsize":92,
+  "body":"A *1990s* Classic Flap that retailed for about *$1,200* can resell at Sotheby's for *over $7,000.* The auction house says resale prices for Chanel are at *record levels.* Higher shelf prices make *old bags* look like *bargains.*","bsize":40,
+  "source":"Sotheby's"}
+ ],
+ "last":{"headline":"When people keep buying, the {price} is part of the product.","body":"Chanel doesn't just charge for leather and stitching. It sells the feeling that the price will only go up. A $11,300 bag: worth it, or just a logo?"}
+}

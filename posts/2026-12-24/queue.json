@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "WHY IT COSTS THAT",
+   "time_utc": "2026-12-24T12:00:00Z",
+   "files": [
+    "posts/2026-12-24/CAROUSEL/1.jpg",
+    "posts/2026-12-24/CAROUSEL/2.jpg",
+    "posts/2026-12-24/CAROUSEL/3.jpg",
+    "posts/2026-12-24/CAROUSEL/4.jpg",
+    "posts/2026-12-24/CAROUSEL/5.jpg",
+    "posts/2026-12-24/CAROUSEL/6.jpg"
+   ],
+   "caption": "A Chanel bag now costs more than double what it did in 2016 👜\n\nIn 2016 a medium Classic Flap cost $4,900 in the U.S. By August 2025 it was $11,300.\nChanel has long raised prices about twice a year, and says it's about production costs, materials and exchange rates.\nMeanwhile 1990s bags that cost about $1,200 can resell for over $7,000.\n\nIs an $11,300 bag worth it, or just a logo? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Sotheby's (2025); Reuters (2021); Bloomberg (2021).\n\n#behindthebrand #business #chanel #luxury #pricing #marketing #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-24T18:00:00Z",
+   "files": [
+    "posts/2026-12-24/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-24/REEL/reel-cover.jpg",
+   "caption": "Nike hoped to sell $3 million of Michael Jordan shoes. Year one: $126 million 👟\n\nIn 1984 Nike signed rookie Michael Jordan for about $500,000 a year plus a royalty. Nike hoped for around $3 million in sales.\nHis agent David Falk says the first year brought in $126 million.\nNike's filings show Jordan Brand sales of $7.27 billion in fiscal 2025.\nNike didn't just sign a player. It built a brand around him.\n\nWould you have bet on a rookie? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: NIKE, Inc. fiscal 2025 and 2026 results; Yahoo Sports and Men's Journal (Falk's account); ESPN.\n\n#behindthebrand #business #nike #airjordan #michaeljordan #entrepreneur #businessstories #branding",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}
