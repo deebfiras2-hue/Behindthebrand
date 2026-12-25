@@ -55,3 +55,7 @@
 ## 2026-12-15
 - Carousel: Coke swapped its logo for your name (MARKETING TRICK, Coca-Cola, number cover)
 - Reel: A $4,500 video became a billion-dollar deal: Dollar Shave Club (silent: ElevenLabs payment issue, no photos)
+
+## 2026-12-25
+- Carousel: Coca-Cola changed its 99-year-old recipe. It lasted 79 days. (BIG FAILS, Coca-Cola New Coke, number cover)
+- Reel: By count, the world's biggest tire maker is LEGO (cartoon, ElevenLabs voice, no photos)

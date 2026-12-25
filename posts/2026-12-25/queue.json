@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "BIG FAILS",
+   "time_utc": "2026-12-25T12:00:00Z",
+   "files": [
+    "posts/2026-12-25/CAROUSEL/1.jpg",
+    "posts/2026-12-25/CAROUSEL/2.jpg",
+    "posts/2026-12-25/CAROUSEL/3.jpg",
+    "posts/2026-12-25/CAROUSEL/4.jpg",
+    "posts/2026-12-25/CAROUSEL/5.jpg",
+    "posts/2026-12-25/CAROUSEL/6.jpg",
+    "posts/2026-12-25/CAROUSEL/7.jpg"
+   ],
+   "caption": "Coca-Cola changed a 99-year-old recipe. It lasted 79 days 🥤\n\nOn April 23, 1985, Coke replaced its original formula with \"New Coke\" after nearly 200,000 taste tests.\nFans protested with signs reading \"We want the real thing.\"\nOn July 11, 1985, the original came back as Coca-Cola Classic.\nThe tests measured taste. They missed the bond people felt with the drink.\n\nWould you have noticed the difference, or protested too? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: The Coca-Cola Company (company history); HISTORY.com.\n\n#behindthebrand #business #cocacola #newcoke #marketing #branding #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-25T18:00:00Z",
+   "files": [
+    "posts/2026-12-25/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-25/REEL/reel-cover.jpg",
+   "caption": "By count, the world's biggest tire maker isn't Michelin. It's LEGO 🧱\n\nGuinness World Records says LEGO has made around 300 million tiny rubber tires a year since 2006, and 381 million in 2010.\nThey're toy tires, but count them and no tire company comes close.\nA 1958 brick still clicks with one made today.\nTiny parts, made hundreds of millions of times.\n\nDid you know LEGO makes its own wheels? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Guinness World Records (largest annual volume toy tyre manufacturer); Jalopnik; European Rubber Journal.\n\n#behindthebrand #business #lego #toys #manufacturing #entrepreneur #businessstories #branding",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

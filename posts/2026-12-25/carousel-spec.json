@@ -1,0 +1,22 @@
+{
+ "cover": {"pill":"BIG FAILS","hero":"79","hero_suf":" days","hero_size":400,"hero_y":210,"label":"NEW COKE · 1985",
+  "headline":"Coca-Cola changed its 99-year-old recipe. {It lasted 79 days.}","hsize":76},
+ "slides":[
+ {"label":"BIG FAILS","kicker":"THE PROBLEM","headline":"Pepsi was {winning} the sip test.","hsize":92,
+  "body":"Coke's market share had been *slipping for 15 years in a row.* Pepsi's *blind taste tests* kept showing people preferred its *sweeter* drink. Coke's own tests agreed. So it decided the *taste* was the problem.","bsize":40,
+  "source":"The Coca-Cola Company; HISTORY"},
+ {"label":"BIG FAILS","kicker":"THE BET","headline":"Nearly {200,000} taste tests.","hsize":88,
+  "body":"Before launch, Coke ran *nearly 200,000* taste tests, and a *sweeter* new formula won. On *April 23, 1985,* it replaced the original, the *first formula change in 99 years.* The old recipe went into a *vault in Atlanta.*","bsize":40,
+  "source":"The Coca-Cola Company; HISTORY"},
+ {"label":"BIG FAILS","kicker":"THE BACKLASH","headline":"People {wanted} the real thing.","hsize":92,
+  "body":"Fans *protested in Atlanta* with signs like *\"We want the real thing.\"* Groups like *Old Cola Drinkers of America* formed. Coke's hotline went from *400 calls a day* to *1,500* by June 1985.","bsize":40,
+  "source":"The Coca-Cola Company"},
+ {"label":"BIG FAILS","kicker":"THE U-TURN","headline":"{July 11,} 1985.","hsize":104,
+  "body":"The original came back as *Coca-Cola Classic,* just *79 days* after the change. It led *two network newscasts* and hit *front pages.* Classic soon outsold New Coke and, within months, *retook the top spot* among sugar colas, ahead of Pepsi.","bsize":40,
+  "source":"The Coca-Cola Company; HISTORY"},
+ {"label":"BIG FAILS","kicker":"THE TWIST","headline":"The test measured {taste.} Not love.","hsize":90,
+  "body":"A sip in a blind test is not the same as a *drink you grew up with.* Coke's own account: people felt a *bond* the tests *missed.* New Coke was renamed *Coke II* in 1990 and *dropped in 2002.*","bsize":40,
+  "source":"The Coca-Cola Company; HISTORY"}
+ ],
+ "last":{"headline":"Customers buy a {feeling,} not just a flavor.","body":"Coke's research said the new recipe was better. The market said the old one was theirs. Would you have noticed the difference? Or would you have protested too?"}
+}

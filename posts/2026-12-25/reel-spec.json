@@ -1,0 +1,711 @@
+{
+ "id": "lego-tires",
+ "theme": "behindthebrand",
+ "mode": "cartoon",
+ "voice": {
+  "src": "lego-tires/voice.mp3",
+  "words": "lego-tires/words.json"
+ },
+ "lines": "lego-tires/lines.json",
+ "env": "lego-tires/env.json",
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -19,
+  "gapDb": -15,
+  "tailDb": -13,
+  "mute": [
+   [
+    "w43+0.1",
+    "w44-0.05"
+   ]
+  ]
+ },
+ "duration": 30.4,
+ "cover": {
+  "frame": 20
+ },
+ "end": {
+  "dur": 1.75
+ },
+ "captions": {
+  "replace": [
+   {
+    "from": 20,
+    "to": 22,
+    "text": "~300 million"
+   },
+   {
+    "from": 29,
+    "to": 31,
+    "text": "2006"
+   },
+   {
+    "from": 33,
+    "to": 34,
+    "text": "2010"
+   },
+   {
+    "from": 37,
+    "to": 40,
+    "text": "381 million"
+   },
+   {
+    "from": 57,
+    "to": 58,
+    "text": "1958"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "ct",
+   "start": 0,
+   "set": "office",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "at": "w10",
+     "x": 560,
+     "y": 980,
+     "z": 1.15
+    }
+   ],
+   "title": {
+    "text": "Biggest tire maker?\n[Not Michelin.]",
+    "at": 0,
+    "out": "w9",
+    "size": 96
+   },
+   "props": [
+    {
+     "kind": "desk",
+     "x": 540,
+     "y": 1370,
+     "w": 1000,
+     "z": 15
+    },
+    {
+     "kind": "cat",
+     "x": 890,
+     "y": 1160,
+     "s": 0.7,
+     "z": 16,
+     "state": "judge",
+     "keys": [
+      {
+       "at": "w9",
+       "state": "sit"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "boss",
+     "x": 790,
+     "y": 1330,
+     "s": 1.25,
+     "flip": true,
+     "badge": "LEGO",
+     "pose": "open",
+     "face": "sly",
+     "turn": 0.3,
+     "keys": [
+      {
+       "at": "w9",
+       "pose": "armsUp",
+       "face": "joy",
+       "hop": 50
+      }
+     ]
+    },
+    {
+     "who": "omar",
+     "x": 260,
+     "y": 1330,
+     "s": 1.2,
+     "pose": "think",
+     "face": "curious",
+     "turn": 0.3,
+     "keys": [
+      {
+       "at": "w8",
+       "pose": "shock",
+       "face": "shock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w11-0.08",
+   "set": "red",
+   "transition": "punch",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 900,
+     "z": 1.15
+    },
+    {
+     "at": 0.7,
+     "x": 540,
+     "y": 880,
+     "z": 1.5
+    }
+   ],
+   "props": [
+    {
+     "kind": "cat",
+     "x": 850,
+     "y": 1230,
+     "s": 0.9,
+     "z": 9,
+     "state": "shock"
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": 500,
+     "y": 1560,
+     "s": 1.75,
+     "pose": "shock",
+     "face": "shock",
+     "hop": 70,
+     "keys": [
+      {
+       "at": 0.6,
+       "pose": "facepalm",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "shake": 0.05,
+   "sfx": [
+    {
+     "src": "sfx/boing.mp3",
+     "at": 0.02,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w12-0.08",
+   "set": "factory",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.3
+    },
+    {
+     "at": "w14",
+     "x": 540,
+     "y": 960,
+     "z": 1.0,
+     "dur": 0.5
+    }
+   ],
+   "counter": {
+    "value": 300,
+    "prefix": "~",
+    "suffix": "M",
+    "decimals": 0,
+    "label": "tiny tires a year since 2006",
+    "at": "w20",
+    "dur": 1.6
+   },
+   "source": "Source: Guinness World Records (LEGO Group, ~306M a year since 2006)",
+   "props": [
+    {
+     "kind": "coinRain",
+     "x": 540,
+     "y": -80,
+     "at": "w22",
+     "enter": "none",
+     "z": 9,
+     "n": 50,
+     "w": 1080
+    },
+    {
+     "kind": "cat",
+     "x": 800,
+     "y": 1330,
+     "s": 0.8,
+     "z": 20,
+     "state": "judge",
+     "keys": [
+      {
+       "at": "w22",
+       "state": "shock"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "boss",
+     "x": 400,
+     "y": 1340,
+     "s": 1.2,
+     "badge": "LEGO",
+     "pose": "open",
+     "face": "happy",
+     "z": 14,
+     "keys": [
+      {
+       "at": "w20",
+       "pose": "armsUp",
+       "hop": 50
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/coin-ding.mp3",
+     "at": "w22",
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w32-0.08",
+   "set": "rays",
+   "transition": "iris",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "at": "w40",
+     "x": 540,
+     "y": 980,
+     "z": 1.1
+    }
+   ],
+   "counter": {
+    "value": 381,
+    "prefix": "",
+    "suffix": "M",
+    "decimals": 0,
+    "label": "tires in 2010 alone",
+    "at": "w37",
+    "dur": 1.6
+   },
+   "source": "Source: Guinness World Records",
+   "props": [
+    {
+     "kind": "confetti",
+     "x": 540,
+     "y": 900,
+     "at": "w39",
+     "enter": "none",
+     "z": 4,
+     "n": 60
+    }
+   ],
+   "actors": [
+    {
+     "who": "boss",
+     "x": 540,
+     "y": 1350,
+     "s": 1.15,
+     "badge": "LEGO",
+     "pose": "idle",
+     "face": "happy",
+     "keys": [
+      {
+       "at": "w37",
+       "pose": "armsUp",
+       "face": "joy",
+       "hop": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w41-0.08",
+   "set": "studio",
+   "transition": "cut",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 1000,
+     "z": 1.25
+    },
+    {
+     "at": 0.1,
+     "x": 540,
+     "y": 880,
+     "z": 1.65,
+     "dur": 0.9
+    }
+   ],
+   "props": [
+    {
+     "kind": "sofa",
+     "x": 540,
+     "y": 1330,
+     "w": 700,
+     "color": "#7A3E5C"
+    }
+   ],
+   "actors": [
+    {
+     "who": "mia",
+     "x": 540,
+     "y": 1325,
+     "s": 1.3,
+     "sit": 1,
+     "pose": "crossed",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": 0.5,
+       "face": "bored",
+       "look": [
+        0.8,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crickets.mp3",
+     "at": 0.2,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w44-0.08",
+   "set": "street",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.3
+    },
+    {
+     "at": "w46",
+     "x": 540,
+     "y": 960,
+     "z": 1.0,
+     "dur": 0.5
+    }
+   ],
+   "title": {
+    "text": "Count them.\n{No tire company} is close.",
+    "at": "w45",
+    "out": "w53+0.3",
+    "size": 88
+   },
+   "props": [
+    {
+     "kind": "cat",
+     "x": 830,
+     "y": 1300,
+     "s": 0.8,
+     "z": 20,
+     "state": "cool",
+     "keys": [
+      {
+       "at": "w50",
+       "state": "happy"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": 270,
+     "y": 1340,
+     "s": 1.2,
+     "pose": "point",
+     "face": "smirk",
+     "keys": [
+      {
+       "at": "w50",
+       "pose": "armsUp",
+       "face": "joy",
+       "hop": 40
+      }
+     ]
+    },
+    {
+     "who": "extra3",
+     "x": 800,
+     "y": 1330,
+     "s": 1.1,
+     "pose": "shrug",
+     "face": "worried",
+     "turn": -0.3
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w54-0.08",
+   "set": "shop",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "at": "w60",
+     "x": 540,
+     "y": 1000,
+     "z": 1.12
+    }
+   ],
+   "title": {
+    "text": "1958 brick.\n{Still fits} today's.",
+    "at": "w54",
+    "out": "w64+0.2",
+    "size": 92
+   },
+   "props": [
+    {
+     "kind": "box",
+     "x": 300,
+     "y": 1300,
+     "at": "w58",
+     "enter": "drop",
+     "z": 20,
+     "s": 1.0
+    },
+    {
+     "kind": "box",
+     "x": 760,
+     "y": 1300,
+     "at": "w61",
+     "enter": "drop",
+     "z": 20,
+     "s": 1.0
+    },
+    {
+     "kind": "cat",
+     "x": 545,
+     "y": 1395,
+     "s": 0.8,
+     "z": 21,
+     "state": "judge",
+     "keys": [
+      {
+       "at": "w62",
+       "state": "happy"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "boss",
+     "x": 540,
+     "y": 1340,
+     "s": 1.1,
+     "badge": "LEGO",
+     "pose": "open",
+     "face": "happy",
+     "z": 14,
+     "keys": [
+      {
+       "at": "w61",
+       "pose": "toast",
+       "hop": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w65-0.1",
+   "set": "rays",
+   "transition": "iris",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "at": "w82",
+     "x": 540,
+     "y": 980,
+     "z": 1.1
+    }
+   ],
+   "title": {
+    "text": "Tiny parts.\n[Huge scale.]",
+    "at": "w66",
+    "size": 112
+   },
+   "props": [
+    {
+     "kind": "confetti",
+     "x": 540,
+     "y": 900,
+     "at": "w77",
+     "enter": "none",
+     "z": 4,
+     "n": 70
+    },
+    {
+     "kind": "crown",
+     "x": 300,
+     "y": 658,
+     "at": "w77",
+     "enter": "drop",
+     "z": 20,
+     "s": 1.1
+    },
+    {
+     "kind": "cat",
+     "x": 545,
+     "y": 1395,
+     "s": 0.8,
+     "z": 20,
+     "state": "judge",
+     "keys": [
+      {
+       "at": "w77",
+       "state": "happy"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "boss",
+     "x": 720,
+     "y": 1350,
+     "s": 1.2,
+     "badge": "LEGO",
+     "pose": "idle",
+     "face": "happy",
+     "turn": -0.3,
+     "keys": [
+      {
+       "at": "w77",
+       "pose": "armsUp",
+       "face": "joy",
+       "hop": 50
+      }
+     ]
+    },
+    {
+     "who": "max",
+     "x": 280,
+     "y": 1350,
+     "s": 1.2,
+     "pose": "hips",
+     "face": "curious",
+     "keys": [
+      {
+       "at": "w77",
+       "face": "joy",
+       "hop": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ct",
+   "start": "w83-0.1",
+   "set": "livingroom",
+   "transition": "punch",
+   "cam": [
+    {
+     "at": 0,
+     "x": 540,
+     "y": 1000,
+     "z": 1.0
+    },
+    {
+     "at": "w89",
+     "x": 520,
+     "y": 1010,
+     "z": 1.12
+    }
+   ],
+   "props": [
+    {
+     "kind": "cat",
+     "x": 170,
+     "y": 1400,
+     "s": 1.0,
+     "z": 20,
+     "state": "sit",
+     "keys": [
+      {
+       "at": "w86",
+       "state": "right"
+      },
+      {
+       "at": "w90",
+       "state": "judge"
+      }
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "x": 640,
+     "y": 1430,
+     "s": 1.35,
+     "pose": "whisper",
+     "face": "sly",
+     "z": 16,
+     "keys": [
+      {
+       "at": "w88",
+       "face": "worried",
+       "look": [
+        -0.8,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/cat-meow.mp3",
+     "at": "w90+0.3",
+     "volume": 0.5
+    }
+   ]
+  }
+ ]
+}
