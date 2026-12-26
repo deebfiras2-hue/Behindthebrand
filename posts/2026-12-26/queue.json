@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "BRAND VS BRAND",
+   "time_utc": "2026-12-26T12:00:00Z",
+   "files": [
+    "posts/2026-12-26/CAROUSEL/1.jpg",
+    "posts/2026-12-26/CAROUSEL/2.jpg",
+    "posts/2026-12-26/CAROUSEL/3.jpg",
+    "posts/2026-12-26/CAROUSEL/4.jpg",
+    "posts/2026-12-26/CAROUSEL/5.jpg",
+    "posts/2026-12-26/CAROUSEL/6.jpg"
+   ],
+   "caption": "Boeing sold more jets than Airbus in 2025. Airbus delivered 193 more ✈️\n\nIn 2025, Boeing booked 1,173 net orders to Airbus's 889, its first win on orders over Airbus since 2018.\nBut Airbus delivered 793 jets, while Boeing delivered 600.\nAn order is a promise. Much of the cash arrives when the jet is handed over.\nBoeing's 600 was still its best year since 2018, up from 348 in 2024.\n\nTeam Airbus or team Boeing? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Airbus FY2025 results (Feb 2026); Boeing Q4 2025 results (Jan 2026); Associated Press; Reuters.\n\n#behindthebrand #business #airbus #boeing #aviation #brandvsbrand #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-26T18:00:00Z",
+   "files": [
+    "posts/2026-12-26/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-26/REEL/reel-cover.jpg",
+   "caption": "Michelin stars were invented to sell tires 🛞\n\nIn 1900, Michelin gave away 35,000 copies of a little red guidebook for free.\nFrance had only a few thousand cars, so the plan was to get drivers on the road, and wear out more tires.\nMichelin started charging seven francs in 1920. The first stars came in 1926 and three stars in 1931.\nA tire ad became the most famous restaurant guide in the world.\n\nDid you know the Michelin Guide started as a tire ad? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Michelin Guide (official history); CNN Business; Michelin UK.\n\n#behindthebrand #business #michelin #marketing #restaurants #history #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "cover": {
+  "pill": "BRAND VS BRAND",
+  "hero": "193",
+  "hero_size": 330,
+  "hero_y": 230,
+  "label": "AIRBUS vs BOEING \u00b7 2025",
+  "headline": "Boeing sold more jets in 2025. {Airbus delivered 193 more.}"
+ },
+ "slides": [
+  {
+   "label": "ROUND 1: ORDERS",
+   "kicker": "2025",
+   "headline": "Boeing {won} the sales race.",
+   "kind": "vs",
+   "vs": [
+    "Airbus",
+    "Boeing"
+   ],
+   "rows": [
+    [
+     [
+      "NET JET",
+      "ORDERS"
+     ],
+     "889",
+     "1,173",
+     1
+    ]
+   ],
+   "body": "Boeing booked *1,173 net orders.* That topped Airbus on orders for the *first time since 2018.*",
+   "hsize": 84,
+   "bsize": 40,
+   "rowh": 190,
+   "source": "Airbus FY2025 results; Boeing Q4 2025 release"
+  },
+  {
+   "label": "ROUND 2: DELIVERIES",
+   "kicker": "THE TWIST",
+   "headline": "Airbus {handed over} more planes.",
+   "kind": "vs",
+   "vs": [
+    "Airbus",
+    "Boeing"
+   ],
+   "rows": [
+    [
+     [
+      "DELIVERIES",
+      "2025"
+     ],
+     "793",
+     "600",
+     0
+    ],
+    [
+     [
+      "GROWTH",
+      "VS 2024"
+     ],
+     "+4%",
+     "+72%",
+     1
+    ]
+   ],
+   "body": "Boeing's jump is huge. It still *trailed by 193 jets.*",
+   "hsize": 84,
+   "bsize": 40,
+   "rowh": 170,
+   "source": "Airbus FY2025; Boeing Q4 2025 (348 in 2024). Growth = own math"
+  },
+  {
+   "label": "WHY IT MATTERS",
+   "kicker": "THE MONEY SECRET",
+   "headline": "An order is a {promise.}",
+   "body": "A jet order can take *years* to build. Much of the cash arrives when the plane is *delivered.* An order is *future revenue.* A delivery is revenue *now.* Airbus ended 2025 with a record *8,754 jets* on order.",
+   "hsize": 88,
+   "bsize": 44,
+   "source": "Airbus FY2025 results; Boeing Q4 2025 release"
+  },
+  {
+   "label": "THE COMEBACK",
+   "kicker": "BOEING'S CATCH-UP",
+   "headline": "Boeing had its {best year} since 2018.",
+   "body": "Its *600 deliveries* were the most since 2018, and about *440* were 737 MAX jets. In 2024 it delivered just *348.* Airbus is targeting about *870* deliveries in 2026.",
+   "hsize": 84,
+   "bsize": 44,
+   "source": "Boeing Q4 2025 release; Associated Press; Airbus FY2025 results"
+  }
+ ],
+ "last": {
+  "headline": "Orders are a promise. {Deliveries} are the money.",
+  "body": "In plane-making, the winner is the one who builds and hands over the jets, not the one who sells the most. Team Airbus or team Boeing?"
+ }
+}

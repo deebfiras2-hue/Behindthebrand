@@ -59,3 +59,7 @@
 ## 2026-12-25
 - Carousel: Coca-Cola changed its 99-year-old recipe. It lasted 79 days. (BIG FAILS, Coca-Cola New Coke, number cover)
 - Reel: By count, the world's biggest tire maker is LEGO (cartoon, ElevenLabs voice, no photos)
+
+## 2026-12-26
+- Carousel: Boeing sold more jets in 2025. Airbus delivered 193 more. (BRAND VS BRAND, Airbus vs Boeing, number cover)
+- Reel: Michelin stars were invented to sell tires (MAGAZINE, ElevenLabs voice, no photos)

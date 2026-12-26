@@ -1,0 +1,39 @@
+{
+ "id": "michelin",
+ "theme": "behindthebrand",
+ "mode": "magazine",
+ "voice": {"src": "michelin/voice.mp3", "words": "michelin/words.json"},
+ "music": {"src": "music/curious-1.mp3", "speechDb": -20, "gapDb": -16, "tailDb": -14},
+ "duration": 30.8,
+ "cover": {"frame": 12},
+ "captions": {
+  "replace": [
+   {"from": 12, "to": 13, "text": "35,000"},
+   {"from": 56, "to": 57, "text": "7 francs"}
+  ],
+  "green": ["35,000", "7 francs"]
+ },
+ "scenes": [
+  {"type": "mg-hook", "start": 0, "kicker": "Michelin · 1900", "big": "{35,000}", "headline": "free guidebooks\nto sell [tires]", "headSize": 118},
+  {"type": "mg-statement", "start": "w3-0.05", "text": "Invented\nto sell\n[tires.]", "fromWord": 3},
+  {"type": "mg-statement", "start": "w7-0.05", "bg": "ink", "text": "In {1900,}", "fromWord": 7, "size": 200},
+  {"type": "mg-counter", "start": "w9-0.05", "bg": "cream", "value": 35000, "decimals": 0, "at": "w12", "countDur": 0.9, "label": "free copies", "labelAt": "w14", "sub": "Michelin Guide, 1900", "source": "Source: Michelin Guide history"},
+  {"type": "mg-statement", "start": "w16-0.05", "bg": "ink", "text": "A little\n[red]\nguidebook.", "fromWord": 16},
+  {"type": "mg-statement", "start": "w20-0.05", "bg": "cream", "text": "For {free.}", "fromWord": 20, "size": 220},
+  {"type": "mg-statement", "start": "w22-0.05", "bg": "ink", "text": "France had\nonly a few\n[thousand] cars.", "fromWord": 22},
+  {"type": "mg-statement", "start": "w31-0.05", "bg": "cream", "text": "The plan\nwas {simple.}", "fromWord": 31},
+  {"type": "mg-receipt", "captions": false, "start": "w35-0.05", "bg": "ink", "title": "MICHELIN GUIDE", "step": 0.7,
+   "lines": [{"l": "FIND FOOD + BEDS", "r": "FREE"}, {"l": "DRIVE FARTHER", "r": "+++"}, {"l": "WEAR OUT TIRES", "r": "$$$"}],
+   "total": {"l": "GOAL", "r": "SALES"}},
+  {"type": "mg-statement", "start": "w46-0.05", "bg": "cream", "text": "Farther means\nmore [worn-out\ntires.]", "fromWord": 46},
+  {"type": "mg-tag", "start": "w51-0.05", "bg": "ink", "transition": "slide", "value": "7 francs", "label": "the guide goes on sale", "sub": "1920", "at": 0.1},
+  {"type": "mg-timeline", "captions": false, "start": "w58-0.05", "bg": "cream", "rows": [
+    {"date": "1920", "text": "Guide goes on {sale}", "at": 0.05},
+    {"date": "1926", "text": "First {stars}", "at": "w59"},
+    {"date": "1931", "text": "{Three} stars", "at": "w65"}
+   ]},
+  {"type": "mg-statement", "start": "w68-0.05", "bg": "ink", "text": "Today,\none star can\n[change] a\nrestaurant's life.", "fromWord": 68},
+  {"type": "mg-statement", "start": "w76-0.05", "bg": "cream", "text": "It started\nas a [tire ad.]", "fromWord": 76},
+  {"type": "mg-statement", "start": "w82-0.05", "bg": "ink", "text": "Did you\nknow [that?]", "fromWord": 82}
+ ]
+}
