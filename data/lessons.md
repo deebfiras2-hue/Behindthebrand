@@ -1,0 +1,2 @@
+# Behind The Brand lessons (QC, newest first)
+- 2026-12-27: no per-post metrics read yet for this page (QC reads Ehkeeli's token only). Rule: open every reel with a number readable at frame 0 (Hilton reel: "46 of 9,158 hotels" on bright frame, -14.1 LUFS, no black). Keep one surprising number per hook, brand-vs-building style questions in the last line drive comments. Reels 30 s, carousels 7 slides with source line on every fact slide.
