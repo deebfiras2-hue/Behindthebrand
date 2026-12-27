@@ -6,3 +6,5 @@ reel-v2/public/music/
 reel-v2/out/
 __pycache__/
 reel-v2/public/*/lines/
+reel-v2/public/*/raw.mp3
+reel-v2/public/*/alignment_raw.json
