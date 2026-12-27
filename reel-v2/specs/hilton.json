@@ -1,0 +1,31 @@
+{
+ "id": "hilton",
+ "theme": "behindthebrand",
+ "mode": "magazine",
+ "voice": {"src": "hilton/voice.mp3", "words": "hilton/words.json"},
+ "music": {"src": "music/curious-2.mp3", "speechDb": -20, "gapDb": -16, "tailDb": -14},
+ "duration": 30.0,
+ "cover": {"frame": 12},
+ "captions": {
+  "replace": [
+   {"from": 8, "to": 9, "text": "9,158"},
+   {"from": 19, "to": 20, "text": "46"}
+  ],
+  "green": ["9,158", "46"]
+ },
+ "scenes": [
+  {"type": "mg-hook", "start": 0, "kicker": "Hilton · 2025", "big": "{46}", "headline": "of 9,158 hotels\nare [Hilton's]", "headSize": 118},
+  {"type": "mg-statement", "start": "w2-0.05", "bg": "ink", "text": "Almost\n[none] of\nits hotels.", "fromWord": 2},
+  {"type": "mg-counter", "start": "w7-0.05", "bg": "cream", "value": 9158, "decimals": 0, "at": "w8", "countDur": 1.2, "label": "Hilton hotels", "labelAt": "w9", "sub": "Year-end 2025", "source": "Source: Hilton 2025 annual report"},
+  {"type": "mg-statement", "start": "w14-0.05", "bg": "ink", "text": "It owns or\nleases just\n{46.}", "fromWord": 14, "size": 150},
+  {"type": "mg-statement", "start": "w20-0.05", "bg": "cream", "text": "Everyone\nelse [pays]\nto use the\nname.", "fromWord": 20},
+  {"type": "mg-receipt", "captions": false, "start": "w23-0.05", "bg": "ink", "title": "HILTON MODEL", "step": 0.6,
+   "lines": [{"l": "OWNER BUILDS", "r": "$$$"}, {"l": "NAME LICENSED", "r": "FEES"}, {"l": "OWNER RISK", "r": "YES"}],
+   "total": {"l": "HILTON", "r": "FEES"}},
+  {"type": "mg-statement", "start": "w33-0.05", "bg": "cream", "text": "They take\nthe building\n[risk.]", "fromWord": 33},
+  {"type": "mg-statement", "start": "w38-0.05", "bg": "ink", "text": "In {2025,}", "fromWord": 38, "size": 220},
+  {"type": "mg-counter", "start": "w40-0.05", "bg": "cream", "value": 3.7, "decimals": 1, "prefix": "$", "suffix": "B", "at": "w45", "countDur": 1.0, "label": "adjusted EBITDA", "labelAt": "w50", "sub": "Hilton, full year 2025", "source": "Source: Hilton Q4 2025 results"},
+  {"type": "mg-statement", "start": "w53-0.05", "bg": "ink", "text": "Own the\n[brand,]\nnot the\nbricks.", "fromWord": 53},
+  {"type": "mg-statement", "start": "w59-0.05", "bg": "cream", "text": "Own the\n[brand]\nor the\n[building?]", "fromWord": 59}
+ ]
+}

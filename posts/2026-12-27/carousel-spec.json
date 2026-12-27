@@ -1,0 +1,63 @@
+{
+ "cover": {
+  "pill": "5 THINGS YOU DIDN'T KNOW",
+  "hero": "6.8",
+  "hero_cur": "€",
+  "hero_suf": "B",
+  "hero_size": 330,
+  "hero_y": 230,
+  "label": "PORSCHE · 2008",
+  "headline": "Porsche once earned more from {VW shares} than from cars."
+ },
+ "slides": [
+  {
+   "label": "PORSCHE · 1 OF 5",
+   "kicker": "THE HEDGE FUND YEAR",
+   "headline": "Shares beat {sports cars.}",
+   "body": "In its 2007/08 fiscal year, Porsche booked about *€6.8B* from options on *Volkswagen shares.* Its car business earned roughly *€1B.* A year later the same bets flipped to a *€4.4B* pre-tax loss.",
+   "hsize": 100,
+   "bsize": 50,
+   "source": "Porsche results via Risk.net (2008); Time"
+  },
+  {
+   "label": "PORSCHE · 2 OF 5",
+   "kicker": "THE NAME THAT WASN'T",
+   "headline": "The 911 was meant to be the {901.}",
+   "body": "Porsche unveiled the *901* in 1963. Peugeot claimed rights to three-digit names with a *zero in the middle.* So Porsche swapped the zero for a *one.* The 911 was born.",
+   "hsize": 100,
+   "bsize": 50,
+   "source": "Porsche newsroom and Porsche Classic"
+  },
+  {
+   "label": "PORSCHE · 3 OF 5",
+   "kicker": "THE MONEY MACHINE",
+   "headline": "A {14.1%} margin on a luxury car.",
+   "body": "In 2024 Porsche earned *€5.64B* in operating profit on *€40.08B* of revenue and *310,718* cars. That is roughly *€18,000* of profit per car delivered.",
+   "hsize": 100,
+   "bsize": 50,
+   "source": "Porsche 2025 annual report (2024 comparison). Per-car figure = own math"
+  },
+  {
+   "label": "PORSCHE · 4 OF 5",
+   "kicker": "THE CRASH",
+   "headline": "Then profit fell {92.7%.}",
+   "body": "In 2025, operating profit dropped from *€5.64B* to *€0.41B.* The margin shrank to *1.1%.* Porsche blamed strategy costs and *US tariffs.* Deliveries fell 10% to *279,449.*",
+   "hsize": 100,
+   "bsize": 50,
+   "source": "Porsche annual press conference, FY2025 (2026)"
+  },
+  {
+   "label": "PORSCHE · 5 OF 5",
+   "kicker": "THE TWIST",
+   "headline": "The best-seller is {not} a 911.",
+   "body": "Porsche's top seller in 2025 was the *Macan* SUV: *84,328* of its *279,449* deliveries. That is about *30%* of all Porsches sold.",
+   "hsize": 100,
+   "bsize": 50,
+   "source": "Porsche deliveries 2025 (company release). Share = own math"
+  }
+ ],
+ "last": {
+  "headline": "A famous badge earns billions. {Margins} can vanish fast.",
+  "body": "Porsche's biggest windfall came from shares, not sports cars. Which of the five facts surprised you most?"
+ }
+}

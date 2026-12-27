@@ -1,3 +1,7 @@
+## 2026-12-27
+- Carousel: Porsche once earned more from VW shares than from cars (5 THINGS YOU DIDN'T KNOW, number cover)
+- Reel: Hilton owns or leases just 46 of its 9,158 hotels (MAGAZINE mode, ElevenLabs voice, music curious-2)
+
 ## 2026-12-24
 - Carousel: A Chanel bag costs double what it did in 2016 (WHY IT COSTS THAT, number cover)
 - Reel: Nike hoped to sell $3M of Jordan shoes; year one brought $126M (CARTOON mode, ElevenLabs voice)
