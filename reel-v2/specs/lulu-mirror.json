@@ -1,0 +1,32 @@
+{
+ "id": "lulu-mirror", "theme": "behindthebrand", "mode": "magazine",
+ "voice": {"src": "lulu-mirror/voice.mp3", "words": "lulu-mirror/words.json"},
+ "music": {"src": "music/tense-1.mp3", "speechDb": -20, "gapDb": -16, "tailDb": -14},
+ "duration": 29.3,
+ "cover": {"frame": 12},
+ "captions": {"replace": [
+  {"from": 2, "to": 5, "text": "$500M"}, {"from": 10, "to": 11, "text": "2020,"}, {"from": 43, "to": 44, "text": "2023,"},
+  {"from": 48, "to": 52, "text": "$443M"}, {"from": 78, "to": 80, "text": "$500M"}],
+  "green": ["$500M", "$443M"]},
+ "scenes": [
+  {"type": "mg-hook", "start": 0, "kicker": "Lululemon · 2020", "big": "{$}500{M}", "headline": "paid for a\n[mirror]", "headSize": 124},
+  {"type": "mg-statement", "start": "w9-0.05", "bg": "ink", "text": "In {2020,}", "fromWord": 9, "size": 210},
+  {"type": "mg-statement", "start": "w12-0.05", "bg": "cream", "text": "the yoga\nbrand [bought\nMirror.]", "fromWord": 12},
+  {"type": "mg-statement", "start": "w17-0.05", "bg": "ink", "text": "A [screen]\non your\nwall.", "fromWord": 17},
+  {"type": "mg-receipt", "start": "w24-0.05", "bg": "cream", "title": "MIRROR", "step": 0.35,
+   "lines": [{"l": "BOUGHT", "r": "2020"}, {"l": "PRICE", "r": "$500M"}, {"l": "IT DOES", "r": "WORKOUTS"}],
+   "total": {"l": "THE BET", "r": "AT HOME"}},
+  {"type": "mg-statement", "start": "w27-0.05", "bg": "ink", "text": "Lockdowns\nmade it look\nlike the\n[future.]", "fromWord": 27},
+  {"type": "mg-statement", "start": "w34-0.05", "bg": "cream", "text": "Then gyms\n[reopened.]", "fromWord": 34, "size": 130},
+  {"type": "mg-statement", "start": "w37-0.05", "bg": "ink", "text": "Hardware\nsales\n[missed.]", "fromWord": 37},
+  {"type": "mg-statement", "start": "w41-0.05", "bg": "cream", "text": "In early\n{2023,}", "fromWord": 41, "size": 200},
+  {"type": "mg-counter", "start": "w45-0.05", "bg": "ink", "value": 443, "decimals": 0, "prefix": "$", "suffix": "M", "at": "w48", "countDur": 1.0,
+   "label": "Mirror write-down", "labelAt": "w52", "sub": "Lululemon, early 2023", "source": "Source: Lululemon SEC filings"},
+  {"type": "mg-statement", "start": "w54-0.05", "bg": "cream", "text": "On a\n{$500M}\ndeal.", "fromWord": 54},
+  {"type": "mg-statement", "start": "w56-0.05", "bg": "ink", "text": "By\n{December,}", "fromWord": 56, "size": 150},
+  {"type": "mg-statement", "start": "w60-0.05", "bg": "cream", "text": "Mirror\nsales\n[stopped.]", "fromWord": 60},
+  {"type": "mg-statement", "start": "w65-0.05", "bg": "ink", "text": "The\n{lesson:}", "fromWord": 65, "size": 170},
+  {"type": "mg-quote", "start": "w67-0.05", "bg": "cream", "text": "A trend\nis not a\n{business\nmodel.}", "fromWord": 67, "attribution": "The lesson"},
+  {"type": "mg-statement", "start": "w74-0.05", "bg": "ink", "text": "Would you\npay {$500M}\nfor a\n[mirror?]", "fromWord": 74}
+ ]
+}

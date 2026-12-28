@@ -1,0 +1,79 @@
+{
+ "cover": {
+  "pill": "HOW THEY MAKE MONEY",
+  "hero": "310",
+  "hero_cur": "$",
+  "hero_suf": "M",
+  "hero_size": 380,
+  "hero_y": 230,
+  "label": "EQUIPMENT SALES · 2025",
+  "headline": "Planet Fitness sells {gym equipment} to its own gym owners."
+ },
+ "slides": [
+  {
+   "label": "PLANET FITNESS · 1 OF 5",
+   "kicker": "THE SETUP",
+   "headline": "Only {292} of 2,896 gyms are its own.",
+   "body": "At the end of 2025, Planet Fitness had *2,896 clubs* and about *20.8 million members.* Franchisees owned *2,604* of those clubs. The company itself ran just *292.*",
+   "hsize": 100,
+   "bsize": 50,
+   "source": "Planet Fitness 10-K, FY2025"
+  },
+  {
+   "label": "PLANET FITNESS · 2 OF 5",
+   "kicker": "MONEY MACHINE #1",
+   "headline": "Owners pay a {7%} royalty.",
+   "body": "Franchisees pay Planet Fitness to use the brand. The current royalty rate is *7%,* and the average across the system is *6.7%.* The franchise segment brought in *$468M* in 2025.",
+   "hsize": 100,
+   "bsize": 50,
+   "source": "Planet Fitness 10-K and Q4 2025 results"
+  },
+  {
+   "label": "PLANET FITNESS · 3 OF 5",
+   "kicker": "MONEY MACHINE #2",
+   "headline": "Owners must buy their {gear} from the brand.",
+   "body": "Franchisees have to buy equipment from Planet Fitness or its required vendors, and generally replace it every *five to nine years.* Equipment revenue hit *$310.1M* in 2025, up *21.1%.*",
+   "hsize": 96,
+   "bsize": 50,
+   "source": "Planet Fitness 10-K and Q4 2025 results"
+  },
+  {
+   "label": "PLANET FITNESS · 4 OF 5",
+   "kicker": "MONEY MACHINE #3",
+   "headline": "$15 gets you in. {$24.99} is the upgrade.",
+   "body": "The Classic Card starts at *$15 a month* for new members, a 50% rise and the first in over 25 years. The Black Card costs *$24.99.* At the end of 2025, *66.5%* of members had it.",
+   "hsize": 96,
+   "bsize": 50,
+   "source": "Planet Fitness 10-K (FY2025); company release (2024)"
+  },
+  {
+   "label": "PLANET FITNESS · 5 OF 5",
+   "kicker": "THE MIX",
+   "headline": "Three machines. {$1.32B.}",
+   "kind": "rows",
+   "lsize": 60,
+   "rows": [
+    [
+     "$546M",
+     "Corporate-owned clubs, *41%*"
+    ],
+    [
+     "$468M",
+     "Franchise segment, *35%*"
+    ],
+    [
+     "$310M",
+     "Equipment sales, *23%*"
+    ]
+   ],
+   "body": "Total 2025 revenue: *$1,324M.* Adjusted EBITDA: *$552M.*",
+   "hsize": 100,
+   "bsize": 46,
+   "source": "Planet Fitness Q4 and full-year 2025 results"
+  }
+ ],
+ "last": {
+  "headline": "Own the brand. Rent out the risk. {Sell the gear.}",
+  "body": "About 90% of its gyms belong to someone else, yet Planet Fitness booked $1.32B in 2025. Which part is smartest: the royalty, the gear rule or the $15 price?"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "HOW THEY MAKE MONEY",
+   "time_utc": "2026-12-28T12:00:00Z",
+   "files": [
+    "posts/2026-12-28/CAROUSEL/1.jpg",
+    "posts/2026-12-28/CAROUSEL/2.jpg",
+    "posts/2026-12-28/CAROUSEL/3.jpg",
+    "posts/2026-12-28/CAROUSEL/4.jpg",
+    "posts/2026-12-28/CAROUSEL/5.jpg",
+    "posts/2026-12-28/CAROUSEL/6.jpg",
+    "posts/2026-12-28/CAROUSEL/7.jpg"
+   ],
+   "caption": "Planet Fitness made $310M selling equipment to its own gym owners 🏋️\n\nIn 2025, only 292 of its 2,896 clubs were company-owned. Franchisees owned the other 2,604.\nThose owners pay a royalty and must buy their gear from Planet Fitness or its required vendors.\nAdd $15 Classic and $24.99 Black Card memberships, and 2025 revenue reached $1.32B.\n\nWhich part is the smartest: the royalty, the gear rule or the $15 price? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Planet Fitness 10-K (FY2025); Q4 and full-year 2025 results release; Planet Fitness Classic Card price release (2024).\n\n#behindthebrand #business #planetfitness #franchise #fitness #entrepreneur #businessmodel #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-28T18:00:00Z",
+   "files": [
+    "posts/2026-12-28/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-28/REEL/reel-cover.jpg",
+   "caption": "Lululemon paid $500M for a mirror 🪞\n\nIn 2020 the brand bought Mirror, a wall screen that streamed workouts.\nLockdowns made it look like the future. Then gyms reopened.\nIn early 2023, Lululemon took a $443M impairment charge on it.\nBy December 2023 it had stopped selling the Mirror.\n\nWould you have bet $500M on a mirror? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Lululemon SEC filings (10-K FY2022-FY2025, 10-Q Q3 2023); Yahoo Finance (2023).\n\n#behindthebrand #business #lululemon #fitness #bigfails #entrepreneur #businessstories #marketing",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}
