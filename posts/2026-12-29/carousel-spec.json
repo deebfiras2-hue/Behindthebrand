@@ -1,0 +1,67 @@
+{
+ "cover": {
+  "pill": "MARKETING TRICK",
+  "hero": "1.5",
+  "hero_suf": "M",
+  "hero_size": 380,
+  "hero_y": 230,
+  "label": "NEW APP DOWNLOADS \u00b7 2018",
+  "headline": "Burger King sold a {1-cent Whopper} to people standing at McDonald's."
+ },
+ "slides": [
+  {
+   "label": "BURGER KING \u00b7 1 OF 4",
+   "kicker": "THE OFFER",
+   "headline": "A Whopper for {one cent.} One catch.",
+   "body": "In December 2018, Burger King's app offered a Whopper for *one cent.* To unlock it, you had to be within *600 feet of a McDonald's.*",
+   "hsize": 100,
+   "bsize": 54,
+   "source": "CBS News; Marketing Dive (2018)"
+  },
+  {
+   "label": "BURGER KING \u00b7 2 OF 4",
+   "kicker": "THE TWIST",
+   "headline": "The app sent you to a {Burger King.}",
+   "body": "Order the deal near a McDonald's and the app steered you away from it, to the nearest *Burger King* to pick it up. Burger King geofenced *more than 14,000* McDonald's locations.",
+   "hsize": 100,
+   "bsize": 52,
+   "source": "Adweek, via AJC (2018); Marketing Dive"
+  },
+  {
+   "label": "BURGER KING \u00b7 3 OF 4",
+   "kicker": "THE REAL PRODUCT",
+   "headline": "The deal only lived in the {app.}",
+   "body": "No app, no penny Whopper. So every order meant a *new app user* with an account and a reason to come back. The burger was the bait. *The app was the prize.*",
+   "hsize": 100,
+   "bsize": 52,
+   "source": "Marketing Dive (2019)"
+  },
+  {
+   "label": "BURGER KING \u00b7 4 OF 4",
+   "kicker": "THE RESULT",
+   "headline": "Nine days. {1.5 million} downloads.",
+   "kind": "rows",
+   "lsize": 60,
+   "rows": [
+    [
+     "9 days",
+     "The promo ran *Dec 4 to 12, 2018*"
+    ],
+    [
+     "1.5M",
+     "New app downloads, per parent company *RBI's CEO*"
+    ],
+    [
+     "No. 1",
+     "Most downloaded app in Apple's App Store for *several days*"
+    ]
+   ],
+   "hsize": 100,
+   "source": "Skift; Marketing Dive; Restaurant Dive (Feb 2019)"
+  }
+ ],
+ "last": {
+  "headline": "Don't discount the product. {Pay for the customer.}",
+  "body": "Burger King gave away a burger to win something worth more: an app on your phone. What's the smartest marketing trick you've seen?"
+ }
+}

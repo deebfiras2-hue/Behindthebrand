@@ -1,0 +1,30 @@
+{
+ "id": "harley", "theme": "behindthebrand", "mode": "magazine",
+ "voice": {"src": "harley/voice.mp3", "words": "harley/words.json"},
+ "music": {"src": "music/curious-1.mp3", "speechDb": -20, "gapDb": -16, "tailDb": -14},
+ "duration": 32.0,
+ "cover": {"frame": 12},
+ "captions": {"replace": [
+  {"from": 6, "to": 7, "text": "2025."}, {"from": 9, "to": 11, "text": "$29M"}, {"from": 20, "to": 23, "text": "$490M."},
+  {"from": 46, "to": 47, "text": "2024,"}, {"from": 55, "to": 58, "text": "$278M."}, {"from": 61, "to": 63, "text": "$248M."},
+  {"from": 68, "to": 69, "text": "16%."}],
+  "green": ["$29M", "$490M.", "$278M.", "$248M."]},
+ "scenes": [
+  {"type": "mg-hook", "start": 0, "kicker": "Harley-Davidson · 2025", "big": "{-$}29{M}", "headline": "lost selling\n[motorcycles]", "headSize": 120},
+  {"type": "mg-statement", "start": "w8-0.05", "bg": "ink", "text": "A {$29M}\n[loss.]", "fromWord": 8, "size": 200},
+  {"type": "mg-statement", "start": "w13-0.05", "bg": "cream", "text": "But its\n[finance\narm]", "fromWord": 13},
+  {"type": "mg-counter", "start": "w19-0.05", "bg": "ink", "value": 490, "decimals": 0, "prefix": "$", "suffix": "M", "at": "w20", "countDur": 1.0,
+   "label": "Record finance profit", "labelAt": "w23", "sub": "Harley-Davidson Financial Services, 2025", "source": "Source: Harley-Davidson Q4 2025 results"},
+  {"type": "mg-statement", "start": "w24-0.05", "bg": "cream", "text": "It [lends]\nyou the\nmoney to\nbuy the bike.", "fromWord": 24},
+  {"type": "mg-statement", "start": "w34-0.05", "bg": "ink", "text": "A deal with\n[two firms]\nhelped lift\nthat number.", "fromWord": 34},
+  {"type": "mg-statement", "start": "w44-0.05", "bg": "cream", "text": "In {2024}\nthe sides\nwere [close.]", "fromWord": 44},
+  {"type": "mg-bars", "start": "w53-0.05", "bg": "ink", "title": "Operating income, [2024]",
+   "bars": [{"label": "Motorcycles", "value": 278, "decimals": 0, "prefix": "$", "suffix": "M", "at": "w55"},
+            {"label": "Lending", "value": 248, "decimals": 0, "prefix": "$", "suffix": "M", "highlight": true, "at": "w61"}],
+   "source": "Source: Harley-Davidson Q4 2025 results"},
+  {"type": "mg-statement", "start": "w64-0.05", "bg": "cream", "text": "Then bike\nshipments\nfell [16%.]", "fromWord": 64},
+  {"type": "mg-statement", "start": "w70-0.05", "bg": "ink", "text": "The\n{lesson:}", "fromWord": 70, "size": 170},
+  {"type": "mg-quote", "start": "w72-0.05", "bg": "cream", "text": "Sometimes\nthe {loan}\nis the real\n{product.}", "fromWord": 72, "attribution": "The lesson"},
+  {"type": "mg-statement", "start": "w79-0.05", "bg": "ink", "text": "Would you\nstill buy\na [Harley?]", "fromWord": 79}
+ ]
+}

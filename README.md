@@ -71,3 +71,7 @@
 ## 2026-12-26
 - Carousel: Boeing sold more jets in 2025. Airbus delivered 193 more. (BRAND VS BRAND, Airbus vs Boeing, number cover)
 - Reel: Michelin stars were invented to sell tires (MAGAZINE, ElevenLabs voice, no photos)
+
+## 2026-12-29
+- Carousel: Burger King sold a 1-cent Whopper to people standing at McDonald's. (MARKETING TRICK, Burger King Whopper Detour, number cover)
+- Reel: Harley-Davidson lost money selling motorcycles (MAGAZINE, ElevenLabs voice, no photos)
