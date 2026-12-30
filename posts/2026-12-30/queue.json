@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "FOUNDER STORY",
+   "time_utc": "2026-12-30T12:00:00Z",
+   "files": [
+    "posts/2026-12-30/CAROUSEL/1.jpg",
+    "posts/2026-12-30/CAROUSEL/2.jpg",
+    "posts/2026-12-30/CAROUSEL/3.jpg",
+    "posts/2026-12-30/CAROUSEL/4.jpg",
+    "posts/2026-12-30/CAROUSEL/5.jpg",
+    "posts/2026-12-30/CAROUSEL/6.jpg"
+   ],
+   "caption": "Milton Hershey sold his $1 million business to bet on chocolate 🍫\n\nHis first two candy companies failed. The third, a caramel business, took off.\nIn 1900 he sold it for $1 million and kept the chocolate side.\nIn 1918 he put his company stock into a trust for the school he founded.\nThat trust still holds roughly 80% of the votes at The Hershey Company.\n\nWould you sell a working business for a hunch? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: The Hershey Company; Hershey Community Archives; History.com; Hershey Co. SEC filings (10-K, proxy statements); Milton Hershey School; ProPublica.\n\n#behindthebrand #business #hershey #founderstory #chocolate #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-30T18:00:00Z",
+   "files": [
+    "posts/2026-12-30/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-30/REEL/reel-cover.jpg",
+   "caption": "The Barbie movie made $1.4 billion. Mattel got a cut 🎬\n\nBarbie was the top film of 2023, with over $1.4 billion in ticket sales.\nMattel reportedly earned 5% of the box office, plus a share of profits as a producer.\nBarbie doll sales rose 16% in Q3 2023.\nMattel's CEO says the company wants to build film franchises.\n\nWould you watch a movie about your favorite toy? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Fortune (Oct and Dec 2023); The New York Times via NME (2023); Bloomberg (2023).\n\n#behindthebrand #business #barbie #mattel #marketing #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

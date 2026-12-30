@@ -75,3 +75,7 @@
 ## 2026-12-29
 - Carousel: Burger King sold a 1-cent Whopper to people standing at McDonald's. (MARKETING TRICK, Burger King Whopper Detour, number cover)
 - Reel: Harley-Davidson lost money selling motorcycles (MAGAZINE, ElevenLabs voice, no photos)
+
+## 2026-12-30
+- Carousel: Milton Hershey sold his $1 million business to bet on chocolate. (FOUNDER STORY, Hershey, number cover)
+- Reel: The Barbie movie made $1.4 billion and Mattel got a cut (MAGAZINE, ElevenLabs voice, no photos)

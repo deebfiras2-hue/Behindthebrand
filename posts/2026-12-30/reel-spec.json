@@ -1,0 +1,26 @@
+{
+ "id": "barbie", "theme": "behindthebrand", "mode": "magazine",
+ "voice": {"src": "barbie/voice.mp3", "words": "barbie/words.json"},
+ "music": {"src": "music/upbeat-1.mp3", "speechDb": -20, "gapDb": -16, "tailDb": -14},
+ "duration": 28.5,
+ "cover": {"frame": 12},
+ "captions": {"replace": [
+  {"from": 5, "to": 8, "text": "$1.4B"}, {"from": 11, "to": 12, "text": "2023."},
+  {"from": 19, "to": 20, "text": "5%"}, {"from": 48, "to": 49, "text": "16%"}],
+  "green": ["$1.4B", "5%", "16%"]},
+ "scenes": [
+  {"type": "mg-hook", "start": 0, "kicker": "Barbie movie · 2023", "big": "{$1.4}B", "headline": "and Mattel got\n[a cut]", "headSize": 120},
+  {"type": "mg-statement", "start": "w13-0.05", "bg": "cream", "text": "Mattel got\n[5%] of\nevery ticket.", "fromWord": 13},
+  {"type": "mg-counter", "start": "w19-0.05", "bg": "ink", "value": 5, "decimals": 0, "prefix": "", "suffix": "%", "at": "w19", "countDur": 0.8,
+   "label": "Of the box office", "labelAt": "w21", "sub": "Per The New York Times, 2023", "source": "Source: NYT via NME; Bloomberg"},
+  {"type": "mg-statement", "start": "w24-0.05", "bg": "cream", "text": "Plus a\n[share of\nprofits.]", "fromWord": 24},
+  {"type": "mg-statement", "start": "w33-0.05", "bg": "ink", "text": "The movie\nwas the {ad.}", "fromWord": 33, "size": 170},
+  {"type": "mg-statement", "start": "w39-0.05", "bg": "cream", "text": "The [toys]\nwere the\n[plan.]", "fromWord": 39},
+  {"type": "mg-counter", "start": "w44-0.05", "bg": "ink", "value": 16, "decimals": 0, "prefix": "+", "suffix": "%", "at": "w48", "countDur": 0.8,
+   "label": "Barbie doll sales", "labelAt": "w50", "sub": "Q3 2023", "source": "Source: Fortune; Mattel Q3 2023 results"},
+  {"type": "mg-statement", "start": "w53-0.05", "bg": "cream", "text": "Mattel wants\nmore film\n[franchises.]", "fromWord": 53},
+  {"type": "mg-statement", "start": "w65-0.05", "bg": "ink", "text": "The\n{lesson:}", "fromWord": 65, "size": 170},
+  {"type": "mg-quote", "start": "w67-0.05", "bg": "cream", "text": "Make your\n{ad} pay\n{you.}", "fromWord": 67, "attribution": "The lesson"},
+  {"type": "mg-statement", "start": "w72-0.05", "bg": "ink", "text": "Would you\nwatch a movie\nabout your\n[favorite toy?]", "fromWord": 72}
+ ]
+}

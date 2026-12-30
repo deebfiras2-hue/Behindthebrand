@@ -1,0 +1,24 @@
+{
+ "cover": {"pill":"FOUNDER STORY","hero":"$1M","hero_size":400,"hero_y":300,
+  "label":"CARAMEL EMPIRE SOLD \u00b7 1900",
+  "headline":"Milton Hershey sold his {$1 million} business to bet on chocolate."},
+ "slides":[
+  {"label":"HERSHEY \u00b7 1 OF 4","kicker":"THE FAILURES","headline":"Two candy companies. {Two failures.}",
+   "body":"Before the fortune, Milton Hershey's *first two candy companies failed.* The third, a caramel business in Lancaster, Pennsylvania, finally *took off.*",
+   "hsize":100,"bsize":52,"source":"The Hershey Company; Hershey Community Archives"},
+  {"label":"HERSHEY \u00b7 2 OF 4","kicker":"THE BET","headline":"He sold the winner for {$1 million.}",
+   "body":"In 1900 he sold the Lancaster Caramel Company to a rival for *$1 million.* He kept one thing: the chocolate side. That November he sold his first chocolate bar for *5 cents.*",
+   "hsize":100,"bsize":52,"source":"Hershey Community Archives; History.com"},
+  {"label":"HERSHEY \u00b7 3 OF 4","kicker":"THE TWIST","headline":"He gave the company to a {school.}",
+   "body":"In 1918 Hershey, who had no children, put his company stock into a *trust for the school he founded.* Today the trust still holds *roughly 80% of the votes* at The Hershey Company.",
+   "hsize":100,"bsize":50,"source":"Hershey Co. SEC filings (10-K 2012, proxy 2017); Milton Hershey School"},
+  {"label":"HERSHEY \u00b7 4 OF 4","kicker":"WHAT IT MEANS","headline":"Chocolate pays for {school.}",
+   "kind":"rows","lsize":60,
+   "rows":[["Free","Milton Hershey School is *tuition-free* for students from families with low incomes"],
+           ["~2,000","students a year, *pre-K through 12th grade*"],
+           ["10 votes","Class B shares carry *10 votes each* vs 1 for common stock"]],
+   "hsize":100,"source":"Hershey Co. 10-K (FY2020); ProPublica; Milton Hershey School"}
+ ],
+ "last":{"headline":"Bet big on the next thing, then {give it purpose.}",
+  "body":"Hershey sold a $1 million business to chase chocolate, then left it to a school. Would you sell a working business for a hunch?"}
+}
