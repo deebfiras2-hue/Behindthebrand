@@ -79,3 +79,7 @@
 ## 2026-12-30
 - Carousel: Milton Hershey sold his $1 million business to bet on chocolate. (FOUNDER STORY, Hershey, number cover)
 - Reel: The Barbie movie made $1.4 billion and Mattel got a cut (MAGAZINE, ElevenLabs voice, no photos)
+
+## 2026-12-31
+- Carousel: Why a $325 YETI cooler costs about 6x a basic one. (WHY IT COSTS THAT, YETI, number cover)
+- Reel: Peloton lost $2.8 billion on $3.6 billion in sales (MAGAZINE, ElevenLabs voice, no photos)

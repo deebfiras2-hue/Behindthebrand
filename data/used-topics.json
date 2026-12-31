@@ -542,5 +542,19 @@
   "angle": "Barbie film $1.4B, reported 5% of box office; dolls +16% Q3 2023; movie as ad",
   "series": "reel",
   "format": "reel"
+ },
+ {
+  "date": "2026-12-31",
+  "brand": "YETI",
+  "angle": "$325 Tundra vs ~$55 Coleman; 57.4% gross margin 2025; drinkware 58% of sales; tariffs 230bps",
+  "series": "WHY IT COSTS THAT",
+  "format": "carousel"
+ },
+ {
+  "date": "2026-12-31",
+  "brand": "Peloton",
+  "angle": "FY2022 $3.58B revenue, $2.83B net loss; Feb 2022 forecast cut, 20% layoffs, CEO change",
+  "series": "reel",
+  "format": "reel"
  }
 ]

@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "WHY IT COSTS THAT",
+   "time_utc": "2026-12-31T12:00:00Z",
+   "files": [
+    "posts/2026-12-31/CAROUSEL/1.jpg",
+    "posts/2026-12-31/CAROUSEL/2.jpg",
+    "posts/2026-12-31/CAROUSEL/3.jpg",
+    "posts/2026-12-31/CAROUSEL/4.jpg",
+    "posts/2026-12-31/CAROUSEL/5.jpg",
+    "posts/2026-12-31/CAROUSEL/6.jpg"
+   ],
+   "caption": "A $325 cooler. A $55 cooler. YETI keeps 57¢ of every dollar 🧊\n\nA YETI Tundra 45 usually costs about $325. A Coleman Xtreme 50 costs about $55.\nIn 2025 YETI sold $1.87 billion of gear with a 57.4% gross margin.\nAbout 58% of its sales came from drinkware, not coolers.\nTariffs cut its margin, but price increases and lower product costs offset part of it.\n\nWould you pay 6x for a cooler? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: YETI Holdings 10-K for fiscal 2025 (SEC); US retailer listings for the Tundra 45 and Coleman Xtreme 50 (2026).\n\n#behindthebrand #business #yeti #whyitcoststhat #pricing #marketing #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2026-12-31T18:00:00Z",
+   "files": [
+    "posts/2026-12-31/REEL/reel.mp4"
+   ],
+   "cover": "posts/2026-12-31/REEL/reel-cover.jpg",
+   "caption": "Peloton lost $2.8 billion in one year. On $3.6 billion in sales 🚲\n\nIn fiscal 2022 (year to June 2022) Peloton reported about $3.58 billion in revenue and a net loss of about $2.83 billion.\nThat is roughly 79 cents lost per dollar of sales.\nIn February 2022 it cut its sales forecast, cut about 20% of its staff (around 2,800 jobs) and its co-founder stepped down as CEO.\n\nWould you have bought the bike? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Peloton 2022 proxy statement (SEC); CNBC (Feb 2022); Fortune (Feb 2022); Axios (Feb 2022).\n\n#behindthebrand #business #peloton #bigfails #fitness #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

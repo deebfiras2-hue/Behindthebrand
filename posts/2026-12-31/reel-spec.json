@@ -1,0 +1,29 @@
+{
+ "id": "peloton", "theme": "behindthebrand", "mode": "magazine",
+ "voice": {"src": "peloton/voice.mp3", "words": "peloton/words.json"},
+ "music": {"src": "music/tense-1.mp3", "speechDb": -20, "gapDb": -16, "tailDb": -14},
+ "duration": 28.6,
+ "cover": {"frame": 12},
+ "captions": {"replace": [
+  {"from": 2, "to": 5, "text": "$2.8B"}, {"from": 12, "to": 15, "text": "$3.6B"},
+  {"from": 21, "to": 22, "text": "79¢"}, {"from": 45, "to": 46, "text": "2022,"}],
+  "green": ["$2.8B", "$3.6B", "79¢"]},
+ "scenes": [
+  {"type": "mg-hook", "start": 0, "kicker": "Peloton · fiscal 2022", "big": "{$2.8}B", "headline": "lost in\n[one year]", "headSize": 130},
+  {"type": "mg-statement", "start": "w10-0.05", "bg": "ink", "text": "On just\n{$3.6B}\nin sales.", "fromWord": 10},
+  {"type": "mg-counter", "start": "w19-0.05", "bg": "cream", "value": 79, "decimals": 0, "prefix": "", "suffix": "¢", "at": "w21", "countDur": 0.8,
+   "label": "Lost per $1 of sales", "labelAt": "w23", "sub": "Peloton, year to June 2022", "source": "Source: Peloton 2022 proxy statement"},
+  {"type": "mg-statement", "start": "w29-0.05", "bg": "ink", "text": "Lockdowns\nmade everyone\nwant a {bike.}", "fromWord": 29},
+  {"type": "mg-statement", "start": "w37-0.05", "bg": "cream", "text": "Then\nrestrictions\n[eased.]", "fromWord": 37},
+  {"type": "mg-bars", "start": "w43-0.05", "bg": "ink", "title": "Sales forecast, [high end]",
+   "bars": [{"label": "Before", "value": 4.8, "decimals": 1, "prefix": "$", "suffix": "B", "at": "w44"},
+            {"label": "Feb 2022", "value": 3.8, "decimals": 1, "prefix": "$", "suffix": "B", "highlight": true, "at": "w48"}],
+   "source": "Source: CNBC, Feb 2022"},
+  {"type": "mg-counter", "start": "w52-0.05", "bg": "cream", "value": 20, "decimals": 0, "prefix": "", "suffix": "%", "at": "w55", "countDur": 0.8,
+   "label": "Of staff cut", "labelAt": "w57", "sub": "About 2,800 jobs, Feb 2022", "source": "Source: CNBC, Fortune"},
+  {"type": "mg-statement", "start": "w59-0.05", "bg": "ink", "text": "Its founder\nstepped down\nas [CEO.]", "fromWord": 59},
+  {"type": "mg-statement", "start": "w66-0.05", "bg": "cream", "text": "The\n{lesson:}", "fromWord": 66, "size": 170},
+  {"type": "mg-quote", "start": "w68-0.05", "bg": "ink", "text": "A [boom]\nisn't a\n[plan.]", "fromWord": 68, "attribution": "The lesson"},
+  {"type": "mg-statement", "start": "w73-0.05", "bg": "cream", "text": "Would you\nhave bought\nthe [bike?]", "fromWord": 73}
+ ]
+}

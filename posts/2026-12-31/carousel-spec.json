@@ -1,0 +1,24 @@
+{
+ "cover": {"pill":"WHY IT COSTS THAT","hero":"57","hero_suf":"¢","hero_size":420,"hero_y":280,
+  "label":"KEPT PER $1 OF SALES \u00b7 2025",
+  "headline":"Why a {$325} YETI cooler costs about {6x} a basic one."},
+ "slides":[
+  {"label":"YETI \u00b7 1 OF 4","kicker":"THE PRICE GAP","headline":"$325 vs {$55.}",
+   "body":"A YETI Tundra 45 usually sells for about *$325* in US stores. A Coleman Xtreme 50 sits near *$55.* Both are plastic boxes that keep drinks cold. YETI says its coolers hold ice for *days longer.*",
+   "hsize":110,"bsize":50,"source":"US retailer listings 2026 (Dick's, REI, Bass Pro); YETI"},
+  {"label":"YETI \u00b7 2 OF 4","kicker":"THE MARGIN","headline":"YETI keeps {57\u00a2} of every dollar.",
+   "body":"In 2025 YETI sold *$1.87 billion* of gear and earned *$1.07 billion* in gross profit. That is a *57.4% gross margin,* after the cost of making the product but before overhead and marketing.",
+   "hsize":100,"bsize":50,"source":"YETI Holdings 10-K, fiscal 2025"},
+  {"label":"YETI \u00b7 3 OF 4","kicker":"THE TWIST","headline":"The cooler brand sells more {mugs.}",
+   "body":"About *58%* of YETI's 2025 sales came from drinkware: tumblers, bottles and mugs. Coolers and equipment made up about *40%.* The $325 cooler built the brand. The cup pays the bills.",
+   "hsize":100,"bsize":50,"source":"YETI Holdings 10-K, fiscal 2025"},
+  {"label":"YETI \u00b7 4 OF 4","kicker":"THE STRESS TEST","headline":"Tariffs hit. The price held.",
+   "kind":"rows","lsize":60,
+   "rows":[["2.3 pts","Higher *tariff costs* took about 2.3 points off gross margin in 2025"],
+           ["58.1%","gross margin in 2024"],
+           ["57.4%","gross margin in 2025, after *lower product costs and selective price increases* helped offset tariffs"]],
+   "hsize":100,"source":"YETI Holdings 10-K, fiscal 2025"}
+ ],
+ "last":{"headline":"Own the premium spot and the {margin} follows.",
+  "body":"YETI sells a $325 cooler next to $55 ones and still keeps 57\u00a2 of every dollar as gross profit. Would you pay 6x for a cooler? Tell us below."}
+}
