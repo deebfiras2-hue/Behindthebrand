@@ -1,0 +1,39 @@
+{
+ "id": "xerox-apple",
+ "theme": "behindthebrand",
+ "mode": "magazine",
+ "voice": {"src": "xerox-apple/voice.mp3", "words": "xerox-apple/words.json"},
+ "music": {"src": "music/curious-1.mp3", "speechDb": -20, "gapDb": -16, "tailDb": -14},
+ "duration": 31.4,
+ "cover": {"frame": 12},
+ "captions": {
+  "replace": [
+   {"from": 10, "to": 11, "text": "1973"},
+   {"from": 19, "to": 20, "text": "1979"},
+   {"from": 26, "to": 28, "text": "$1 million"},
+   {"from": 49, "to": 54, "text": "$16,595"},
+   {"from": 58, "to": 59, "text": "$2,495"}
+  ],
+  "green": ["1973", "1979", "$1 million", "$16,595", "$2,495"]
+ },
+ "scenes": [
+  {"type": "mg-hook", "start": 0, "kicker": "Xerox · Apple", "big": "{1973}", "headline": "Xerox built a\ncomputer with\n[windows] and a\n[mouse]", "headSize": 104},
+  {"type": "mg-statement", "start": "w4-0.05", "bg": "cream", "text": "Windows\n+ a [mouse.]", "fromWord": 4},
+  {"type": "mg-statement", "start": "w9-0.05", "bg": "ink", "text": "{1973}", "fromWord": 9, "size": 300},
+  {"type": "mg-statement", "start": "w12-0.05", "bg": "cream", "text": "Apple\nturned it\ninto the\n[Mac.]", "fromWord": 12},
+  {"type": "mg-statement", "start": "w18-0.05", "bg": "ink", "text": "In {1979,}", "fromWord": 18, "size": 200},
+  {"type": "mg-counter", "start": "w21-0.05", "bg": "cream", "value": 1, "decimals": 0, "prefix": "$", "suffix": "M", "at": "w26", "countDur": 0.8,
+   "label": "Xerox invests in Apple", "labelAt": "w29", "sub": "1979", "source": "Source: Wikipedia; Raskin Center; MakeUseOf"},
+  {"type": "mg-statement", "start": "w31-0.05", "bg": "ink", "text": "Apple's team\ngot a\n[tour.]", "fromWord": 31},
+  {"type": "mg-statement", "start": "w39-0.05", "bg": "cream", "text": "They saw\nthe [mouse.]", "fromWord": 39},
+  {"type": "mg-statement", "start": "w43-0.05", "bg": "ink", "text": "They saw\n[windows.]", "fromWord": 43},
+  {"type": "mg-tag", "start": "w46-0.05", "bg": "cream", "value": "$16,595", "label": "Xerox Star", "sub": "1981 launch price", "at": 0.9},
+  {"type": "mg-bars", "start": "w55-0.05", "bg": "ink", "transition": "slide", "title": "Launch [price]", "bars": [
+    {"label": "Xerox Star · 1981", "value": 16595, "decimals": 0, "prefix": "$", "at": 0.1},
+    {"label": "Apple Mac · 1984", "value": 2495, "decimals": 0, "prefix": "$", "highlight": true, "at": "w58"}
+   ], "source": "Source: Wikipedia (Xerox Star, Macintosh 128K); Smithsonian"},
+  {"type": "mg-statement", "start": "w60-0.05", "bg": "cream", "text": "Xerox had\nthe [invention.]", "fromWord": 60},
+  {"type": "mg-statement", "start": "w64-0.05", "bg": "ink", "text": "Apple had\nthe [price.]", "fromWord": 64},
+  {"type": "mg-statement", "start": "w68-0.05", "bg": "cream", "text": "Inventor\nor [seller?]", "fromWord": 68}
+ ]
+}

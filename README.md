@@ -83,3 +83,7 @@
 ## 2026-12-31
 - Carousel: Why a $325 YETI cooler costs about 6x a basic one. (WHY IT COSTS THAT, YETI, number cover)
 - Reel: Peloton lost $2.8 billion on $3.6 billion in sales (MAGAZINE, ElevenLabs voice, no photos)
+
+## 2027-01-01
+- Carousel: Microsoft paid $7.2 billion for Nokia's phones. Then wrote off $7.6 billion. (BIG FAILS, Microsoft / Nokia, number cover)
+- Reel: Xerox built a computer with windows and a mouse in 1973. Apple's Mac cost $2,495. (MAGAZINE, ElevenLabs voice, no photos)

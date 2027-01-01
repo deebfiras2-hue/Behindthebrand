@@ -1,0 +1,35 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "BIG FAILS",
+   "time_utc": "2027-01-01T12:00:00Z",
+   "files": [
+    "posts/2027-01-01/CAROUSEL/1.jpg",
+    "posts/2027-01-01/CAROUSEL/2.jpg",
+    "posts/2027-01-01/CAROUSEL/3.jpg",
+    "posts/2027-01-01/CAROUSEL/4.jpg",
+    "posts/2027-01-01/CAROUSEL/5.jpg",
+    "posts/2027-01-01/CAROUSEL/6.jpg"
+   ],
+   "caption": "Microsoft paid $7.2 billion for Nokia's phones. Then it wrote off $7.6 billion 📉\n\nIn 2013 Microsoft agreed to buy Nokia's phone business and license its patents for about €5.44 billion ($7.2 billion).\nIts SEC filing later put the total purchase price at $9.4 billion, including cash acquired.\nIn July 2015, less than 15 months after closing, Microsoft booked an impairment of about $7.6 billion and said it would cut up to 7,800 jobs.\nNokia kept its network and patent businesses and sold its HERE maps unit for €2.8 billion.\n\nBad deal or bad timing? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Microsoft Forms 10-Q (fiscal 2014) and 8-K (July 2015), SEC; TechCrunch (Apr and Aug 2015); TIME (Apr 2014); Telecoms.com (2015); The Next Web (2015).\n\n#behindthebrand #business #nokia #microsoft #bigfails #technology #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2027-01-01T18:00:00Z",
+   "files": [
+    "posts/2027-01-01/REEL/reel.mp4"
+   ],
+   "cover": "posts/2027-01-01/REEL/reel-cover.jpg",
+   "caption": "Xerox built a computer with windows and a mouse in 1973. Apple's Mac cost $2,495 🖱️\n\nXerox's Alto already had a mouse and windows in 1973.\nIn 1979 Xerox's venture arm invested about $1 million in Apple, and Apple's team toured Xerox's research lab.\nXerox's own Star launched in 1981 at $16,595. Apple's Mac arrived in 1984 at $2,495.\nXerox had the invention. Apple had the price.\n\nWho wins: the inventor or the seller? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Wikipedia (Xerox Star, Macintosh 128K, Xerox Alto) as pointers; Raskin Center (Xerox PARC visit); MakeUseOf; Smithsonian National Museum of American History; geschichte-der-informatik.de.\n\n#behindthebrand #business #xerox #apple #innovation #bigfails #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

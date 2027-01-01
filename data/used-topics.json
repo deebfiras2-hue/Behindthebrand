@@ -556,5 +556,19 @@
   "angle": "FY2022 $3.58B revenue, $2.83B net loss; Feb 2022 forecast cut, 20% layoffs, CEO change",
   "series": "reel",
   "format": "reel"
+ },
+ {
+  "date": "2027-01-01",
+  "brand": "Microsoft / Nokia",
+  "angle": "$7.2B Nokia phones deal 2013-14; $9.4B total price; $7.6B impairment July 2015; Nokia sold HERE EUR 2.8B",
+  "series": "BIG FAILS",
+  "format": "carousel"
+ },
+ {
+  "date": "2027-01-01",
+  "brand": "Xerox / Apple",
+  "angle": "Xerox Alto 1973 mouse+windows; $1M Apple stake 1979 + PARC tour; Star $16,595 (1981) vs Mac $2,495 (1984)",
+  "series": "reel",
+  "format": "reel"
  }
 ]

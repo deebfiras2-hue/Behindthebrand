@@ -1,0 +1,24 @@
+{
+ "cover": {"pill":"BIG FAILS","hero":"7.6","hero_cur":"$","hero_suf":"B","hero_size":400,"hero_y":280,
+  "label":"WRITTEN OFF \u00b7 JULY 2015",
+  "headline":"Microsoft paid {$7.2B} for Nokia\u2019s phones. Then wrote off {$7.6B.}"},
+ "slides":[
+  {"label":"NOKIA \u00b7 1 OF 4","kicker":"THE DEAL","headline":"{\u20ac5.44 billion,} all cash.",
+   "body":"In September 2013 Microsoft agreed to buy Nokia\u2019s phone business for about *\u20ac3.79 billion.* It also paid *\u20ac1.65 billion* to license Nokia\u2019s patents. Total: about *$7.2 billion.* The deal closed on *April 25, 2014.*",
+   "hsize":100,"bsize":48,"source":"TechCrunch, TIME (Apr 2014); Microsoft 10-Q"},
+  {"label":"NOKIA \u00b7 2 OF 4","kicker":"THE REAL PRICE","headline":"Microsoft\u2019s own filing says {$9.4B.}",
+   "body":"Microsoft\u2019s SEC filing put the total purchase price at *$9.4 billion,* including *$1.5 billion* of cash that came with the business. The $7.2 billion headline was only part of the bill.",
+   "hsize":100,"bsize":48,"source":"Microsoft Form 10-Q (fiscal 2014), SEC"},
+  {"label":"NOKIA \u00b7 3 OF 4","kicker":"THE WRITE-OFF","headline":"Under 15 months. {$7.6B} gone.",
+   "body":"In July 2015 Microsoft booked an impairment of about *$7.6 billion* on assets tied to the Nokia deal, plus *$750\u2013850 million* in restructuring. It also said it would cut up to *7,800 jobs,* mostly in phones.",
+   "hsize":100,"bsize":45,"source":"Microsoft Form 8-K (July 2015), SEC; Telecoms.com"},
+  {"label":"NOKIA \u00b7 4 OF 4","kicker":"THE TWIST","headline":"Nokia cashed out {twice.}",
+   "kind":"rows","lsize":56,
+   "rows":[["2013","Microsoft paid *\u20ac5.44 billion* for phones and a patent license."],
+           ["2015","Nokia sold its *HERE maps* unit to Audi, BMW and Mercedes maker Daimler for *\u20ac2.8 billion.*"],
+           ["TODAY","Nokia kept its *network equipment* and *patent* businesses."]],
+   "hsize":100,"source":"TechCrunch, The Next Web (Aug 2015)"}
+ ],
+ "last":{"headline":"Buying a fading product is not {buying a future.}",
+  "body":"Microsoft paid for Nokia\u2019s phones and wrote off $7.6 billion within 15 months. Nokia kept the parts that still paid. Bad deal or bad timing? Tell us below."}
+}
