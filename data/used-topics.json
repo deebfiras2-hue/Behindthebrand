@@ -570,5 +570,19 @@
   "angle": "Xerox Alto 1973 mouse+windows; $1M Apple stake 1979 + PARC tour; Star $16,595 (1981) vs Mac $2,495 (1984)",
   "series": "reel",
   "format": "reel"
+ },
+ {
+  "date": "2027-01-02",
+  "brand": "Nike / adidas",
+  "angle": "Nike FY26 $46.4B flat vs adidas 2025 EUR24.8B +5%; gross margin 42.9 vs 51.6; NI +67%; tariff one-off",
+  "series": "BRAND VS BRAND",
+  "format": "carousel"
+ },
+ {
+  "date": "2027-01-02",
+  "brand": "Duolingo",
+  "angle": "free app, ~9% of users pay, 2025 revenue $1.04B, 84% subscriptions, 12.2M payers",
+  "series": "reel",
+  "format": "reel"
  }
 ]

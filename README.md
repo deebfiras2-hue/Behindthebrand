@@ -2,6 +2,10 @@
 - Carousel: Planet Fitness sells $310M of gym equipment to its own gym owners (HOW THEY MAKE MONEY, number cover)
 - Reel: Lululemon paid $500M for a mirror (MAGAZINE mode, ElevenLabs voice, music tense-1)
 
+## 2027-01-02
+- Carousel: Nike is bigger. adidas keeps more of every sale. (BRAND VS BRAND, number cover)
+- Reel: Duolingo is free, only 9% pay, it still made $1B (MAGAZINE mode, ElevenLabs voice, music curious-2)
+
 ## 2026-12-27
 - Carousel: Porsche once earned more from VW shares than from cars (5 THINGS YOU DIDN'T KNOW, number cover)
 - Reel: Hilton owns or leases just 46 of its 9,158 hotels (MAGAZINE mode, ElevenLabs voice, music curious-2)

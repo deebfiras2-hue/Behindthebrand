@@ -1,0 +1,161 @@
+{
+ "cover": {
+  "pill": "BRAND VS BRAND",
+  "hero": "67",
+  "hero_suf": "%",
+  "hero_size": 380,
+  "hero_y": 250,
+  "label": "ADIDAS NET INCOME · 2025",
+  "headline": "Nike is the bigger brand. {adidas is the one growing.}"
+ },
+ "slides": [
+  {
+   "label": "ROUND 1: SIZE",
+   "kicker": "LATEST FULL YEAR",
+   "headline": "Nike is still the {giant.}",
+   "kind": "vs",
+   "vs": [
+    "Nike",
+    "adidas"
+   ],
+   "rows": [
+    [
+     [
+      "REVENUE"
+     ],
+     "$46.4B",
+     "€24.8B",
+     0
+    ],
+    [
+     [
+      "SALES",
+      "CHANGE"
+     ],
+     "flat",
+     "+5%",
+     1
+    ]
+   ],
+   "body": "Nike's sales are far bigger. But adidas grew *5%* while Nike stayed *flat.*",
+   "hsize": 84,
+   "bsize": 38,
+   "rowh": 170,
+   "source": "Nike FY2026 (to May 31, 2026); adidas 2025 (calendar year). Dollars vs euros"
+  },
+  {
+   "label": "ROUND 2: MARGIN",
+   "kicker": "THE TWIST",
+   "headline": "adidas keeps {more} of every sale.",
+   "kind": "vs",
+   "vs": [
+    "Nike",
+    "adidas"
+   ],
+   "rows": [
+    [
+     [
+      "GROSS",
+      "MARGIN"
+     ],
+     "42.9%",
+     "51.6%",
+     1
+    ],
+    [
+     [
+      "GROSS PROFIT",
+      "PER $100 SOLD"
+     ],
+     "$42.90",
+     "$51.60",
+     1
+    ]
+   ],
+   "body": "For every *$100* of shoes sold, adidas has about *$8.70 more* left after the cost of making them.",
+   "hsize": 84,
+   "bsize": 38,
+   "rowh": 170,
+   "source": "Nike FY2026 release; adidas 2025 results. Gross margin = sales minus cost of making the product"
+  },
+  {
+   "label": "ROUND 3: PROFIT",
+   "kicker": "BOTTOM LINE",
+   "headline": "Nike still earns {more.}",
+   "kind": "vs",
+   "vs": [
+    "Nike",
+    "adidas"
+   ],
+   "rows": [
+    [
+     [
+      "NET INCOME"
+     ],
+     "$3.1B",
+     "€1.38B",
+     0
+    ],
+    [
+     [
+      "NET INCOME",
+      "CHANGE"
+     ],
+     "-3%",
+     "+67%",
+     1
+    ],
+    [
+     [
+      "NET PROFIT",
+      "PER $100 SOLD"
+     ],
+     "~$6.70",
+     "~$5.50",
+     0
+    ]
+   ],
+   "body": "",
+   "hsize": 84,
+   "bsize": 38,
+   "rowh": 165,
+   "source": "Nike FY2026; adidas 2025 (continuing operations). Per-$100 figures = own arithmetic"
+  },
+  {
+   "label": "THE FINE PRINT",
+   "kicker": "TO BE FAIR",
+   "headline": "Nike's year had a {one-off} boost.",
+   "body": "Nike says the expected recovery of *tariffs* (about $986 million) lifted its fourth-quarter gross margin by roughly *9 points.* adidas also started from a *low base:* its 2024 net income was *€824 million.* Different calendars, different currencies.",
+   "hsize": 84,
+   "bsize": 40,
+   "source": "Nike Q4 FY2026 release; adidas Annual Report 2025"
+  },
+  {
+   "label": "TWO TURNAROUNDS",
+   "kicker": "THE STORY",
+   "headline": "Both are trying to {reset.}",
+   "kind": "rows",
+   "lsize": 54,
+   "rows": [
+    [
+     "2024",
+     "Nike brings back 32-year veteran *Elliott Hill* as CEO."
+    ],
+    [
+     "2025",
+     "adidas lifts operating profit *54%* to *€2.06 billion.*"
+    ],
+    [
+     "2026",
+     "Nike revenue is *flat* at *$46.4 billion.*"
+    ]
+   ],
+   "hsize": 90,
+   "source": "Nike FY2026 release; adidas 2025 release; Fortune"
+  }
+ ],
+ "last": {
+  "headline": "Being {bigger} is not the same as being {stronger.}",
+  "body": "Nike sells far more. adidas keeps more of each sale and is growing faster. Which matters more? Team Nike or team adidas?"
+ }
+}

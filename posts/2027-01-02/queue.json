@@ -1,0 +1,36 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "id": "c1",
+   "type": "carousel",
+   "series": "BRAND VS BRAND",
+   "time_utc": "2027-01-02T12:00:00Z",
+   "files": [
+    "posts/2027-01-02/CAROUSEL/1.jpg",
+    "posts/2027-01-02/CAROUSEL/2.jpg",
+    "posts/2027-01-02/CAROUSEL/3.jpg",
+    "posts/2027-01-02/CAROUSEL/4.jpg",
+    "posts/2027-01-02/CAROUSEL/5.jpg",
+    "posts/2027-01-02/CAROUSEL/6.jpg",
+    "posts/2027-01-02/CAROUSEL/7.jpg"
+   ],
+   "caption": "Nike sells far more. adidas keeps more of every sale 👟\n\nNike's sales were $46.4 billion in its fiscal year to May 2026, flat on the year. adidas sold €24.8 billion in 2025, up 5%.\nBut adidas' gross margin was 51.6%, against Nike's 42.9%, and its net income jumped 67% to €1.38 billion.\nNike still earns the bigger profit, $3.1 billion, helped by a one-off tariff recovery.\nTwo turnarounds, two very different years.\n\nTeam Nike or team adidas? 👇\n\nSend this to someone who loves business stories.\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Nike Q4/FY2026 earnings release (SEC 8-K, Nasdaq); adidas FY2025 results press release and annual report (Mar 2026); Fortune. Different calendars and currencies; per-$100 figures are our own arithmetic.\n\n#behindthebrand #business #nike #adidas #brandvsbrand #sneakers #marketing #businessstories",
+   "verified": true,
+   "status": "ready"
+  },
+  {
+   "id": "r1",
+   "type": "reel",
+   "time_utc": "2027-01-02T18:00:00Z",
+   "files": [
+    "posts/2027-01-02/REEL/reel.mp4"
+   ],
+   "cover": "posts/2027-01-02/REEL/reel-cover.jpg",
+   "caption": "Duolingo is free. Only 9% of its users pay. It still made over $1 billion 🦉\n\nEvery lesson stays free, so the app keeps a huge crowd coming back daily.\nAbout 12.2 million people pay to remove the ads, and that is roughly 84% of revenue.\n2025 revenue: $1.04 billion, up 39%.\nFree isn't the product. It's the funnel.\n\nWould you ever pay for an app you already use for free? 👇\n\nFollow @behindthebrand.explained for the business moves behind the brands you know 🏷️\n\nSources: Duolingo Form 10-K and annual report FY2025 (SEC); TechCrunch (2017, \"learning content will always be free\").\n\n#behindthebrand #business #duolingo #freemium #startup #entrepreneur #businessstories",
+   "verified": true,
+   "status": "ready",
+   "needs_sound": false
+  }
+ ]
+}

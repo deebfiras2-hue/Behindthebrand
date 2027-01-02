@@ -1,0 +1,37 @@
+{
+ "id": "duolingo",
+ "theme": "behindthebrand",
+ "mode": "magazine",
+ "voice": {"src": "duolingo/voice.mp3", "words": "duolingo/words.json"},
+ "music": {"src": "music/curious-2.mp3", "speechDb": -20, "gapDb": -16, "tailDb": -14},
+ "duration": 31.5,
+ "cover": {"frame": 12},
+ "captions": {
+  "replace": [
+   {"from": 5, "to": 6, "text": "9%"},
+   {"from": 16, "to": 18, "text": "$1 billion"},
+   {"from": 20, "to": 21, "text": "2025"},
+   {"from": 46, "to": 47, "text": "12 million"},
+   {"from": 58, "to": 59, "text": "84%"}
+  ],
+  "green": ["9%", "$1 billion", "2025", "12 million", "84%"]
+ },
+ "scenes": [
+  {"type": "mg-hook", "start": 0, "kicker": "Duolingo", "big": "{9%}", "headline": "of users pay.\nIt still made\n[$1 billion]", "headSize": 104},
+  {"type": "mg-statement", "start": "w3-0.05", "bg": "cream", "text": "Only [9%]\nof users\npay.", "fromWord": 3},
+  {"type": "mg-counter", "start": "w11-0.05", "bg": "ink", "value": 1.04, "decimals": 2, "prefix": "$", "suffix": "B", "at": "w14", "countDur": 0.9,
+   "label": "Duolingo revenue", "labelAt": "w17", "sub": "2025", "source": "Source: Duolingo Form 10-K (FY2025)"},
+  {"type": "mg-statement", "start": "w22-0.05", "bg": "cream", "text": "Here's\nthe [trick.]", "fromWord": 22},
+  {"type": "mg-statement", "start": "w25-0.05", "bg": "ink", "text": "Every lesson\nstays [free.]", "fromWord": 25},
+  {"type": "mg-statement", "start": "w31-0.05", "bg": "cream", "text": "The owl\nkeeps them\ncoming [back.]", "fromWord": 31},
+  {"type": "mg-counter", "start": "w40-0.05", "bg": "ink", "value": 12.2, "decimals": 1, "prefix": "", "suffix": "M", "at": "w45", "countDur": 0.9,
+   "label": "Paid subscribers", "labelAt": "w48", "sub": "End of 2025", "source": "Source: Duolingo FY2025 annual report"},
+  {"type": "mg-statement", "start": "w50-0.05", "bg": "cream", "text": "They pay to\nlose the [ads.]", "fromWord": 50},
+  {"type": "mg-counter", "start": "w57-0.05", "bg": "ink", "value": 84, "decimals": 0, "prefix": "", "suffix": "%", "at": "w58", "countDur": 0.8,
+   "label": "of revenue is subscriptions", "labelAt": "w60", "sub": "2025: $873M of $1,038M", "source": "Source: Duolingo Form 10-K (FY2025)"},
+  {"type": "mg-statement", "start": "w63-0.05", "bg": "cream", "text": "Ads + other\nmake the [rest.]", "fromWord": 63},
+  {"type": "mg-statement", "start": "w70-0.05", "bg": "ink", "text": "Free isn't\nthe product.", "fromWord": 70},
+  {"type": "mg-statement", "start": "w74-0.05", "bg": "cream", "text": "It's the\n[funnel.]", "fromWord": 74, "size": 230},
+  {"type": "mg-statement", "start": "w77-0.05", "bg": "ink", "text": "Would you\n[pay?]", "fromWord": 77}
+ ]
+}
